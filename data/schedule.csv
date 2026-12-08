@@ -1894,7 +1894,7 @@ F,Crawford County,2026-11-21,Regular season,Georgia Military College,True,Away,L
 F,Crawford County,2026-11-30,Regular season,Tattnall Square,False,Away,,,,,,awaiting score
 F,Crawford County,2026-12-01,Regular season,Pike County,True,Home,L,17,51,0.079,-23.6,final
 F,Crawford County,2026-12-03,Regular season,Perry,True,Home,L,30,61,0.001,-46.2,final
-F,Crawford County,2026-12-07,Regular season,Pike County,True,Away,,24,57,0.01,-32.9,upcoming
+F,Crawford County,2026-12-07,Regular season,Pike County,True,Away,,24,57,0.01,-32.9,awaiting score
 F,Crawford County,2026-12-09,Regular season,Jordan,True,Away,,46,36,0.726,9.3,upcoming
 F,Crawford County,2026-12-11,Regular season,"Central, Talbotton",True,Away,,37,54,0.125,-16.4,upcoming
 F,Crawford County,2026-12-15,Regular season,Taylor County,True,Away,,28,60,0.023,-31.9,upcoming
@@ -3612,7 +3612,7 @@ F,Harlem,2026-11-28,Regular season,Josey,True,Neutral,L,34,56,0.001,-51.9,final
 F,Harlem,2026-12-01,Regular season,"Lakeside, Evans",True,Home,W,62,22,0.696,8.3,final
 F,Harlem,2026-12-04,Regular season,Southeast Bulloch,True,Home,,61,37,0.941,24.4,awaiting score
 F,Harlem,2026-12-05,Regular season,Hephzibah,True,Away,,57,49,0.693,7.4,awaiting score
-F,Harlem,2026-12-07,Regular season,Augusta Christian,False,Home,,,,,,upcoming
+F,Harlem,2026-12-07,Regular season,Augusta Christian,False,Home,,,,,,awaiting score
 F,Harlem,2026-12-11,Regular season,West Laurens,True,Away,,39,51,0.217,-12.2,upcoming
 F,Harlem,2026-12-14,Regular season,Augusta Christian,False,Away,,,,,,upcoming
 F,Harlem,2026-12-15,Regular season,New Hampstead,True,Away,,53,40,0.755,13.3,upcoming
@@ -6131,7 +6131,7 @@ F,North Atlanta,2026-11-20,Regular season,"Lakeside, DeKalb",True,Away,L,37,50,0
 F,North Atlanta,2026-11-21,Regular season,Midtown,True,Home,W,48,37,0.353,-5.6,final
 F,North Atlanta,2026-12-01,Regular season,"Jackson, Atlanta",True,Away,L,45,46,0.752,10.0,final
 F,North Atlanta,2026-12-03,Regular season,South Atlanta,True,Home,W,60,32,0.878,17.1,final
-F,North Atlanta,2026-12-07,Regular season,North Cobb Christian,True,Away,,45,38,0.698,7.3,upcoming
+F,North Atlanta,2026-12-07,Regular season,North Cobb Christian,True,Away,,45,38,0.698,7.3,awaiting score
 F,North Atlanta,2026-12-11,Regular season,Pebblebrook,True,Away,,43,49,0.337,-5.7,upcoming
 F,North Atlanta,2026-12-15,Regular season,Campbell,True,Home,,27,68,0.003,-40.1,upcoming
 F,North Atlanta,2026-12-18,Regular season,Gainesville,True,Neutral,,27,64,0.005,-37.1,upcoming
@@ -6201,7 +6201,7 @@ F,North Cobb Christian,2026-11-23,Regular season,TBA @ North Murray,False,Away,,
 F,North Cobb Christian,2026-11-23,Regular season,North Murray,True,Away,L,30,39,0.064,-24.8,final
 F,North Cobb Christian,2026-12-01,Regular season,North Cobb,True,Away,,25,64,0.004,-39.6,awaiting score
 F,North Cobb Christian,2026-12-05,Regular season,Gordon Lee,True,Away,,32,51,0.114,-18.3,awaiting score
-F,North Cobb Christian,2026-12-07,Regular season,North Atlanta,True,Home,,38,45,0.302,-7.3,upcoming
+F,North Cobb Christian,2026-12-07,Regular season,North Atlanta,True,Home,,38,45,0.302,-7.3,awaiting score
 F,North Cobb Christian,2026-12-08,Regular season,Haralson County,True,Home,,48,29,0.902,18.7,upcoming
 F,North Cobb Christian,2026-12-11,Regular season,Lovett,True,Away,,45,39,0.645,5.3,upcoming
 F,North Cobb Christian,2026-12-15,Regular season,Wesleyan,True,Away,,37,49,0.215,-12.1,upcoming
@@ -6929,7 +6929,7 @@ F,Pike County,2026-11-24,Regular season,Schley County,True,Home,L,28,33,0.302,-1
 F,Pike County,2026-12-01,Regular season,Crawford County,True,Away,W,51,17,0.921,23.6,final
 F,Pike County,2026-12-03,Regular season,Harris County,True,Away,L,50,64,0.03,-29.9,final
 F,Pike County,2026-12-05,Regular season,Jordan,True,Home,,62,19,0.997,43.4,awaiting score
-F,Pike County,2026-12-07,Regular season,Crawford County,True,Home,,57,24,0.99,32.9,upcoming
+F,Pike County,2026-12-07,Regular season,Crawford County,True,Home,,57,24,0.99,32.9,awaiting score
 F,Pike County,2026-12-10,Regular season,ACE Charter,True,Away,,35,44,0.286,-9.5,upcoming
 F,Pike County,2026-12-11,Regular season,Whitewater,True,Home,,41,44,0.436,-2.4,upcoming
 F,Pike County,2026-12-15,Regular season,"Central, Macon",True,Home,,30,44,0.171,-14.0,upcoming
@@ -8816,7 +8816,7 @@ F,Union County,2026-11-13,Regular season,Towns County,True,Home,W,87,23,0.911,27
 F,Union County,2026-11-20,Regular season,Towns County,True,Away,W,78,19,0.999,45.7,final
 F,Union County,2026-11-24,Regular season,Fannin County,True,Home,W,80,64,0.805,16.8,final
 F,Union County,2026-11-27,Regular season,Lumpkin County,True,Neutral,,56,44,0.79,12.5,awaiting score
-F,Union County,2026-12-07,Regular season,Murphy High School NC,False,Away,,,,,,upcoming
+F,Union County,2026-12-07,Regular season,Murphy High School NC,False,Away,,,,,,awaiting score
 F,Union County,2026-12-11,Regular season,Coahulla Creek,True,Home,,66,41,0.95,25.1,upcoming
 F,Union County,2026-12-15,Regular season,Ringgold,True,Away,,61,49,0.791,12.2,upcoming
 F,Union County,2026-12-22,Regular season,Dawson County,True,Neutral,,73,37,0.993,36.4,upcoming
@@ -11704,7 +11704,7 @@ M,Crawford County,2026-11-21,Regular season,Georgia Military College,True,Away,W
 M,Crawford County,2026-11-30,Regular season,Tattnall Square,False,Away,,,,,,awaiting score
 M,Crawford County,2026-12-01,Regular season,Pike County,True,Home,W,51,37,0.344,-6.6,final
 M,Crawford County,2026-12-03,Regular season,Perry,True,Home,L,35,52,0.157,-13.5,final
-M,Crawford County,2026-12-07,Regular season,Pike County,True,Away,,51,49,0.545,1.6,upcoming
+M,Crawford County,2026-12-07,Regular season,Pike County,True,Away,,51,49,0.545,1.6,awaiting score
 M,Crawford County,2026-12-08,Regular season,Webster County,True,Home,,66,36,0.984,30.0,upcoming
 M,Crawford County,2026-12-11,Regular season,"Central, Talbotton",True,Away,,54,57,0.428,-2.5,upcoming
 M,Crawford County,2026-12-15,Regular season,Taylor County,True,Away,,33,69,0.007,-36.3,upcoming
@@ -11819,7 +11819,7 @@ M,Cross Keys,2026-11-13,Regular season,Holy Spirit Prep,False,Away,L,26,62,,,fin
 M,Cross Keys,2026-11-17,Regular season,Academe of Oaks,False,Away,W,47,37,,,final
 M,Cross Keys,2026-11-20,Regular season,Utopian Academy,True,Away,L,10,78,0.31,-8.1,final
 M,Cross Keys,2026-12-01,Regular season,Howard School,False,Away,W,46,39,,,final
-M,Cross Keys,2026-12-07,Regular season,Convenant Christian,False,Away,,,,,,upcoming
+M,Cross Keys,2026-12-07,Regular season,Convenant Christian,False,Away,,,,,,awaiting score
 M,Cross Keys,2026-12-15,Regular season,Cottage,False,Home,,,,,,upcoming
 M,Cross Keys,2026-12-18,Regular season,Heritage Prep,False,Home,,,,,,upcoming
 M,Cross Keys,2027-01-05,Regular season,Flint River Academy,False,Home,,,,,,upcoming
@@ -16814,7 +16814,7 @@ M,Pierce County,2027-02-12,Regular season,Islands,True,Away,,54,51,0.57,2.7,upco
 M,Pike County,2026-12-01,Regular season,Crawford County,True,Away,L,37,51,0.656,6.6,final
 M,Pike County,2026-12-03,Regular season,Harris County,True,Away,L,40,67,0.196,-13.4,final
 M,Pike County,2026-12-05,Regular season,Jordan,True,Home,,47,56,0.278,-8.7,awaiting score
-M,Pike County,2026-12-07,Regular season,Crawford County,True,Home,,49,51,0.455,-1.6,upcoming
+M,Pike County,2026-12-07,Regular season,Crawford County,True,Home,,49,51,0.455,-1.6,awaiting score
 M,Pike County,2026-12-10,Regular season,ACE Charter,True,Away,,45,69,0.067,-23.6,upcoming
 M,Pike County,2026-12-11,Regular season,Whitewater,True,Home,,39,82,0.002,-42.9,upcoming
 M,Pike County,2026-12-15,Regular season,"Central, Macon",True,Home,,34,67,0.011,-32.7,upcoming
