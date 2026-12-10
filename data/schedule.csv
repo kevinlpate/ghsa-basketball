@@ -1218,7 +1218,7 @@ F,Cedartown,2026-11-23,Regular season,Lumpkin County,True,Neutral,L,20,53,0.071,
 F,Cedartown,2026-11-24,Regular season,Whitewater,True,Neutral,L,47,53,0.344,-7.0,final
 F,Cedartown,2026-12-01,Regular season,Temple,True,Home,W,51,42,0.437,-2.5,final
 F,Cedartown,2026-12-08,Regular season,Cass,True,Away,,39,47,0.298,-7.7,awaiting score
-F,Cedartown,2026-12-09,Regular season,Harrison,True,Home,,52,41,0.772,10.8,upcoming
+F,Cedartown,2026-12-09,Regular season,Harrison,True,Home,,52,41,0.772,10.8,awaiting score
 F,Cedartown,2026-12-15,Regular season,Allatoona,True,Home,,49,34,0.85,15.1,upcoming
 F,Cedartown,2026-12-18,Regular season,"Cedar Bluff,Alabama",False,Home,,,,,,upcoming
 F,Cedartown,2026-12-28,Regular season,"Hilburn Patterson Inv, Handley, Alabama",False,Home,,,,,,upcoming
@@ -1266,7 +1266,7 @@ F,Central Gwinnett,2026-11-19,Regular season,North Gwinnett,True,Away,W,47,40,0.
 F,Central Gwinnett,2026-12-01,Regular season,Grayson,True,Away,L,16,63,0.052,-23.6,final
 F,Central Gwinnett,2026-12-04,Regular season,Mill Creek,True,Away,,53,49,0.623,4.3,awaiting score
 F,Central Gwinnett,2026-12-08,Regular season,Buford,True,Home,,44,60,0.125,-16.5,awaiting score
-F,Central Gwinnett,2026-12-09,Regular season,Rockdale County,True,Away,,53,44,0.757,9.7,upcoming
+F,Central Gwinnett,2026-12-09,Regular season,Rockdale County,True,Away,,53,44,0.757,9.7,awaiting score
 F,Central Gwinnett,2026-12-11,Regular season,Archer,True,Home,,40,56,0.111,-16.8,upcoming
 F,Central Gwinnett,2026-12-18,Regular season,Lassiter,True,Neutral,,46,44,0.568,2.4,upcoming
 F,Central Gwinnett,2026-12-19,Regular season,Wheeler,True,Neutral,,61,33,0.978,28.8,upcoming
@@ -1801,7 +1801,7 @@ F,Columbus,2026-11-16,Regular season,"Northside, Columbus",True,Away,L,24,64,0.2
 F,Columbus,2026-11-20,Regular season,Brookstone,False,Home,W,47,45,,,final
 F,Columbus,2026-11-24,Regular season,Peach County,True,Home,W,50,31,0.604,5.1,final
 F,Columbus,2026-12-04,Regular season,Kendrick,True,Home,W,48,30,0.866,16.4,final
-F,Columbus,2026-12-09,Regular season,Harris County,True,Away,,38,63,0.04,-25.7,upcoming
+F,Columbus,2026-12-09,Regular season,Harris County,True,Away,,38,63,0.04,-25.7,awaiting score
 F,Columbus,2026-12-12,Regular season,Westover,True,Away,,40,47,0.314,-7.6,upcoming
 F,Columbus,2026-12-15,Regular season,Dougherty,True,Home,,43,49,0.325,-6.7,upcoming
 F,Columbus,2026-12-18,Regular season,Monroe,True,Away,,29,74,0.001,-45.0,upcoming
@@ -1895,7 +1895,7 @@ F,Crawford County,2026-11-30,Regular season,Tattnall Square,False,Away,,,,,,awai
 F,Crawford County,2026-12-01,Regular season,Pike County,True,Home,L,17,51,0.079,-23.6,final
 F,Crawford County,2026-12-03,Regular season,Perry,True,Home,L,30,61,0.001,-46.2,final
 F,Crawford County,2026-12-07,Regular season,Pike County,True,Away,,24,57,0.01,-32.9,awaiting score
-F,Crawford County,2026-12-09,Regular season,Jordan,True,Away,,46,36,0.726,9.3,upcoming
+F,Crawford County,2026-12-09,Regular season,Jordan,True,Away,,46,36,0.726,9.3,awaiting score
 F,Crawford County,2026-12-11,Regular season,"Central, Talbotton",True,Away,,37,54,0.125,-16.4,upcoming
 F,Crawford County,2026-12-15,Regular season,Taylor County,True,Away,,28,60,0.023,-31.9,upcoming
 F,Crawford County,2026-12-18,Regular season,Schley County,True,Home,,23,58,0.007,-35.0,upcoming
@@ -2581,7 +2581,7 @@ F,East Forsyth,2026-11-24,Regular season,Shiloh,True,Home,W,49,22,0.744,10.4,fin
 F,East Forsyth,2026-12-01,Regular season,Jackson County,True,Home,W,51,43,0.556,2.1,final
 F,East Forsyth,2026-12-04,Regular season,Dawson County,True,Home,W,52,49,0.836,13.8,final
 F,East Forsyth,2026-12-08,Regular season,Fideles Christian,False,Away,,,,,,awaiting score
-F,East Forsyth,2026-12-09,Regular season,Stephens County,True,Home,,49,50,0.484,-0.6,upcoming
+F,East Forsyth,2026-12-09,Regular season,Stephens County,True,Home,,49,50,0.484,-0.6,awaiting score
 F,East Forsyth,2026-12-15,Regular season,Winder-Barrow,True,Away,,39,55,0.118,-16.4,upcoming
 F,East Forsyth,2026-12-18,Regular season,North Oconee,True,Away,,30,70,0.002,-39.9,upcoming
 F,East Forsyth,2026-12-28,Regular season,TBA,False,Home,,,,,,upcoming
@@ -3085,7 +3085,7 @@ F,Galloway,2026-12-01,Regular season,North Oconee,True,Away,L,50,61,0.306,-8.0,f
 F,Galloway,2026-12-02,Regular season,Athens Academy,True,Away,L,50,59,0.633,5.6,final
 F,Galloway,2026-12-04,Regular season,Whitefield Academy,True,Home,,54,45,0.734,9.4,awaiting score
 F,Galloway,2026-12-08,Regular season,Weber School,True,Away,,85,10,1.0,75.2,awaiting score
-F,Galloway,2026-12-09,Regular season,Woodward Academy,True,Away,,64,50,0.833,14.1,upcoming
+F,Galloway,2026-12-09,Regular season,Woodward Academy,True,Away,,64,50,0.833,14.1,awaiting score
 F,Galloway,2026-12-11,Regular season,Kings Ridge,True,Away,,68,27,0.995,40.8,upcoming
 F,Galloway,2026-12-19,Regular season,Creekview,True,Neutral,,42,47,0.379,-4.4,upcoming
 F,Galloway,2027-01-01,Regular season,She Got GAME,False,Home,,,,,,upcoming
@@ -3634,7 +3634,7 @@ F,Harris County,2026-11-21,Regular season,"Northside, Columbus",True,Away,L,51,5
 F,Harris County,2026-12-01,Regular season,Troup County,True,Away,L,52,55,0.717,11.1,final
 F,Harris County,2026-12-03,Regular season,Pike County,True,Home,W,64,50,0.97,29.9,final
 F,Harris County,2026-12-05,Regular season,Callaway,True,Away,,56,42,0.806,14.3,awaiting score
-F,Harris County,2026-12-09,Regular season,Columbus,True,Home,,63,38,0.96,25.7,upcoming
+F,Harris County,2026-12-09,Regular season,Columbus,True,Home,,63,38,0.96,25.7,awaiting score
 F,Harris County,2026-12-12,Regular season,Hardaway,True,Home,,64,45,0.885,18.7,upcoming
 F,Harris County,2026-12-28,Regular season,Stockbridge,True,Away,,81,29,1.0,52.1,upcoming
 F,Harris County,2026-12-29,Regular season,Alexander,True,Neutral,,49,50,0.472,-1.0,upcoming
@@ -3658,7 +3658,7 @@ F,Harrison,2026-11-19,Regular season,South Cobb,True,Away,L,32,57,0.193,-15.3,fi
 F,Harrison,2026-11-20,Regular season,Denmark,True,Away,L,43,53,0.091,-22.6,final
 F,Harrison,2026-12-01,Regular season,Alpharetta,True,Home,W,41,29,0.617,4.5,final
 F,Harrison,2026-12-04,Regular season,Villa Rica,True,Home,,40,66,0.044,-25.4,awaiting score
-F,Harrison,2026-12-09,Regular season,Cedartown,True,Away,,41,52,0.228,-10.8,upcoming
+F,Harrison,2026-12-09,Regular season,Cedartown,True,Away,,41,52,0.228,-10.8,awaiting score
 F,Harrison,2026-12-11,Regular season,Campbell,True,Away,,19,78,0.0,-58.8,upcoming
 F,Harrison,2026-12-15,Regular season,McEachern,True,Away,,22,80,0.0,-58.4,upcoming
 F,Harrison,2026-12-17,Regular season,"Woodland, Cartersville",True,Away,,49,36,0.818,12.6,upcoming
@@ -4372,7 +4372,7 @@ F,Jonesboro,2027-02-19,Regular season,Stockbridge,True,Away,,65,33,0.986,32.2,up
 F,Jordan,2026-12-01,Regular season,"Central, Talbotton",True,Home,L,30,74,0.366,-6.4,final
 F,Jordan,2026-12-04,Regular season,Chattahoochee County,True,Home,L,26,31,0.152,-18.5,final
 F,Jordan,2026-12-05,Regular season,Pike County,True,Away,,19,62,0.003,-43.4,awaiting score
-F,Jordan,2026-12-09,Regular season,Crawford County,True,Home,,36,46,0.274,-9.3,upcoming
+F,Jordan,2026-12-09,Regular season,Crawford County,True,Home,,36,46,0.274,-9.3,awaiting score
 F,Jordan,2026-12-10,Regular season,Calvary Christian,False,Home,,,,,,upcoming
 F,Jordan,2026-12-12,Regular season,Handley,False,Away,,,,,,upcoming
 F,Jordan,2026-12-16,Regular season,Pike County,True,Home,,20,61,0.005,-40.9,upcoming
@@ -5492,7 +5492,7 @@ F,Meadowcreek,2027-02-12,Regular season,Chamblee,True,Home,,12,68,0.0,-55.8,upco
 F,Metter,2026-12-01,Regular season,Swainsboro,True,Home,,52,55,0.45,-2.5,awaiting score
 F,Metter,2026-12-04,Regular season,Claxton,True,Home,,66,30,0.95,35.8,awaiting score
 F,Metter,2026-12-05,Regular season,Tattnall County,True,Away,,48,50,0.454,-2.2,awaiting score
-F,Metter,2026-12-09,Regular season,Treutlen,True,Home,,71,26,0.981,44.9,upcoming
+F,Metter,2026-12-09,Regular season,Treutlen,True,Home,,71,26,0.981,44.9,awaiting score
 F,Metter,2026-12-11,Regular season,Savannah Christian,True,Home,,68,31,0.958,37.5,upcoming
 F,Metter,2026-12-12,Regular season,Vidalia,True,Away,,63,44,0.85,19.5,upcoming
 F,Metter,2026-12-15,Regular season,Screven County,True,Home,,61,52,0.682,9.0,upcoming
@@ -6978,7 +6978,7 @@ F,Portal,2026-11-23,Regular season,Long County,True,Neutral,L,16,54,0.088,-29.3,
 F,Portal,2026-11-28,Regular season,Swainsboro,True,Away,L,17,64,0.023,-40.6,final
 F,Portal,2026-12-02,Regular season,Statesboro,True,Home,L,18,60,0.0,-54.2,final
 F,Portal,2026-12-04,Regular season,Savannah,True,Home,W,36,20,0.442,-2.9,final
-F,Portal,2026-12-09,Regular season,Bulloch Academy,False,Away,,,,,,upcoming
+F,Portal,2026-12-09,Regular season,Bulloch Academy,False,Away,,,,,,awaiting score
 F,Portal,2026-12-11,Regular season,Wheeler County,True,Home,,26,45,0.142,-18.0,upcoming
 F,Portal,2026-12-15,Regular season,Southeast Bulloch,True,Home,,45,39,0.659,6.3,upcoming
 F,Portal,2026-12-18,Regular season,Long County,True,Home,,22,54,0.018,-32.0,upcoming
@@ -7328,7 +7328,7 @@ F,Rockdale County,2026-11-17,Regular season,Peachtree Ridge,True,Home,L,42,44,0.
 F,Rockdale County,2026-12-01,Regular season,M. L. King,True,Home,W,76,74,0.823,13.6,final
 F,Rockdale County,2026-12-04,Regular season,Pebblebrook,True,Away,L,43,54,0.697,7.0,final
 F,Rockdale County,2026-12-05,Regular season,"Heritage, Conyers",True,Home,,54,43,0.778,10.9,awaiting score
-F,Rockdale County,2026-12-09,Regular season,Central Gwinnett,True,Home,,44,53,0.243,-9.7,upcoming
+F,Rockdale County,2026-12-09,Regular season,Central Gwinnett,True,Home,,44,53,0.243,-9.7,awaiting score
 F,Rockdale County,2026-12-11,Regular season,Drew Charter School,True,Home,,49,46,0.607,3.8,upcoming
 F,Rockdale County,2026-12-18,Regular season,Cross Creek,True,Away,,31,57,0.032,-26.3,upcoming
 F,Rockdale County,2027-01-05,Regular season,South Gwinnett,True,Home,,37,60,0.043,-23.8,upcoming
@@ -8181,7 +8181,7 @@ F,Stephens County,2026-11-23,Regular season,Seckinger,True,Home,W,61,27,0.661,7.
 F,Stephens County,2026-11-28,Regular season,East Hall,True,Home,W,61,39,0.833,15.4,final
 F,Stephens County,2026-12-04,Regular season,West Hall,True,Home,W,59,37,0.846,15.0,final
 F,Stephens County,2026-12-05,Regular season,Mountain View,True,Home,,63,26,0.995,36.6,awaiting score
-F,Stephens County,2026-12-09,Regular season,East Forsyth,True,Away,,50,49,0.516,0.6,upcoming
+F,Stephens County,2026-12-09,Regular season,East Forsyth,True,Away,,50,49,0.516,0.6,awaiting score
 F,Stephens County,2026-12-11,Regular season,West Hall,True,Away,,51,36,0.856,14.7,upcoming
 F,Stephens County,2026-12-14,Regular season,Mill Creek,True,Home,,52,53,0.491,-0.3,upcoming
 F,Stephens County,2026-12-18,Regular season,Lumpkin County,True,Away,,38,52,0.183,-13.6,upcoming
@@ -8634,7 +8634,7 @@ F,Towns County,2027-02-02,Regular season,Greene County,True,Away,,48,41,0.69,7.4
 F,Towns County,2027-02-05,Regular season,Lake Oconee Academy,True,Home,,42,37,0.62,4.6,upcoming
 F,Treutlen,2026-12-04,Regular season,Bryan County,True,Away,,29,61,0.048,-32.1,awaiting score
 F,Treutlen,2026-12-05,Regular season,Johnson County,True,Home,,41,47,0.39,-6.1,awaiting score
-F,Treutlen,2026-12-09,Regular season,Metter,True,Away,,26,71,0.019,-44.9,upcoming
+F,Treutlen,2026-12-09,Regular season,Metter,True,Away,,26,71,0.019,-44.9,awaiting score
 F,Treutlen,2026-12-12,Regular season,East Laurens,True,Away,,20,72,0.009,-51.7,upcoming
 F,Treutlen,2026-12-15,Regular season,Emanuel County Institute,True,Away,,26,60,0.057,-34.3,upcoming
 F,Treutlen,2026-12-18,Regular season,Bryan County,True,Home,,30,60,0.063,-29.6,upcoming
@@ -9722,7 +9722,7 @@ F,Woodward Academy,2026-11-19,Regular season,Hebron Christian,True,Home,L,51,69,
 F,Woodward Academy,2026-11-21,Regular season,"Carver, Columbus",True,Neutral,L,65,68,0.691,7.9,final
 F,Woodward Academy,2026-12-01,Regular season,Morrow,True,Home,L,53,72,0.277,-9.0,final
 F,Woodward Academy,2026-12-04,Regular season,Hughes,True,Away,,51,61,0.258,-9.6,awaiting score
-F,Woodward Academy,2026-12-09,Regular season,Galloway,True,Home,,50,64,0.167,-14.1,upcoming
+F,Woodward Academy,2026-12-09,Regular season,Galloway,True,Home,,50,64,0.167,-14.1,awaiting score
 F,Woodward Academy,2026-12-11,Regular season,Tri-Cities,True,Home,,63,59,0.625,4.5,upcoming
 F,Woodward Academy,2026-12-12,Regular season,St. Francis,True,Neutral,,49,82,0.013,-33.0,upcoming
 F,Woodward Academy,2026-12-15,Regular season,"Northside, Columbus",True,Away,,53,60,0.328,-6.5,upcoming
@@ -11020,7 +11020,7 @@ M,Cedartown,2026-11-24,Regular season,Sonoraville,True,Away,L,69,72,0.338,-6.5,f
 M,Cedartown,2026-12-01,Regular season,Temple,True,Home,L,48,53,0.508,0.3,final
 M,Cedartown,2026-12-04,Regular season,Bremen,True,Away,,50,60,0.255,-9.5,awaiting score
 M,Cedartown,2026-12-08,Regular season,Cass,True,Away,,67,61,0.683,6.6,awaiting score
-M,Cedartown,2026-12-09,Regular season,Harrison,True,Home,,47,66,0.077,-19.3,upcoming
+M,Cedartown,2026-12-09,Regular season,Harrison,True,Home,,47,66,0.077,-19.3,awaiting score
 M,Cedartown,2026-12-15,Regular season,Allatoona,True,Home,,53,62,0.258,-8.7,upcoming
 M,Cedartown,2026-12-18,Regular season,"Cedar Bluff, Alabama",False,Home,,,,,,upcoming
 M,Cedartown,2026-12-28,Regular season,"Hilburn Patterson Inv, Hokes Bluff, Alabama",False,Home,,,,,,upcoming
@@ -11069,7 +11069,7 @@ M,Central Gwinnett,2026-12-01,Regular season,Grayson,True,Away,L,46,87,0.005,-35
 M,Central Gwinnett,2026-12-04,Regular season,Mill Creek,True,Away,,48,75,0.023,-26.4,awaiting score
 M,Central Gwinnett,2026-12-05,Regular season,Tucker,True,Neutral,,59,72,0.171,-12.6,awaiting score
 M,Central Gwinnett,2026-12-08,Regular season,Buford,True,Home,,52,69,0.109,-16.7,awaiting score
-M,Central Gwinnett,2026-12-09,Regular season,Rockdale County,True,Away,,51,70,0.082,-18.4,upcoming
+M,Central Gwinnett,2026-12-09,Regular season,Rockdale County,True,Away,,51,70,0.082,-18.4,awaiting score
 M,Central Gwinnett,2026-12-11,Regular season,Archer,True,Home,,55,63,0.277,-7.7,upcoming
 M,Central Gwinnett,2026-12-19,Regular season,Kings Ridge,True,Neutral,,58,63,0.375,-4.4,upcoming
 M,Central Gwinnett,2026-12-22,Regular season,KIPP Atlanta Collegiate,True,Away,,59,79,0.074,-20.1,upcoming
@@ -11612,7 +11612,7 @@ M,Columbus,2026-11-16,Regular season,"Northside, Columbus",True,Away,L,55,58,0.6
 M,Columbus,2026-11-20,Regular season,Brookstone,False,Home,L,52,59,,,final
 M,Columbus,2026-11-24,Regular season,Baldwin,True,Home,L,46,68,0.058,-23.8,final
 M,Columbus,2026-12-04,Regular season,Kendrick,True,Away,L,42,68,0.062,-21.3,final
-M,Columbus,2026-12-09,Regular season,Harris County,True,Away,,50,57,0.311,-6.9,upcoming
+M,Columbus,2026-12-09,Regular season,Harris County,True,Away,,50,57,0.311,-6.9,awaiting score
 M,Columbus,2026-12-12,Regular season,Westover,True,Away,,32,60,0.027,-27.8,upcoming
 M,Columbus,2026-12-15,Regular season,Dougherty,True,Home,,42,68,0.029,-26.1,upcoming
 M,Columbus,2026-12-18,Regular season,Monroe,True,Away,,40,74,0.008,-34.2,upcoming
@@ -11634,7 +11634,7 @@ M,Columbus,2027-02-05,Regular season,Hardaway,True,Away,,60,49,0.759,11.4,upcomi
 M,Commerce,2026-12-02,Regular season,Alpharetta,True,Home,L,44,64,0.673,7.3,final
 M,Commerce,2026-12-05,Regular season,Lanier Christian Academy,False,Home,,,,,,awaiting score
 M,Commerce,2026-12-08,Regular season,Apalachee,True,Home,,49,52,0.436,-2.3,awaiting score
-M,Commerce,2026-12-09,Regular season,Stephens County,True,Away,,63,59,0.609,4.4,upcoming
+M,Commerce,2026-12-09,Regular season,Stephens County,True,Away,,63,59,0.609,4.4,awaiting score
 M,Commerce,2026-12-11,Regular season,Providence Christian,True,Home,,43,60,0.122,-17.0,upcoming
 M,Commerce,2026-12-12,Regular season,Seneca,False,Home,,,,,,upcoming
 M,Commerce,2026-12-15,Regular season,River Ridge,True,Away,,55,57,0.447,-1.9,upcoming
@@ -12927,7 +12927,7 @@ M,Galloway,2026-11-23,Regular season,Weber School,True,Neutral,,51,69,0.1,-17.4,
 M,Galloway,2026-12-02,Regular season,Athens Academy,True,Away,L,47,74,0.046,-27.9,final
 M,Galloway,2026-12-04,Regular season,Whitefield Academy,True,Home,,52,59,0.303,-7.1,awaiting score
 M,Galloway,2026-12-08,Regular season,Weber School,True,Away,,50,70,0.077,-19.4,awaiting score
-M,Galloway,2026-12-09,Regular season,Woodward Academy,True,Away,,31,87,0.0,-56.5,upcoming
+M,Galloway,2026-12-09,Regular season,Woodward Academy,True,Away,,31,87,0.0,-56.5,awaiting score
 M,Galloway,2026-12-11,Regular season,Kings Ridge,True,Away,,38,73,0.007,-34.8,upcoming
 M,Galloway,2026-12-18,Regular season,Blessed Trinity,True,Away,,40,62,0.06,-22.1,upcoming
 M,Galloway,2026-12-21,Regular season,Orlando,False,Home,,,,,,upcoming
@@ -13502,7 +13502,7 @@ M,Harris County,2026-11-21,Regular season,"Northside, Columbus",True,Away,W,50,4
 M,Harris County,2026-12-01,Regular season,Troup County,True,Away,W,67,66,0.017,-36.5,final
 M,Harris County,2026-12-03,Regular season,Pike County,True,Home,W,67,40,0.804,13.4,final
 M,Harris County,2026-12-05,Regular season,Callaway,True,Away,,55,58,0.408,-3.4,awaiting score
-M,Harris County,2026-12-09,Regular season,Columbus,True,Home,,57,50,0.689,6.9,upcoming
+M,Harris County,2026-12-09,Regular season,Columbus,True,Home,,57,50,0.689,6.9,awaiting score
 M,Harris County,2026-12-11,Regular season,Shaw,True,Home,,52,62,0.238,-10.3,upcoming
 M,Harris County,2026-12-12,Regular season,Hardaway,True,Home,,64,44,0.89,20.3,upcoming
 M,Harris County,2026-12-28,Regular season,Heard County,True,Away,,48,64,0.163,-16.2,upcoming
@@ -13530,7 +13530,7 @@ M,Harrison,2026-11-23,Regular season,Calhoun,True,Home,W,72,65,0.651,6.4,final
 M,Harrison,2026-11-24,Regular season,Buford,True,Home,L,37,56,0.343,-6.0,final
 M,Harrison,2026-12-01,Regular season,North Cobb,True,Home,W,58,49,0.719,8.2,final
 M,Harrison,2026-12-04,Regular season,Villa Rica,True,Home,,57,48,0.734,8.5,awaiting score
-M,Harrison,2026-12-09,Regular season,Cedartown,True,Away,,66,47,0.923,19.3,upcoming
+M,Harrison,2026-12-09,Regular season,Cedartown,True,Away,,66,47,0.923,19.3,awaiting score
 M,Harrison,2026-12-11,Regular season,Campbell,True,Away,,50,53,0.391,-3.7,upcoming
 M,Harrison,2026-12-15,Regular season,McEachern,True,Away,,53,72,0.079,-19.3,upcoming
 M,Harrison,2026-12-17,Regular season,"Woodland, Cartersville",True,Away,,65,48,0.909,17.5,upcoming
@@ -15340,7 +15340,7 @@ M,McNair,2026-12-01,Regular season,South Atlanta,True,Away,L,28,66,0.008,-34.8,f
 M,McNair,2026-12-04,Regular season,Cedar Grove,True,Away,,53,83,0.01,-30.6,awaiting score
 M,McNair,2026-12-05,Regular season,Baldwin,True,Away,,38,72,0.007,-33.2,awaiting score
 M,McNair,2026-12-08,Regular season,Columbia,True,Home,,45,77,0.011,-31.7,awaiting score
-M,McNair,2026-12-09,Regular season,Redan,True,Away,,39,81,0.001,-42.6,upcoming
+M,McNair,2026-12-09,Regular season,Redan,True,Away,,39,81,0.001,-42.6,awaiting score
 M,McNair,2026-12-11,Regular season,"Carver, Atlanta",True,Away,,51,67,0.113,-16.1,upcoming
 M,McNair,2026-12-15,Regular season,W. D. Mohammed,True,Home,,56,61,0.343,-5.3,upcoming
 M,McNair,2027-01-05,Regular season,Cedar Grove,True,Home,,55,81,0.022,-26.6,upcoming
@@ -15380,7 +15380,7 @@ M,Meadowcreek,2027-02-09,Regular season,"Lakeside, DeKalb",True,Home,,68,42,0.96
 M,Meadowcreek,2027-02-12,Regular season,Chamblee,True,Away,,52,62,0.218,-10.5,upcoming
 M,Metter,2026-12-04,Regular season,Claxton,True,Home,,66,55,0.736,11.6,awaiting score
 M,Metter,2026-12-05,Regular season,Tattnall County,True,Away,,59,53,0.623,5.3,awaiting score
-M,Metter,2026-12-09,Regular season,Treutlen,True,Home,,67,56,0.724,10.9,upcoming
+M,Metter,2026-12-09,Regular season,Treutlen,True,Home,,67,56,0.724,10.9,awaiting score
 M,Metter,2026-12-11,Regular season,Savannah Christian,True,Home,,59,58,0.501,0.0,upcoming
 M,Metter,2026-12-12,Regular season,Vidalia,True,Away,,49,54,0.377,-5.3,upcoming
 M,Metter,2026-12-15,Regular season,Screven County,True,Home,,59,56,0.578,3.2,upcoming
@@ -17030,7 +17030,7 @@ M,Redan,2026-11-17,Regular season,Tucker,True,Away,L,58,59,0.625,4.8,final
 M,Redan,2026-11-20,Regular season,Stockbridge,True,Home,W,89,47,0.923,20.7,final
 M,Redan,2026-12-01,Regular season,Locust Grove,True,Away,W,69,43,0.8,11.3,final
 M,Redan,2026-12-08,Regular season,Hapeville,True,Away,,73,39,0.992,34.2,awaiting score
-M,Redan,2026-12-09,Regular season,McNair,True,Home,,81,39,0.999,42.6,upcoming
+M,Redan,2026-12-09,Regular season,McNair,True,Home,,81,39,0.999,42.6,awaiting score
 M,Redan,2026-12-11,Regular season,Columbia,True,Home,,66,58,0.741,8.9,upcoming
 M,Redan,2026-12-15,Regular season,"Carver, Atlanta",True,Away,,72,47,0.968,24.5,upcoming
 M,Redan,2026-12-18,Regular season,Miller Grove,True,Home,,59,47,0.815,11.9,upcoming
@@ -17224,7 +17224,7 @@ M,Rockdale County,2026-11-17,Regular season,Elbert County,True,Away,W,68,29,0.72
 M,Rockdale County,2026-11-27,Regular season,Putnam County,True,Away,W,72,57,0.547,1.6,final
 M,Rockdale County,2026-12-01,Regular season,M. L. King,True,Home,W,64,33,0.84,13.9,final
 M,Rockdale County,2026-12-05,Regular season,"Heritage, Conyers",True,Home,,66,46,0.927,19.4,awaiting score
-M,Rockdale County,2026-12-09,Regular season,Central Gwinnett,True,Home,,70,51,0.918,18.4,upcoming
+M,Rockdale County,2026-12-09,Regular season,Central Gwinnett,True,Home,,70,51,0.918,18.4,awaiting score
 M,Rockdale County,2026-12-11,Regular season,Drew Charter School,True,Home,,63,36,0.98,26.9,upcoming
 M,Rockdale County,2026-12-12,Regular season,Cedar Grove,True,Home,,74,59,0.878,15.1,upcoming
 M,Rockdale County,2026-12-15,Regular season,Elbert County,True,Home,,72,42,0.99,30.6,upcoming
@@ -18113,7 +18113,7 @@ M,Stephens County,2026-11-19,Regular season,Donovan Catholic,False,Home,W,79,23,
 M,Stephens County,2026-11-23,Regular season,Forsyth Central,True,Away,L,70,72,0.074,-23.6,final
 M,Stephens County,2026-12-04,Regular season,West Hall,True,Home,,69,58,0.784,11.6,awaiting score
 M,Stephens County,2026-12-08,Regular season,Chestatee,True,Home,,67,62,0.635,5.1,awaiting score
-M,Stephens County,2026-12-09,Regular season,Commerce,True,Home,,59,63,0.391,-4.4,upcoming
+M,Stephens County,2026-12-09,Regular season,Commerce,True,Home,,59,63,0.391,-4.4,awaiting score
 M,Stephens County,2026-12-11,Regular season,West Hall,True,Away,,67,60,0.698,7.7,upcoming
 M,Stephens County,2026-12-15,Regular season,Hebron Christian,True,Home,,52,82,0.024,-30.0,upcoming
 M,Stephens County,2026-12-18,Regular season,Lumpkin County,True,Away,,56,67,0.221,-11.4,upcoming
@@ -18575,7 +18575,7 @@ M,Towns County,2027-02-02,Regular season,Greene County,True,Away,,42,66,0.045,-2
 M,Towns County,2027-02-05,Regular season,Lake Oconee Academy,True,Home,,46,45,0.514,0.5,upcoming
 M,Treutlen,2026-12-04,Regular season,Bryan County,True,Away,,57,61,0.412,-3.9,awaiting score
 M,Treutlen,2026-12-05,Regular season,Johnson County,True,Home,,63,64,0.498,-0.1,awaiting score
-M,Treutlen,2026-12-09,Regular season,Metter,True,Away,,56,67,0.276,-10.9,upcoming
+M,Treutlen,2026-12-09,Regular season,Metter,True,Away,,56,67,0.276,-10.9,awaiting score
 M,Treutlen,2026-12-12,Regular season,East Laurens,True,Away,,53,72,0.142,-19.6,upcoming
 M,Treutlen,2026-12-15,Regular season,Emanuel County Institute,True,Away,,67,54,0.761,13.0,upcoming
 M,Treutlen,2026-12-18,Regular season,Bryan County,True,Home,,60,59,0.502,0.1,upcoming
@@ -19740,7 +19740,7 @@ M,Woodward Academy,2026-11-28,Regular season,Eagles Landing Christian,True,Neutr
 M,Woodward Academy,2026-12-02,Regular season,Morrow,True,Home,W,57,41,0.942,22.0,final
 M,Woodward Academy,2026-12-04,Regular season,Hughes,True,Away,,58,56,0.574,2.7,awaiting score
 M,Woodward Academy,2026-12-08,Regular season,Lovejoy,True,Away,,86,47,0.998,39.7,awaiting score
-M,Woodward Academy,2026-12-09,Regular season,Galloway,True,Home,,87,31,1.0,56.5,upcoming
+M,Woodward Academy,2026-12-09,Regular season,Galloway,True,Home,,87,31,1.0,56.5,awaiting score
 M,Woodward Academy,2026-12-11,Regular season,Tri-Cities,True,Home,,71,65,0.666,5.9,upcoming
 M,Woodward Academy,2026-12-15,Regular season,"Northside, Columbus",True,Away,,88,38,1.0,50.4,upcoming
 M,Woodward Academy,2026-12-17,Regular season,McIntosh,True,Away,,81,43,0.997,38.7,upcoming

@@ -1,11 +1,4 @@
 gender,date,round,neutral,home,home_class,home_record,home_power,home_resume_rank,away,away_class,away_record,away_power,away_resume_rank,home_pts,away_pts,favorite,p_favorite,p_home,spread
-F,2026-12-09,Regular season,False,East Forsyth,5A,8-0,8.7,7,Stephens County,3A,6-0,10.5,11,49,50,Stephens County,0.516,0.484,0.6
-F,2026-12-09,Regular season,False,Jordan,3A,0-2,-43.1,50,Crawford County,A,0-6,-32.6,50,36,46,Crawford County,0.726,0.274,9.3
-F,2026-12-09,Regular season,False,Rockdale County,7A,4-2,6.7,29,Central Gwinnett,7A,5-1,17.7,20,44,53,Central Gwinnett,0.757,0.243,9.7
-F,2026-12-09,Regular season,False,Cedartown,5A,2-3,-7.4,42,Harrison,7A,2-2,-16.9,45,52,41,Cedartown,0.772,0.772,10.8
-F,2026-12-09,Regular season,False,Woodward Academy,6A,0-5,20.7,49,Galloway,Private,1-3,36.1,22,50,64,Galloway,0.833,0.167,14.1
-F,2026-12-09,Regular season,False,Harris County,5A,2-2,20.0,31,Columbus,4A,5-1,-4.4,14,63,38,Harris County,0.96,0.96,25.7
-F,2026-12-09,Regular season,False,Metter,2A,0-0,9.5,,Treutlen,A,0-0,-34.1,,71,26,Metter,0.981,0.981,44.9
 F,2026-12-10,Regular season,False,North Clayton,4A,0-4,-22.5,55,Hapeville,3A,0-0,-20.4,,39,40,Hapeville,0.518,0.482,0.8
 F,2026-12-10,Regular season,False,Lambert,7A,7-2,11.5,15,Cherokee Bluff,4A,1-3,7.8,27,48,43,Lambert,0.637,0.637,5.0
 F,2026-12-10,Regular season,False,Mary Persons,4A,1-3,-10.0,42,Social Circle,2A,2-3,-14.4,21,45,39,Mary Persons,0.656,0.656,5.7
@@ -417,13 +410,10 @@ F,2026-12-15,Regular season,False,Jefferson,5A,4-1,26.1,10,Flowery Branch,5A,2-5
 F,2026-12-15,Regular season,False,Washington-Wilkes,A,1-3,10.2,14,Glenn Hills,2A,0-4,-54.7,38,76,10,Washington-Wilkes,1.0,1.0,66.1
 F,2026-12-15,Regular season,False,Gordon Lee,2A,4-2,7.8,17,Gordon Central,2A,1-6,-44.0,40,70,17,Gordon Lee,1.0,1.0,53.1
 F,2026-12-15,Regular season,False,McEachern,7A,3-2,40.2,10,Harrison,7A,2-2,-16.9,45,80,22,McEachern,1.0,1.0,58.4
-M,2026-12-09,Regular season,False,Stephens County,3A,2-1,-7.1,38,Commerce,2A,0-1,-0.7,22,59,63,Commerce,0.609,0.391,4.4
-M,2026-12-09,Regular season,False,Harris County,5A,3-0,-12.5,22,Columbus,4A,2-4,-17.5,44,57,50,Harris County,0.689,0.689,6.9
-M,2026-12-09,Regular season,False,Metter,2A,0-0,-3.3,,Treutlen,A,0-0,-12.3,,67,56,Metter,0.724,0.724,10.9
-M,2026-12-09,Regular season,False,Rockdale County,7A,7-0,21.0,6,Central Gwinnett,7A,1-5,4.5,42,70,51,Rockdale County,0.918,0.918,18.4
-M,2026-12-09,Regular season,False,Cedartown,5A,2-3,-7.9,46,Harrison,7A,5-1,13.5,14,47,66,Harrison,0.923,0.077,19.3
-M,2026-12-09,Regular season,False,Redan,3A,3-4,19.9,21,McNair,3A,1-5,-20.7,48,81,39,Redan,0.999,0.999,42.6
-M,2026-12-09,Regular season,False,Woodward Academy,6A,3-1,30.6,1,Galloway,Private,1-3,-23.9,28,87,31,Woodward Academy,1.0,1.0,56.5
+F,2026-12-16,Regular season,False,Houston County,6A,0-4,-20.3,62,"Central, Talbotton",A,3-3,-17.4,8,42,43,"Central, Talbotton",0.546,0.454,1.6
+F,2026-12-16,Regular season,False,Monroe Area,4A,3-1,-6.0,15,East Hall,4A,1-5,-9.7,37,48,43,Monroe Area,0.631,0.631,5.0
+F,2026-12-16,Regular season,False,Southwest,3A,2-0,-0.7,23,"Westside, Macon",4A,0-4,-8.5,50,58,49,Southwest,0.734,0.734,9.1
+F,2026-12-16,Regular season,False,Jordan,3A,0-2,-43.1,50,Pike County,3A,1-2,-0.9,34,20,61,Pike County,0.995,0.005,40.9
 M,2026-12-10,Regular season,False,Islands,3A,1-3,-13.2,47,New Hampstead,4A,1-3,-11.4,47,51,50,Islands,0.505,0.505,0.2
 M,2026-12-10,Regular season,False,Lambert,7A,6-2,14.2,21,Cherokee Bluff,4A,2-2,6.7,32,67,57,Lambert,0.757,0.757,9.5
 M,2026-12-10,Regular season,False,Rutland,3A,3-4,-5.2,37,Howard,4A,2-4,-14.3,34,57,46,Rutland,0.802,0.802,11.1
@@ -844,3 +834,6 @@ M,2026-12-15,Regular season,False,Cedar Grove,3A,3-4,7.9,10,Towers,3A,0-4,-34.8,
 M,2026-12-15,Regular season,False,Clarkston,4A,0-5,-51.6,54,Centennial,5A,1-4,-4.6,45,29,74,Centennial,1.0,0.0,45.0
 M,2026-12-15,Regular season,False,Chattahoochee County,A,2-0,7.5,3,Webster County,A,0-5,-54.7,50,89,25,Chattahoochee County,1.0,1.0,64.2
 M,2026-12-15,Regular season,False,"Northside, Columbus",6A,1-6,-21.7,63,Woodward Academy,6A,3-1,30.6,1,38,88,Woodward Academy,1.0,0.0,50.4
+M,2026-12-16,Regular season,False,Monroe Area,4A,3-0,-2.1,16,East Hall,4A,2-3,8.4,12,63,72,East Hall,0.721,0.279,8.5
+M,2026-12-16,Regular season,False,Jordan,3A,2-2,-19.5,41,Pike County,3A,0-2,-30.2,50,58,45,Jordan,0.804,0.804,12.7
+M,2026-12-16,Regular season,False,Southwest,3A,3-0,15.5,16,"Westside, Macon",4A,0-4,-22.7,51,87,47,Southwest,0.998,0.998,40.1
