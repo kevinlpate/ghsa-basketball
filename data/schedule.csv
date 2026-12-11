@@ -1,7 +1,7 @@
 gender,team,date,round,opponent,opp_ghsa,site,result,pts_for,pts_against,pregame_win_prob,pregame_margin,status
 F,ACE Charter,2026-11-30,Regular season,Lamar County,True,Home,L,41,48,0.188,-17.0,final
 F,ACE Charter,2026-12-08,Regular season,Lamar County,True,Away,,38,52,0.187,-13.6,awaiting score
-F,ACE Charter,2026-12-10,Regular season,Pike County,True,Home,,44,35,0.714,9.5,upcoming
+F,ACE Charter,2026-12-10,Regular season,Pike County,True,Home,,44,35,0.714,9.5,awaiting score
 F,ACE Charter,2026-12-12,Regular season,Georgia Military College,True,Away,,53,23,0.962,30.6,upcoming
 F,ACE Charter,2026-12-15,Regular season,Jasper County,True,Away,,53,26,0.928,26.3,upcoming
 F,ACE Charter,2026-12-18,Regular season,Jasper County,True,Home,,54,25,0.945,28.8,upcoming
@@ -1526,7 +1526,7 @@ F,Cherokee Bluff,2026-11-23,Regular season,Apalachee,True,Neutral,W,54,37,0.932,
 F,Cherokee Bluff,2026-11-24,Regular season,Buford,True,Neutral,L,44,77,0.057,-31.7,final
 F,Cherokee Bluff,2026-12-04,Regular season,Banks County,True,Home,,45,48,0.421,-3.0,awaiting score
 F,Cherokee Bluff,2026-12-08,Regular season,Flowery Branch,True,Away,,59,24,0.992,35.2,awaiting score
-F,Cherokee Bluff,2026-12-10,Regular season,Lambert,True,Away,,43,48,0.363,-5.0,upcoming
+F,Cherokee Bluff,2026-12-10,Regular season,Lambert,True,Away,,43,48,0.363,-5.0,awaiting score
 F,Cherokee Bluff,2026-12-15,Regular season,Dawson County,True,Away,,54,46,0.698,7.6,upcoming
 F,Cherokee Bluff,2026-12-17,Regular season,Lanier Christian Academy,False,Home,,,,,,upcoming
 F,Cherokee Bluff,2026-12-21,Regular season,Rabun County,True,Home,,40,57,0.144,-16.6,upcoming
@@ -2786,7 +2786,7 @@ F,Elite Scholars Academy,2026-11-21,Regular season,Washington,True,Away,L,33,60,
 F,Elite Scholars Academy,2026-12-01,Regular season,Kings Ridge,True,Away,L,35,74,0.01,-41.9,final
 F,Elite Scholars Academy,2026-12-04,Regular season,Cross Keys,True,Home,,46,45,0.52,0.9,awaiting score
 F,Elite Scholars Academy,2026-12-08,Regular season,Greenville,True,Home,,33,74,0.017,-41.0,awaiting score
-F,Elite Scholars Academy,2026-12-10,Regular season,"Mt. Zion, Jonesboro",True,Away,,25,69,0.003,-43.9,upcoming
+F,Elite Scholars Academy,2026-12-10,Regular season,"Mt. Zion, Jonesboro",True,Away,,25,69,0.003,-43.9,awaiting score
 F,Elite Scholars Academy,2026-12-11,Regular season,Bowdon,True,Home,,31,74,0.007,-42.6,upcoming
 F,Elite Scholars Academy,2026-12-12,Regular season,Lake Oconee Academy,True,Home,,30,55,0.056,-25.6,upcoming
 F,Elite Scholars Academy,2026-12-15,Regular season,Atlanta International,True,Away,,41,47,0.334,-6.9,upcoming
@@ -3174,7 +3174,7 @@ F,Glascock County,2026-12-01,Regular season,Warren County,True,Home,W,47,41,0.19
 F,Glascock County,2026-12-02,Regular season,Jefferson County,True,Home,W,38,18,0.85,20.2,final
 F,Glascock County,2026-12-03,Regular season,Edmund Burke Academy,False,Away,L,31,49,,,final
 F,Glascock County,2026-12-08,Regular season,Briarwood Academy,False,Home,,,,,,awaiting score
-F,Glascock County,2026-12-10,Regular season,David Emanuel Academy,False,Away,,,,,,upcoming
+F,Glascock County,2026-12-10,Regular season,David Emanuel Academy,False,Away,,,,,,awaiting score
 F,Glascock County,2026-12-11,Regular season,Wilkinson County,True,Home,,48,34,0.814,14.7,upcoming
 F,Glascock County,2026-12-15,Regular season,Lake Oconee Academy,True,Home,,37,34,0.582,3.1,upcoming
 F,Glascock County,2026-12-16,Regular season,Briarwood Academy,False,Away,,,,,,upcoming
@@ -3542,7 +3542,7 @@ F,Hapeville,2026-11-21,Regular season,Hiram,True,Neutral,,29,58,0.055,-29.4,awai
 F,Hapeville,2026-12-01,Regular season,Eagles Landing,True,Away,,34,51,0.176,-17.3,awaiting score
 F,Hapeville,2026-12-04,Regular season,Towers,True,Away,,44,34,0.694,9.5,awaiting score
 F,Hapeville,2026-12-08,Regular season,Redan,True,Home,,39,42,0.418,-3.8,awaiting score
-F,Hapeville,2026-12-10,Regular season,North Clayton,True,Away,,40,39,0.518,0.8,upcoming
+F,Hapeville,2026-12-10,Regular season,North Clayton,True,Away,,40,39,0.518,0.8,awaiting score
 F,Hapeville,2026-12-15,Regular season,Miller Grove,True,Home,,43,46,0.433,-3.1,upcoming
 F,Hapeville,2026-12-19,Regular season,"Westside, Augusta",True,Away,,46,38,0.665,8.1,upcoming
 F,Hapeville,2027-01-05,Regular season,Columbia,True,Neutral,,21,75,0.002,-53.5,upcoming
@@ -3936,7 +3936,7 @@ F,Howard,2026-11-20,Regular season,Southwest,True,Home,L,29,55,0.239,-12.2,final
 F,Howard,2026-12-01,Regular season,Peach County,True,Home,W,37,29,0.487,-0.5,final
 F,Howard,2026-12-04,Regular season,Southwest,True,Away,,36,55,0.098,-18.8,awaiting score
 F,Howard,2026-12-08,Regular season,"Central, Macon",True,Home,,22,54,0.012,-31.2,awaiting score
-F,Howard,2026-12-10,Regular season,Rutland,True,Away,,40,55,0.133,-15.4,upcoming
+F,Howard,2026-12-10,Regular season,Rutland,True,Away,,40,55,0.133,-15.4,awaiting score
 F,Howard,2026-12-18,Regular season,Mary Persons,True,Away,,38,48,0.258,-9.4,upcoming
 F,Howard,2027-01-05,Regular season,Troup County,True,Home,,27,60,0.015,-32.9,upcoming
 F,Howard,2027-01-06,Regular season,West Laurens,True,Away,,33,54,0.076,-21.1,upcoming
@@ -4005,7 +4005,7 @@ F,Islands,2026-11-23,Regular season,Southeast Bulloch,True,Away,L,17,62,0.104,-2
 F,Islands,2026-11-24,Regular season,Liberty County,True,Neutral,L,8,70,0.002,-53.8,final
 F,Islands,2026-12-01,Regular season,Woodville-Tompkins,True,Home,L,7,58,0.006,-38.4,final
 F,Islands,2026-12-04,Regular season,Savannah Christian,True,Home,,19,55,0.027,-35.7,awaiting score
-F,Islands,2026-12-10,Regular season,New Hampstead,True,Home,,20,58,0.011,-38.6,upcoming
+F,Islands,2026-12-10,Regular season,New Hampstead,True,Home,,20,58,0.011,-38.6,awaiting score
 F,Islands,2026-12-15,Regular season,Toombs County,True,Away,,16,63,0.001,-47.8,upcoming
 F,Islands,2026-12-18,Regular season,New Hampstead,True,Neutral,,19,59,0.009,-39.9,upcoming
 F,Islands,2027-01-02,Regular season,Appling County,True,Away,,10,79,0.0,-69.3,upcoming
@@ -4373,7 +4373,7 @@ F,Jordan,2026-12-01,Regular season,"Central, Talbotton",True,Home,L,30,74,0.366,
 F,Jordan,2026-12-04,Regular season,Chattahoochee County,True,Home,L,26,31,0.152,-18.5,final
 F,Jordan,2026-12-05,Regular season,Pike County,True,Away,,19,62,0.003,-43.4,awaiting score
 F,Jordan,2026-12-09,Regular season,Crawford County,True,Home,,36,46,0.274,-9.3,awaiting score
-F,Jordan,2026-12-10,Regular season,Calvary Christian,False,Home,,,,,,upcoming
+F,Jordan,2026-12-10,Regular season,Calvary Christian,False,Home,,,,,,awaiting score
 F,Jordan,2026-12-12,Regular season,Handley,False,Away,,,,,,upcoming
 F,Jordan,2026-12-16,Regular season,Pike County,True,Home,,20,61,0.005,-40.9,upcoming
 F,Jordan,2026-12-18,Regular season,Calvary Christian,False,Away,,,,,,upcoming
@@ -4419,7 +4419,7 @@ F,KIPP Atlanta Collegiate,2026-12-01,Regular season,Mays,True,Home,,71,14,1.0,56
 F,KIPP Atlanta Collegiate,2026-12-04,Regular season,"Jackson, Atlanta",True,Away,,52,35,0.867,16.7,awaiting score
 F,KIPP Atlanta Collegiate,2026-12-05,Regular season,Hardaway,True,Home,,56,48,0.697,8.1,awaiting score
 F,KIPP Atlanta Collegiate,2026-12-08,Regular season,Lovett,True,Home,,60,33,0.964,26.5,awaiting score
-F,KIPP Atlanta Collegiate,2026-12-10,Regular season,Wesleyan,True,Home,,53,43,0.719,9.1,upcoming
+F,KIPP Atlanta Collegiate,2026-12-10,Regular season,Wesleyan,True,Home,,53,43,0.719,9.1,awaiting score
 F,KIPP Atlanta Collegiate,2026-12-12,Regular season,Thomson,True,Home,,46,40,0.639,5.4,upcoming
 F,KIPP Atlanta Collegiate,2026-12-15,Regular season,Therrell,True,Away,,53,35,0.883,18.1,upcoming
 F,KIPP Atlanta Collegiate,2026-12-22,Regular season,"Carver, Columbus",True,Away,,43,57,0.185,-13.1,upcoming
@@ -4707,7 +4707,7 @@ F,Lambert,2026-11-23,Regular season,Buford,True,Neutral,L,29,64,0.078,-26.5,fina
 F,Lambert,2026-11-24,Regular season,Apalachee,True,Neutral,W,60,45,0.977,30.3,final
 F,Lambert,2026-12-01,Regular season,Peachtree Ridge,True,Away,W,42,39,0.752,9.6,final
 F,Lambert,2026-12-04,Regular season,Duluth,True,Away,W,55,28,0.976,27.0,final
-F,Lambert,2026-12-10,Regular season,Cherokee Bluff,True,Home,,48,43,0.637,5.0,upcoming
+F,Lambert,2026-12-10,Regular season,Cherokee Bluff,True,Home,,48,43,0.637,5.0,awaiting score
 F,Lambert,2026-12-18,Regular season,Chestatee,True,Home,,45,46,0.49,-0.4,upcoming
 F,Lambert,2026-12-28,Regular season,Elbert County,True,Neutral,,36,56,0.081,-19.9,upcoming
 F,Lambert,2027-01-08,Regular season,North Forsyth,True,Home,,43,57,0.157,-13.8,upcoming
@@ -5300,7 +5300,7 @@ F,Mary Persons,2026-11-21,Regular season,Perry,True,Away,L,35,61,0.35,-7.7,final
 F,Mary Persons,2026-11-23,Regular season,Social Circle,True,Away,L,40,50,0.739,12.3,final
 F,Mary Persons,2026-11-24,Regular season,Jackson,True,Home,W,53,40,0.861,23.5,final
 F,Mary Persons,2026-11-28,Regular season,South Effingham,True,Neutral,L,29,44,0.018,-32.7,final
-F,Mary Persons,2026-12-10,Regular season,Social Circle,True,Home,,45,39,0.656,5.7,upcoming
+F,Mary Persons,2026-12-10,Regular season,Social Circle,True,Home,,45,39,0.656,5.7,awaiting score
 F,Mary Persons,2026-12-11,Regular season,Griffin,True,Away,,35,51,0.137,-16.2,upcoming
 F,Mary Persons,2026-12-12,Regular season,McDonough,True,Away,,50,35,0.854,15.2,upcoming
 F,Mary Persons,2026-12-15,Regular season,"Westside, Macon",True,Home,,51,52,0.495,-0.2,upcoming
@@ -5948,7 +5948,7 @@ F,"Mt. Zion, Jonesboro",2026-11-23,Regular season,M. L. King,True,Away,,47,50,0.
 F,"Mt. Zion, Jonesboro",2026-12-01,Regular season,Sandy Creek,True,Away,,26,70,0.005,-43.9,awaiting score
 F,"Mt. Zion, Jonesboro",2026-12-05,Regular season,Whitewater,True,Home,,42,47,0.389,-4.3,awaiting score
 F,"Mt. Zion, Jonesboro",2026-12-08,Regular season,Hampton,True,Away,,50,48,0.545,1.8,awaiting score
-F,"Mt. Zion, Jonesboro",2026-12-10,Regular season,Elite Scholars Academy,True,Home,,69,25,0.997,43.9,upcoming
+F,"Mt. Zion, Jonesboro",2026-12-10,Regular season,Elite Scholars Academy,True,Home,,69,25,0.997,43.9,awaiting score
 F,"Mt. Zion, Jonesboro",2026-12-11,Regular season,"Woodland, Stockbridge",True,Away,,35,55,0.081,-20.1,upcoming
 F,"Mt. Zion, Jonesboro",2026-12-15,Regular season,Drew Charter School,True,Away,,41,49,0.289,-8.3,upcoming
 F,"Mt. Zion, Jonesboro",2027-01-01,Regular season,Drew,True,Neutral,,44,48,0.391,-4.2,upcoming
@@ -6013,7 +6013,7 @@ F,Murray County,2027-02-12,Regular season,Ringgold,True,Away,,58,40,0.894,18.3,u
 F,New Hampstead,2026-11-13,Regular season,Islands,True,Home,W,57,17,0.8,49.0,final
 F,New Hampstead,2026-12-04,Regular season,Windsor Forest,True,Away,,52,41,0.73,11.2,awaiting score
 F,New Hampstead,2026-12-08,Regular season,Long County,True,Home,,31,59,0.079,-28.4,awaiting score
-F,New Hampstead,2026-12-10,Regular season,Islands,True,Away,,58,20,0.989,38.6,upcoming
+F,New Hampstead,2026-12-10,Regular season,Islands,True,Away,,58,20,0.989,38.6,awaiting score
 F,New Hampstead,2026-12-11,Regular season,Southeast Bulloch,True,Home,,54,44,0.702,9.8,upcoming
 F,New Hampstead,2026-12-15,Regular season,Harlem,True,Home,,40,53,0.245,-13.3,upcoming
 F,New Hampstead,2026-12-17,Regular season,Savannah Christian,True,Away,,46,44,0.53,1.7,upcoming
@@ -6154,7 +6154,7 @@ F,North Clayton,2026-11-21,Regular season,Locust Grove,True,Neutral,L,38,48,0.13
 F,North Clayton,2026-12-01,Regular season,Fayette County,True,Away,L,31,32,0.167,-14.7,final
 F,North Clayton,2026-12-04,Regular season,"Woodland, Stockbridge",True,Home,,25,62,0.005,-37.4,awaiting score
 F,North Clayton,2026-12-05,Regular season,Drew,True,Home,,32,55,0.058,-22.7,awaiting score
-F,North Clayton,2026-12-10,Regular season,Hapeville,True,Home,,39,40,0.482,-0.8,upcoming
+F,North Clayton,2026-12-10,Regular season,Hapeville,True,Home,,39,40,0.482,-0.8,awaiting score
 F,North Clayton,2026-12-11,Regular season,Mays,True,Home,,51,26,0.956,25.0,upcoming
 F,North Clayton,2026-12-19,Regular season,"Jackson, Atlanta",True,Neutral,,32,46,0.17,-14.0,upcoming
 F,North Clayton,2027-01-02,Regular season,Lovejoy,True,Neutral,,36,42,0.34,-5.9,upcoming
@@ -6930,7 +6930,7 @@ F,Pike County,2026-12-01,Regular season,Crawford County,True,Away,W,51,17,0.921,
 F,Pike County,2026-12-03,Regular season,Harris County,True,Away,L,50,64,0.03,-29.9,final
 F,Pike County,2026-12-05,Regular season,Jordan,True,Home,,62,19,0.997,43.4,awaiting score
 F,Pike County,2026-12-07,Regular season,Crawford County,True,Home,,57,24,0.99,32.9,awaiting score
-F,Pike County,2026-12-10,Regular season,ACE Charter,True,Away,,35,44,0.286,-9.5,upcoming
+F,Pike County,2026-12-10,Regular season,ACE Charter,True,Away,,35,44,0.286,-9.5,awaiting score
 F,Pike County,2026-12-11,Regular season,Whitewater,True,Home,,41,44,0.436,-2.4,upcoming
 F,Pike County,2026-12-15,Regular season,"Central, Macon",True,Home,,30,44,0.171,-14.0,upcoming
 F,Pike County,2026-12-16,Regular season,Jordan,True,Away,,61,20,0.995,40.9,upcoming
@@ -7211,7 +7211,7 @@ F,Ridgeland,2026-11-24,Regular season,Christian Heritage,True,Home,W,44,35,0.43,
 F,Ridgeland,2026-12-01,Regular season,North Murray,True,Away,L,50,55,0.65,5.8,final
 F,Ridgeland,2026-12-04,Regular season,LaFayette,True,Home,,52,43,0.726,9.0,awaiting score
 F,Ridgeland,2026-12-08,Regular season,Ringgold,True,Away,,47,57,0.243,-9.7,awaiting score
-F,Ridgeland,2026-12-10,Regular season,Oakwood Christian Academy,False,Away,,,,,,upcoming
+F,Ridgeland,2026-12-10,Regular season,Oakwood Christian Academy,False,Away,,,,,,awaiting score
 F,Ridgeland,2026-12-12,Regular season,Dade County,True,Home,,51,44,0.674,6.3,upcoming
 F,Ridgeland,2026-12-18,Regular season,Northwest Whitfield,True,Away,,54,53,0.501,0.0,upcoming
 F,Ridgeland,2026-12-28,Regular season,River Ridge,True,Neutral,,53,66,0.171,-13.4,upcoming
@@ -7416,7 +7416,7 @@ F,Rutland,2026-11-24,Regular season,Perry,True,Away,L,54,67,0.247,-11.6,final
 F,Rutland,2026-12-01,Regular season,Crisp County,True,Home,W,57,43,0.814,15.0,final
 F,Rutland,2026-12-04,Regular season,"Westside, Macon",True,Home,,58,52,0.658,5.8,awaiting score
 F,Rutland,2026-12-08,Regular season,Crisp County,True,Away,,56,45,0.782,11.4,awaiting score
-F,Rutland,2026-12-10,Regular season,Howard,True,Home,,55,40,0.867,15.4,upcoming
+F,Rutland,2026-12-10,Regular season,Howard,True,Home,,55,40,0.867,15.4,awaiting score
 F,Rutland,2026-12-15,Regular season,Jackson,True,Away,,57,40,0.858,17.4,upcoming
 F,Rutland,2026-12-18,Regular season,Southwest,True,Away,,47,52,0.379,-4.6,upcoming
 F,Rutland,2026-12-28,Regular season,Tri-Cities,True,Neutral,,43,64,0.069,-21.4,upcoming
@@ -7710,7 +7710,7 @@ F,Social Circle,2026-11-28,Regular season,East Jackson,True,Home,W,47,37,0.811,1
 F,Social Circle,2026-12-03,Regular season,Jackson,True,Away,,47,40,0.668,7.0,awaiting score
 F,Social Circle,2026-12-04,Regular season,Walnut Grove,True,Home,,40,36,0.578,3.3,awaiting score
 F,Social Circle,2026-12-08,Regular season,Hebron Christian,True,Away,,12,77,0.0,-65.6,awaiting score
-F,Social Circle,2026-12-10,Regular season,Mary Persons,True,Away,,39,45,0.344,-5.7,upcoming
+F,Social Circle,2026-12-10,Regular season,Mary Persons,True,Away,,39,45,0.344,-5.7,awaiting score
 F,Social Circle,2026-12-12,Regular season,Loganville,True,Away,,29,58,0.022,-29.4,upcoming
 F,Social Circle,2026-12-15,Regular season,Monroe Area,True,Away,,37,47,0.26,-9.7,upcoming
 F,Social Circle,2027-01-05,Regular season,Glenn Hills,True,Home,,56,15,0.997,41.5,upcoming
@@ -8493,7 +8493,7 @@ F,Thomas County Central,2027-02-09,Regular season,Lee County,True,Home,,21,61,0.
 F,Thomas County Central,2027-02-13,Regular season,Houston County,True,Away,,41,28,0.8,13.1,upcoming
 F,Thomasville,2026-12-03,Regular season,Turner County,True,Home,W,62,46,0.808,16.7,final
 F,Thomasville,2026-12-08,Regular season,Bainbridge,True,Away,,55,38,0.849,17.8,awaiting score
-F,Thomasville,2026-12-10,Regular season,Brookwood School (Thomasville),False,Away,,,,,,upcoming
+F,Thomasville,2026-12-10,Regular season,Brookwood School (Thomasville),False,Away,,,,,,awaiting score
 F,Thomasville,2026-12-15,Regular season,Colquitt County,True,Home,,50,48,0.535,1.4,upcoming
 F,Thomasville,2026-12-19,Regular season,Cairo,True,Home,,61,39,0.866,22.1,upcoming
 F,Thomasville,2026-12-28,Regular season,Hoopfest Game 1,False,Home,,,,,,upcoming
@@ -8617,7 +8617,7 @@ F,Towns County,2026-11-17,Regular season,West Hall,True,Home,W,44,36,0.141,-17.2
 F,Towns County,2026-11-20,Regular season,Union County,True,Home,L,19,78,0.001,-45.7,final
 F,Towns County,2026-12-01,Regular season,Southeast Whitfield,True,Away,W,63,37,0.908,20.4,final
 F,Towns County,2026-12-04,Regular season,"Johnson, Gainesville",True,Home,W,59,25,0.997,38.7,final
-F,Towns County,2026-12-10,Regular season,Hayesville High School,False,Away,,,,,,upcoming
+F,Towns County,2026-12-10,Regular season,Hayesville High School,False,Away,,,,,,awaiting score
 F,Towns County,2026-12-11,Regular season,Southeast Whitfield,True,Home,,56,34,0.943,22.1,upcoming
 F,Towns County,2026-12-15,Regular season,West Hall,True,Away,,36,47,0.211,-11.0,upcoming
 F,Towns County,2026-12-28,Regular season,Fannin County,True,Neutral,,35,65,0.021,-30.5,upcoming
@@ -9218,7 +9218,7 @@ F,Wesleyan,2026-11-17,Regular season,Bethlehem Christian Academy,False,Home,L,30
 F,Wesleyan,2026-11-21,Regular season,Valor Christian Academy,False,Home,L,48,57,,,final
 F,Wesleyan,2026-12-01,Regular season,Mt. Pisgah Christian,True,Home,W,48,31,0.953,28.3,final
 F,Wesleyan,2026-12-08,Regular season,Temple,True,Home,,52,40,0.78,12.2,awaiting score
-F,Wesleyan,2026-12-10,Regular season,KIPP Atlanta Collegiate,True,Away,,43,53,0.281,-9.1,upcoming
+F,Wesleyan,2026-12-10,Regular season,KIPP Atlanta Collegiate,True,Away,,43,53,0.281,-9.1,awaiting score
 F,Wesleyan,2026-12-12,Regular season,Providence Christian,True,Home,,42,52,0.238,-10.6,upcoming
 F,Wesleyan,2026-12-15,Regular season,North Cobb Christian,True,Home,,49,37,0.785,12.1,upcoming
 F,Wesleyan,2026-12-18,Regular season,Duluth,True,Neutral,,54,36,0.885,18.0,upcoming
@@ -9762,7 +9762,7 @@ F,Worth County,2027-02-09,Regular season,Crisp County,True,Away,,57,42,0.842,15.
 F,Worth County,2027-02-12,Regular season,Kendrick,True,Home,,52,30,0.923,21.1,upcoming
 M,ACE Charter,2026-11-30,Regular season,Lamar County,True,Home,L,60,65,0.59,4.1,final
 M,ACE Charter,2026-12-08,Regular season,Lamar County,True,Away,,57,65,0.287,-8.1,awaiting score
-M,ACE Charter,2026-12-10,Regular season,Pike County,True,Home,,69,45,0.933,23.6,upcoming
+M,ACE Charter,2026-12-10,Regular season,Pike County,True,Home,,69,45,0.933,23.6,awaiting score
 M,ACE Charter,2026-12-12,Regular season,Georgia Military College,True,Away,,76,40,0.989,35.9,upcoming
 M,ACE Charter,2026-12-15,Regular season,Jasper County,True,Away,,58,56,0.548,1.9,upcoming
 M,ACE Charter,2026-12-18,Regular season,Jasper County,True,Home,,60,54,0.642,5.9,upcoming
@@ -11334,7 +11334,7 @@ M,Cherokee Bluff,2026-11-23,Regular season,"T.L. Hanna High School, Anderson, So
 M,Cherokee Bluff,2026-11-24,Regular season,Wesleyan,True,Neutral,W,73,56,0.826,14.6,final
 M,Cherokee Bluff,2026-12-04,Regular season,Banks County,True,Home,,66,56,0.773,10.3,awaiting score
 M,Cherokee Bluff,2026-12-08,Regular season,Flowery Branch,True,Away,,61,65,0.414,-3.2,awaiting score
-M,Cherokee Bluff,2026-12-10,Regular season,Lambert,True,Away,,57,67,0.243,-9.5,upcoming
+M,Cherokee Bluff,2026-12-10,Regular season,Lambert,True,Away,,57,67,0.243,-9.5,awaiting score
 M,Cherokee Bluff,2026-12-15,Regular season,Dawson County,True,Away,,67,60,0.695,7.0,upcoming
 M,Cherokee Bluff,2026-12-17,Regular season,Lanier Christian Academy,False,Home,,,,,,upcoming
 M,Cherokee Bluff,2026-12-21,Regular season,Rabun County,True,Home,,66,64,0.542,1.6,upcoming
@@ -13015,7 +13015,7 @@ M,Glascock County,2026-12-01,Regular season,Warren County,True,Home,L,17,81,0.01
 M,Glascock County,2026-12-02,Regular season,Jefferson County,True,Home,L,18,81,0.002,-44.6,final
 M,Glascock County,2026-12-03,Regular season,Edmund Burke Academy,False,Away,L,32,50,,,final
 M,Glascock County,2026-12-08,Regular season,Briarwood Academy,False,Home,,,,,,awaiting score
-M,Glascock County,2026-12-10,Regular season,David Emanuel Academy,False,Away,,,,,,upcoming
+M,Glascock County,2026-12-10,Regular season,David Emanuel Academy,False,Away,,,,,,awaiting score
 M,Glascock County,2026-12-11,Regular season,Wilkinson County,True,Home,,37,75,0.005,-38.7,upcoming
 M,Glascock County,2026-12-15,Regular season,Lake Oconee Academy,True,Home,,28,60,0.011,-31.7,upcoming
 M,Glascock County,2026-12-16,Regular season,Briarwood Academy,False,Away,,,,,,upcoming
@@ -13430,7 +13430,7 @@ M,Hapeville,2027-02-12,Regular season,"Carver, Atlanta",True,Away,,49,61,0.207,-
 M,Haralson County,2026-12-01,Regular season,Coosa,True,Home,W,61,31,0.771,12.5,final
 M,Haralson County,2026-12-04,Regular season,Pepperell,True,Home,W,65,52,0.952,27.0,final
 M,Haralson County,2026-12-08,Regular season,North Cobb Christian,True,Away,,39,78,0.005,-38.3,awaiting score
-M,Haralson County,2026-12-10,Regular season,"Ranburne, AL",False,Home,,,,,,upcoming
+M,Haralson County,2026-12-10,Regular season,"Ranburne, AL",False,Home,,,,,,awaiting score
 M,Haralson County,2026-12-11,Regular season,Holy Innocents,True,Away,,41,66,0.044,-25.7,upcoming
 M,Haralson County,2026-12-17,Regular season,"Mt. Zion, Carroll",True,Away,,68,39,0.972,29.1,upcoming
 M,Haralson County,2026-12-18,Regular season,Atlanta Classical,True,Home,,69,43,0.956,26.0,upcoming
@@ -13804,7 +13804,7 @@ M,Howard,2026-11-20,Regular season,Southwest,True,Home,L,42,72,0.069,-23.0,final
 M,Howard,2026-12-01,Regular season,Peach County,True,Home,L,12,74,0.165,-14.7,final
 M,Howard,2026-12-04,Regular season,Southwest,True,Away,,43,75,0.009,-31.8,awaiting score
 M,Howard,2026-12-08,Regular season,"Central, Macon",True,Home,,41,58,0.099,-16.8,awaiting score
-M,Howard,2026-12-10,Regular season,Rutland,True,Away,,46,57,0.198,-11.1,upcoming
+M,Howard,2026-12-10,Regular season,Rutland,True,Away,,46,57,0.198,-11.1,awaiting score
 M,Howard,2026-12-18,Regular season,Mary Persons,True,Away,,38,58,0.077,-19.9,upcoming
 M,Howard,2027-01-05,Regular season,Troup County,True,Home,,56,67,0.223,-10.8,upcoming
 M,Howard,2027-01-06,Regular season,West Laurens,True,Away,,48,57,0.257,-9.0,upcoming
@@ -13874,7 +13874,7 @@ M,Islands,2026-11-23,Regular season,Southeast Bulloch,True,Away,W,59,52,0.529,1.
 M,Islands,2026-11-24,Regular season,First Preparatory Christian Academy,False,Home,L,35,44,,,final
 M,Islands,2026-12-01,Regular season,Woodville-Tompkins,True,Home,L,41,61,0.279,-8.4,final
 M,Islands,2026-12-04,Regular season,Savannah Christian,True,Home,,47,57,0.261,-9.8,awaiting score
-M,Islands,2026-12-10,Regular season,New Hampstead,True,Home,,51,50,0.505,0.2,upcoming
+M,Islands,2026-12-10,Regular season,New Hampstead,True,Home,,51,50,0.505,0.2,awaiting score
 M,Islands,2026-12-15,Regular season,Toombs County,True,Away,,40,57,0.164,-16.2,upcoming
 M,Islands,2026-12-18,Regular season,New Hampstead,True,Neutral,,49,51,0.45,-1.8,upcoming
 M,Islands,2026-12-21,Regular season,Portal,True,Neutral,,32,67,0.009,-34.8,upcoming
@@ -14295,7 +14295,7 @@ M,KIPP Atlanta Collegiate,2026-11-21,Regular season,Pebblebrook,True,Away,W,77,6
 M,KIPP Atlanta Collegiate,2026-12-01,Regular season,Mays,True,Home,,75,68,0.708,7.6,awaiting score
 M,KIPP Atlanta Collegiate,2026-12-04,Regular season,"Jackson, Atlanta",True,Away,,66,60,0.667,6.0,awaiting score
 M,KIPP Atlanta Collegiate,2026-12-08,Regular season,Lovett,True,Home,,77,61,0.871,16.0,awaiting score
-M,KIPP Atlanta Collegiate,2026-12-10,Regular season,Wesleyan,True,Home,,80,49,0.987,30.7,upcoming
+M,KIPP Atlanta Collegiate,2026-12-10,Regular season,Wesleyan,True,Home,,80,49,0.987,30.7,awaiting score
 M,KIPP Atlanta Collegiate,2026-12-11,Regular season,"Desoto, TX",False,Home,,,,,,upcoming
 M,KIPP Atlanta Collegiate,2026-12-12,Regular season,"White Station, TN",False,Away,,,,,,upcoming
 M,KIPP Atlanta Collegiate,2026-12-15,Regular season,Therrell,True,Away,,63,58,0.638,5.1,upcoming
@@ -14584,7 +14584,7 @@ M,Lambert,2026-11-21,Regular season,Cambridge,True,Neutral,L,38,59,0.577,2.9,fin
 M,Lambert,2026-11-23,Regular season,River Ridge,True,Neutral,W,81,59,0.824,13.8,final
 M,Lambert,2026-11-24,Regular season,Pickens,True,Away,W,72,62,0.575,2.8,final
 M,Lambert,2026-12-04,Regular season,Duluth,True,Away,W,71,41,0.922,18.7,final
-M,Lambert,2026-12-10,Regular season,Cherokee Bluff,True,Home,,67,57,0.757,9.5,upcoming
+M,Lambert,2026-12-10,Regular season,Cherokee Bluff,True,Home,,67,57,0.757,9.5,awaiting score
 M,Lambert,2026-12-12,Regular season,Flowery Branch,True,Neutral,,67,61,0.674,6.3,upcoming
 M,Lambert,2026-12-19,Regular season,Osborne,True,Away,,62,58,0.59,3.1,upcoming
 M,Lambert,2026-12-28,Regular season,Johns Creek,True,Neutral,,64,65,0.456,-1.5,upcoming
@@ -15264,7 +15264,7 @@ M,McEachern,2026-11-14,Regular season,Grayson,True,Neutral,L,63,72,0.545,1.9,fin
 M,McEachern,2026-11-21,Regular season,Wheeler,True,Neutral,W,69,67,0.351,-5.8,final
 M,McEachern,2026-11-27,Regular season,Eagles Landing Christian,True,Neutral,L,70,82,0.838,14.3,final
 M,McEachern,2026-12-05,Regular season,Alexander,True,Neutral,,70,63,0.69,7.0,awaiting score
-M,McEachern,2026-12-10,Regular season,Mellinium High School,False,Home,,,,,,upcoming
+M,McEachern,2026-12-10,Regular season,Mellinium High School,False,Home,,,,,,awaiting score
 M,McEachern,2026-12-11,Regular season,Sunny Lope High School,False,Home,,,,,,upcoming
 M,McEachern,2026-12-15,Regular season,Harrison,True,Home,,72,53,0.921,19.3,upcoming
 M,McEachern,2026-12-28,Regular season,TBA,False,Home,,,,,,upcoming
@@ -15894,7 +15894,7 @@ M,New Hampstead,2026-11-23,Regular season,Groves,True,Neutral,L,46,67,0.442,-2.5
 M,New Hampstead,2026-11-24,Regular season,"Johnson, Savannah",True,Neutral,L,39,52,0.412,-4.1,final
 M,New Hampstead,2026-12-04,Regular season,Windsor Forest,True,Away,,58,56,0.561,2.1,awaiting score
 M,New Hampstead,2026-12-08,Regular season,Long County,True,Home,,43,68,0.047,-25.7,awaiting score
-M,New Hampstead,2026-12-10,Regular season,Islands,True,Away,,50,51,0.495,-0.2,upcoming
+M,New Hampstead,2026-12-10,Regular season,Islands,True,Away,,50,51,0.495,-0.2,awaiting score
 M,New Hampstead,2026-12-11,Regular season,Southeast Bulloch,True,Away,,60,56,0.62,4.4,upcoming
 M,New Hampstead,2026-12-15,Regular season,Harlem,True,Home,,49,70,0.076,-20.4,upcoming
 M,New Hampstead,2026-12-17,Regular season,Savannah Christian,True,Away,,48,60,0.219,-11.9,upcoming
@@ -16815,7 +16815,7 @@ M,Pike County,2026-12-01,Regular season,Crawford County,True,Away,L,37,51,0.656,
 M,Pike County,2026-12-03,Regular season,Harris County,True,Away,L,40,67,0.196,-13.4,final
 M,Pike County,2026-12-05,Regular season,Jordan,True,Home,,47,56,0.278,-8.7,awaiting score
 M,Pike County,2026-12-07,Regular season,Crawford County,True,Home,,49,51,0.455,-1.6,awaiting score
-M,Pike County,2026-12-10,Regular season,ACE Charter,True,Away,,45,69,0.067,-23.6,upcoming
+M,Pike County,2026-12-10,Regular season,ACE Charter,True,Away,,45,69,0.067,-23.6,awaiting score
 M,Pike County,2026-12-11,Regular season,Whitewater,True,Home,,39,82,0.002,-42.9,upcoming
 M,Pike County,2026-12-15,Regular season,"Central, Macon",True,Home,,34,67,0.011,-32.7,upcoming
 M,Pike County,2026-12-16,Regular season,Jordan,True,Away,,45,58,0.196,-12.7,upcoming
@@ -17104,7 +17104,7 @@ M,Ridgeland,2026-12-01,Regular season,North Murray,True,Away,L,48,52,0.115,-17.5
 M,Ridgeland,2026-12-04,Regular season,LaFayette,True,Home,,64,51,0.837,13.7,awaiting score
 M,Ridgeland,2026-12-05,Regular season,Lakeview-Ft. Oglethorpe,True,Away,,51,62,0.191,-11.4,awaiting score
 M,Ridgeland,2026-12-08,Regular season,Ringgold,True,Away,,53,64,0.186,-11.8,awaiting score
-M,Ridgeland,2026-12-10,Regular season,Oakwood Christian Academy,False,Away,,,,,,upcoming
+M,Ridgeland,2026-12-10,Regular season,Oakwood Christian Academy,False,Away,,,,,,awaiting score
 M,Ridgeland,2026-12-12,Regular season,Dade County,True,Home,,57,62,0.341,-5.5,upcoming
 M,Ridgeland,2026-12-18,Regular season,Coahulla Creek,True,Neutral,,53,70,0.096,-17.0,upcoming
 M,Ridgeland,2026-12-19,Regular season,Murray County,True,Neutral,,45,76,0.011,-31.7,upcoming
@@ -17311,7 +17311,7 @@ M,Rutland,2026-11-28,Regular season,Monroe,True,Neutral,L,51,67,0.033,-27.7,fina
 M,Rutland,2026-12-01,Regular season,Crisp County,True,Home,W,74,58,0.259,-10.5,final
 M,Rutland,2026-12-04,Regular season,"Westside, Macon",True,Home,,69,49,0.928,19.4,awaiting score
 M,Rutland,2026-12-08,Regular season,Crisp County,True,Away,,60,62,0.441,-2.1,awaiting score
-M,Rutland,2026-12-10,Regular season,Howard,True,Home,,57,46,0.802,11.1,upcoming
+M,Rutland,2026-12-10,Regular season,Howard,True,Home,,57,46,0.802,11.1,awaiting score
 M,Rutland,2026-12-15,Regular season,Jackson,True,Home,,66,49,0.87,16.7,upcoming
 M,Rutland,2026-12-18,Regular season,Southwest,True,Away,,51,73,0.049,-22.7,upcoming
 M,Rutland,2026-12-19,Regular season,Sumter County,True,Neutral,,45,57,0.169,-12.7,upcoming
@@ -17333,7 +17333,7 @@ M,STEAM Academy,2026-11-20,Regular season,Heritage Christian Academy,False,Away,
 M,STEAM Academy,2026-11-24,Regular season,Bulloch Academy,False,Away,,,,,,awaiting score
 M,STEAM Academy,2026-12-02,Regular season,First Presbyterian Christian Academy,False,Away,,,,,,awaiting score
 M,STEAM Academy,2026-12-08,Regular season,Heritage Christian Academy,False,Home,,,,,,awaiting score
-M,STEAM Academy,2026-12-10,Regular season,Veritas Academy,False,Home,,,,,,upcoming
+M,STEAM Academy,2026-12-10,Regular season,Veritas Academy,False,Home,,,,,,awaiting score
 M,STEAM Academy,2026-12-15,Regular season,Ridgeland Secondary Academy of Excellence,False,Away,,,,,,upcoming
 M,STEAM Academy,2026-12-18,Regular season,The Habersham School,False,Away,,,,,,upcoming
 M,STEAM Academy,2026-12-29,Regular season,Betheseda Academy,False,Home,,,,,,upcoming
@@ -17763,7 +17763,7 @@ M,South Forsyth,2026-11-24,Regular season,Mill Creek,True,Neutral,L,50,65,0.033,
 M,South Forsyth,2026-12-01,Regular season,Lassiter,True,Home,W,56,48,0.245,-9.5,final
 M,South Forsyth,2026-12-03,Regular season,Norcross,True,Home,L,48,60,0.231,-10.2,final
 M,South Forsyth,2026-12-05,Regular season,Berkmar,True,Home,,57,64,0.294,-7.3,awaiting score
-M,South Forsyth,2026-12-10,Regular season,Fideles Christian,False,Home,,,,,,upcoming
+M,South Forsyth,2026-12-10,Regular season,Fideles Christian,False,Home,,,,,,awaiting score
 M,South Forsyth,2026-12-14,Regular season,Marist,True,Home,,60,58,0.578,2.7,upcoming
 M,South Forsyth,2026-12-18,Regular season,Buford,True,Neutral,,49,65,0.117,-16.2,upcoming
 M,South Forsyth,2026-12-19,Regular season,Tift County,True,Neutral,,53,61,0.275,-8.2,upcoming
@@ -18433,7 +18433,7 @@ M,Thomas County Central,2027-02-09,Regular season,Lee County,True,Home,,57,67,0.
 M,Thomas County Central,2027-02-13,Regular season,Houston County,True,Away,,59,77,0.092,-18.6,upcoming
 M,Thomasville,2026-12-03,Regular season,Turner County,True,Home,W,67,57,0.498,-0.1,final
 M,Thomasville,2026-12-08,Regular season,Bainbridge,True,Away,,53,61,0.299,-8.2,awaiting score
-M,Thomasville,2026-12-10,Regular season,Brookwood School (Thomasville),False,Away,,,,,,upcoming
+M,Thomasville,2026-12-10,Regular season,Brookwood School (Thomasville),False,Away,,,,,,awaiting score
 M,Thomasville,2026-12-15,Regular season,Colquitt County,True,Home,,63,61,0.56,2.3,upcoming
 M,Thomasville,2026-12-19,Regular season,Cairo,True,Away,,69,63,0.658,6.6,upcoming
 M,Thomasville,2026-12-28,Regular season,Scintilla Charter Academy,True,Home,,82,54,0.964,27.3,upcoming
@@ -18558,7 +18558,7 @@ M,Towns County,2026-11-17,Regular season,West Hall,True,Home,L,47,56,0.537,1.4,f
 M,Towns County,2026-11-20,Regular season,Union County,True,Home,L,43,68,0.154,-14.6,final
 M,Towns County,2026-12-01,Regular season,Southeast Whitfield,True,Away,W,68,54,0.99,33.5,final
 M,Towns County,2026-12-04,Regular season,"Johnson, Gainesville",True,Home,W,64,34,0.911,18.0,final
-M,Towns County,2026-12-10,Regular season,Hayesville High School,False,Away,,,,,,upcoming
+M,Towns County,2026-12-10,Regular season,Hayesville High School,False,Away,,,,,,awaiting score
 M,Towns County,2026-12-11,Regular season,Southeast Whitfield,True,Home,,71,36,0.995,34.2,upcoming
 M,Towns County,2026-12-15,Regular season,West Hall,True,Away,,50,55,0.345,-5.2,upcoming
 M,Towns County,2026-12-28,Regular season,Fannin County,True,Home,,42,61,0.086,-19.3,upcoming
@@ -18961,7 +18961,7 @@ M,Walker,2026-11-20,Regular season,Kennesaw Mountain,True,Away,W,56,49,0.919,20.
 M,Walker,2026-12-04,Regular season,Paideia,True,Home,,74,47,0.974,26.7,awaiting score
 M,Walker,2026-12-05,Regular season,Archer,True,Neutral,,61,53,0.737,8.5,awaiting score
 M,Walker,2026-12-08,Regular season,Fellowship Christian,True,Away,,73,49,0.956,24.0,awaiting score
-M,Walker,2026-12-10,Regular season,Weber School,True,Home,,79,48,0.989,31.2,upcoming
+M,Walker,2026-12-10,Regular season,Weber School,True,Home,,79,48,0.989,31.2,awaiting score
 M,Walker,2026-12-12,Regular season,Campbell,True,Neutral,,61,53,0.707,7.5,upcoming
 M,Walker,2026-12-19,Regular season,"Jackson, Atlanta",True,Neutral,,63,55,0.725,8.1,upcoming
 M,Walker,2026-12-21,Regular season,Chapel Hill,True,Neutral,,63,64,0.49,-0.4,upcoming
@@ -19188,7 +19188,7 @@ M,Weber School,2026-11-23,Regular season,Galloway,True,Neutral,,69,51,0.9,17.4,a
 M,Weber School,2026-11-24,Regular season,Prince Avenue Christian,True,Neutral,L,51,69,0.14,-16.3,final
 M,Weber School,2026-12-01,Regular season,Johns Creek,True,Home,L,65,79,0.059,-21.2,final
 M,Weber School,2026-12-08,Regular season,Galloway,True,Home,,70,50,0.923,19.4,awaiting score
-M,Weber School,2026-12-10,Regular season,Walker,True,Away,,48,79,0.011,-31.2,upcoming
+M,Weber School,2026-12-10,Regular season,Walker,True,Away,,48,79,0.011,-31.2,awaiting score
 M,Weber School,2026-12-12,Regular season,Blessed Trinity,True,Home,,54,55,0.48,-0.7,upcoming
 M,Weber School,2026-12-17,Regular season,Atlanta International,True,Home,,69,51,0.903,17.9,upcoming
 M,Weber School,2027-01-05,Regular season,Forsyth Central,True,Away,,51,64,0.156,-13.3,upcoming
@@ -19231,7 +19231,7 @@ M,Wesleyan,2026-11-23,Regular season,Jefferson,True,Away,W,67,57,0.164,-16.4,fin
 M,Wesleyan,2026-11-24,Regular season,Cherokee Bluff,True,Neutral,L,56,73,0.174,-14.6,final
 M,Wesleyan,2026-12-01,Regular season,Mt. Pisgah Christian,True,Home,W,62,43,0.808,12.2,final
 M,Wesleyan,2026-12-08,Regular season,Temple,True,Home,,53,54,0.481,-0.7,awaiting score
-M,Wesleyan,2026-12-10,Regular season,KIPP Atlanta Collegiate,True,Away,,49,80,0.013,-30.7,upcoming
+M,Wesleyan,2026-12-10,Regular season,KIPP Atlanta Collegiate,True,Away,,49,80,0.013,-30.7,awaiting score
 M,Wesleyan,2026-12-12,Regular season,Providence Christian,True,Home,,43,66,0.043,-22.4,upcoming
 M,Wesleyan,2026-12-15,Regular season,North Cobb Christian,True,Home,,47,79,0.011,-32.3,upcoming
 M,Wesleyan,2027-01-05,Regular season,Blessed Trinity,True,Away,,50,54,0.377,-4.3,upcoming

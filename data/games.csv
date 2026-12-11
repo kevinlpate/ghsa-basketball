@@ -1,12 +1,4 @@
 gender,date,round,neutral,home,home_class,home_record,home_power,home_resume_rank,away,away_class,away_record,away_power,away_resume_rank,home_pts,away_pts,favorite,p_favorite,p_home,spread
-F,2026-12-10,Regular season,False,North Clayton,4A,0-4,-22.5,55,Hapeville,3A,0-0,-20.4,,39,40,Hapeville,0.518,0.482,0.8
-F,2026-12-10,Regular season,False,Lambert,7A,7-2,11.5,15,Cherokee Bluff,4A,1-3,7.8,27,48,43,Lambert,0.637,0.637,5.0
-F,2026-12-10,Regular season,False,Mary Persons,4A,1-3,-10.0,42,Social Circle,2A,2-3,-14.4,21,45,39,Mary Persons,0.656,0.656,5.7
-F,2026-12-10,Regular season,False,ACE Charter,2A,0-1,7.3,26,Pike County,3A,1-2,-0.9,34,44,35,ACE Charter,0.714,0.714,9.5
-F,2026-12-10,Regular season,False,KIPP Atlanta Collegiate,3A,2-1,9.4,15,Wesleyan,Private,2-2,1.5,14,53,43,KIPP Atlanta Collegiate,0.719,0.719,9.1
-F,2026-12-10,Regular season,False,Rutland,3A,4-1,-4.0,20,Howard,4A,3-3,-18.2,38,55,40,Rutland,0.867,0.867,15.4
-F,2026-12-10,Regular season,False,Islands,3A,0-5,-63.6,54,New Hampstead,4A,1-0,-23.8,28,20,58,New Hampstead,0.989,0.011,38.6
-F,2026-12-10,Regular season,False,"Mt. Zion, Jonesboro",4A,1-1,-2.8,33,Elite Scholars Academy,A,0-3,-45.5,46,69,25,"Mt. Zion, Jonesboro",0.997,0.997,43.9
 F,2026-12-11,Regular season,False,Cairo,4A,0-0,-7.2,,Thomas County Central,6A,0-2,-5.9,48,40,41,Thomas County Central,0.5,0.5,0.0
 F,2026-12-11,Regular season,False,Gordon Lee,2A,4-2,7.8,17,Dade County,2A,5-1,8.4,7,44,43,Gordon Lee,0.517,0.517,0.7
 F,2026-12-11,Regular season,False,North Paulding,7A,5-0,51.3,6,Etowah,7A,6-1,53.2,1,52,53,Etowah,0.518,0.482,0.7
@@ -414,12 +406,27 @@ F,2026-12-16,Regular season,False,Houston County,6A,0-4,-20.3,62,"Central, Talbo
 F,2026-12-16,Regular season,False,Monroe Area,4A,3-1,-6.0,15,East Hall,4A,1-5,-9.7,37,48,43,Monroe Area,0.631,0.631,5.0
 F,2026-12-16,Regular season,False,Southwest,3A,2-0,-0.7,23,"Westside, Macon",4A,0-4,-8.5,50,58,49,Southwest,0.734,0.734,9.1
 F,2026-12-16,Regular season,False,Jordan,3A,0-2,-43.1,50,Pike County,3A,1-2,-0.9,34,20,61,Pike County,0.995,0.005,40.9
-M,2026-12-10,Regular season,False,Islands,3A,1-3,-13.2,47,New Hampstead,4A,1-3,-11.4,47,51,50,Islands,0.505,0.505,0.2
-M,2026-12-10,Regular season,False,Lambert,7A,6-2,14.2,21,Cherokee Bluff,4A,2-2,6.7,32,67,57,Lambert,0.757,0.757,9.5
-M,2026-12-10,Regular season,False,Rutland,3A,3-4,-5.2,37,Howard,4A,2-4,-14.3,34,57,46,Rutland,0.802,0.802,11.1
-M,2026-12-10,Regular season,False,ACE Charter,2A,0-1,-8.7,25,Pike County,3A,0-2,-30.2,50,69,45,ACE Charter,0.933,0.933,23.6
-M,2026-12-10,Regular season,False,KIPP Atlanta Collegiate,3A,1-2,22.6,24,Wesleyan,Private,3-3,-6.1,15,80,49,KIPP Atlanta Collegiate,0.987,0.987,30.7
-M,2026-12-10,Regular season,False,Walker,Private,4-0,22.7,7,Weber School,Private,2-5,-6.5,22,79,48,Walker,0.989,0.989,31.2
+F,2026-12-17,Regular season,False,Savannah Christian,Private,0-0,-26.7,,New Hampstead,4A,1-0,-23.8,28,44,46,New Hampstead,0.53,0.47,1.7
+F,2026-12-17,Regular season,False,Atlanta International,Private,0-3,-39.9,32,Weber School,Private,0-4,-40.4,29,40,39,Atlanta International,0.547,0.547,1.8
+F,2026-12-17,Regular season,False,"Mt. Zion, Carroll",2A,1-2,-26.1,24,Haralson County,3A,0-4,-26.7,49,41,40,"Mt. Zion, Carroll",0.547,0.547,1.8
+F,2026-12-17,Regular season,False,Gordon Lee,2A,4-2,7.8,17,Northwest Whitfield,4A,3-2,12.1,12,47,50,Northwest Whitfield,0.579,0.421,3.1
+F,2026-12-17,Regular season,False,Wayne County,5A,2-1,8.4,29,Long County,4A,1-0,5.9,24,42,38,Wayne County,0.587,0.587,3.7
+F,2026-12-17,Regular season,True,North Gwinnett,7A,2-2,7.9,26,Pebblebrook,7A,4-6,3.7,42,45,40,North Gwinnett,0.617,0.617,4.2
+F,2026-12-17,Regular season,True,Dodge County,2A,0-0,-3.2,,Fitzgerald,2A,0-0,9.6,,40,53,Fitzgerald,0.723,0.277,12.8
+F,2026-12-17,Regular season,True,"Central, Carroll",5A,0-3,-1.3,51,Villa Rica,5A,2-1,9.8,14,46,57,Villa Rica,0.768,0.232,11.1
+F,2026-12-17,Regular season,False,"Woodland, Cartersville",5A,1-6,-30.8,57,Harrison,7A,2-2,-16.9,45,36,49,Harrison,0.818,0.182,12.6
+F,2026-12-17,Regular season,False,Berrien,2A,0-5,-16.8,35,Worth County,3A,4-1,0.3,13,36,52,Worth County,0.871,0.129,15.8
+F,2026-12-17,Regular season,False,Chapel Hill,6A,3-1,21.7,26,Banneker,5A,6-1,6.5,11,52,36,Chapel Hill,0.874,0.874,16.5
+F,2026-12-17,Regular season,False,"Jackson, Atlanta",5A,1-3,-8.5,45,Lithonia,5A,4-1,13.4,15,33,53,Lithonia,0.922,0.078,20.7
+F,2026-12-17,Regular season,False,Perry,5A,5-0,10.3,21,Locust Grove,5A,5-2,-10.6,36,59,37,Perry,0.941,0.941,22.2
+F,2026-12-17,Regular season,False,Westminster,Private,4-2,7.8,8,Aquinas,Private,2-0,-17.8,12,48,21,Westminster,0.96,0.96,26.9
+F,2026-12-17,Regular season,False,McIntosh,6A,1-3,-6.1,52,Woodward Academy,6A,0-5,20.7,49,45,71,Woodward Academy,0.961,0.039,25.6
+F,2026-12-17,Regular season,False,Dalton,5A,3-1,39.2,6,Coahulla Creek,3A,2-3,11.5,18,64,35,Dalton,0.975,0.975,28.9
+F,2026-12-17,Regular season,False,Jackson,3A,0-1,-22.7,42,Lithonia,5A,4-1,13.4,15,29,64,Lithonia,0.984,0.016,34.8
+F,2026-12-17,Regular season,False,Stone Mountain,4A,0-2,-27.7,44,Westminster,Private,4-2,7.8,8,20,54,Westminster,0.988,0.012,34.3
+F,2026-12-17,Regular season,False,Washington,2A,1-4,-29.1,39,Drew Charter School,2A,4-4,4.3,5,26,58,Drew Charter School,0.989,0.011,32.1
+F,2026-12-17,Regular season,False,Bowdon,A,0-1,-1.6,27,Lithia Springs,5A,0-6,-39.1,59,65,26,Bowdon,0.992,0.992,38.8
+F,2026-12-17,Regular season,False,Evans,5A,3-0,27.0,13,Harlem,4A,1-2,-9.2,32,67,29,Evans,0.995,0.995,37.5
 M,2026-12-11,Regular season,False,Hiram,6A,3-1,9.8,15,South Paulding,6A,4-1,11.8,2,58,57,Hiram,0.5,0.5,0.0
 M,2026-12-11,Regular season,False,Metter,2A,0-0,-3.3,,Savannah Christian,Private,1-0,-1.4,21,59,58,Metter,0.501,0.501,0.0
 M,2026-12-11,Regular season,False,Cedar Grove,3A,3-4,7.9,10,Miller Grove,3A,2-4,10.0,17,61,62,Miller Grove,0.504,0.496,0.1
@@ -837,3 +844,25 @@ M,2026-12-15,Regular season,False,"Northside, Columbus",6A,1-6,-21.7,63,Woodward
 M,2026-12-16,Regular season,False,Monroe Area,4A,3-0,-2.1,16,East Hall,4A,2-3,8.4,12,63,72,East Hall,0.721,0.279,8.5
 M,2026-12-16,Regular season,False,Jordan,3A,2-2,-19.5,41,Pike County,3A,0-2,-30.2,50,58,45,Jordan,0.804,0.804,12.7
 M,2026-12-16,Regular season,False,Southwest,3A,3-0,15.5,16,"Westside, Macon",4A,0-4,-22.7,51,87,47,Southwest,0.998,0.998,40.1
+M,2026-12-17,Regular season,False,Washington,2A,0-4,-4.0,31,Drew Charter School,2A,1-6,-3.9,23,48,46,Washington,0.555,0.555,1.9
+M,2026-12-17,Regular season,True,Dodge County,2A,0-0,5.6,,Fitzgerald,2A,0-0,13.0,,57,64,Fitzgerald,0.655,0.345,7.3
+M,2026-12-17,Regular season,False,Gordon Lee,2A,3-3,-22.3,36,Northwest Whitfield,4A,0-3,-12.6,53,45,52,Northwest Whitfield,0.706,0.294,7.7
+M,2026-12-17,Regular season,False,Evans,5A,2-1,0.7,25,Harlem,4A,2-2,11.0,11,60,69,Harlem,0.732,0.268,8.4
+M,2026-12-17,Regular season,True,Bryan County,2A,0-1,-10.3,26,Mt. Paran Christian,Private,4-2,-0.6,19,54,64,Mt. Paran Christian,0.739,0.261,9.8
+M,2026-12-17,Regular season,False,Dalton,5A,0-3,-7.8,37,Coahulla Creek,3A,4-0,3.5,11,48,57,Coahulla Creek,0.742,0.258,9.3
+M,2026-12-17,Regular season,False,Savannah Christian,Private,1-0,-1.4,21,New Hampstead,4A,1-3,-11.4,47,60,48,Savannah Christian,0.781,0.781,11.9
+M,2026-12-17,Regular season,False,Perry,5A,3-2,-9.8,38,Locust Grove,5A,1-7,3.1,49,48,59,Locust Grove,0.793,0.207,10.9
+M,2026-12-17,Regular season,False,"Jackson, Atlanta",5A,5-1,14.6,3,Lithonia,5A,5-0,4.6,11,60,48,"Jackson, Atlanta",0.814,0.814,12.0
+M,2026-12-17,Regular season,False,East Paulding,6A,2-1,14.7,19,North Paulding,7A,3-2,1.7,37,64,49,East Paulding,0.859,0.859,15.0
+M,2026-12-17,Regular season,False,Bowdon,A,1-0,4.8,48,Lithia Springs,5A,2-4,-11.7,47,67,49,Bowdon,0.876,0.876,18.5
+M,2026-12-17,Regular season,False,Wayne County,5A,1-1,-4.5,31,Long County,4A,0-1,16.4,28,44,63,Long County,0.887,0.113,18.9
+M,2026-12-17,Regular season,False,Weber School,Private,2-5,-6.5,22,Atlanta International,Private,2-1,-22.4,24,69,51,Weber School,0.903,0.903,17.9
+M,2026-12-17,Regular season,False,"Woodland, Cartersville",5A,3-4,-6.0,42,Harrison,7A,5-1,13.5,14,48,65,Harrison,0.909,0.091,17.5
+M,2026-12-17,Regular season,False,Jackson,3A,0-1,-19.9,39,Lithonia,5A,5-0,4.6,11,46,69,Lithonia,0.934,0.066,22.5
+M,2026-12-17,Regular season,False,Berrien,2A,1-5,-23.8,30,Worth County,3A,5-0,-1.4,19,44,65,Worth County,0.94,0.06,20.5
+M,2026-12-17,Regular season,False,Stone Mountain,4A,1-1,-10.4,14,Westminster,Private,4-2,16.0,11,43,67,Westminster,0.958,0.042,24.4
+M,2026-12-17,Regular season,False,"Mt. Zion, Carroll",2A,0-3,-39.3,35,Haralson County,3A,2-0,-8.2,28,39,68,Haralson County,0.972,0.028,29.1
+M,2026-12-17,Regular season,False,"Central, Carroll",5A,0-3,-26.8,43,Villa Rica,5A,1-3,6.9,29,39,71,Villa Rica,0.988,0.012,31.8
+M,2026-12-17,Regular season,False,McIntosh,6A,0-3,-10.1,61,Woodward Academy,6A,3-1,30.6,1,43,81,Woodward Academy,0.997,0.003,38.7
+M,2026-12-17,Regular season,False,Webster County,A,0-5,-54.7,50,Macon County,A,0-0,-4.9,,30,78,Macon County,0.998,0.002,47.8
+M,2026-12-17,Regular season,False,Westminster,Private,4-2,16.0,11,Aquinas,Private,0-1,-41.7,29,81,22,Westminster,1.0,1.0,59.6
