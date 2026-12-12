@@ -1,164 +1,4 @@
 gender,date,round,neutral,home,home_class,home_record,home_power,home_resume_rank,away,away_class,away_record,away_power,away_resume_rank,home_pts,away_pts,favorite,p_favorite,p_home,spread
-F,2026-12-11,Regular season,False,Cairo,4A,0-0,-7.2,,Thomas County Central,6A,0-2,-5.9,48,40,41,Thomas County Central,0.5,0.5,0.0
-F,2026-12-11,Regular season,False,Gordon Lee,2A,4-2,7.8,17,Dade County,2A,5-1,8.4,7,44,43,Gordon Lee,0.517,0.517,0.7
-F,2026-12-11,Regular season,False,North Paulding,7A,5-0,51.3,6,Etowah,7A,6-1,53.2,1,52,53,Etowah,0.518,0.482,0.7
-F,2026-12-11,Regular season,False,Therrell,3A,0-3,-10.0,48,Temple,3A,1-2,-9.4,43,43,42,Therrell,0.518,0.518,0.7
-F,2026-12-11,Regular season,False,Model,2A,2-1,14.1,6,Armuchee,2A,4-1,16.4,2,44,45,Armuchee,0.528,0.472,1.1
-F,2026-12-11,Regular season,False,Mount Vernon,Private,1-4,-39.9,31,Atlanta International,Private,0-3,-39.9,32,37,36,Mount Vernon,0.531,0.531,1.2
-F,2026-12-11,Regular season,False,Worth County,3A,4-1,0.3,13,Brooks County,2A,2-2,2.8,20,51,52,Brooks County,0.532,0.468,1.2
-F,2026-12-11,Regular season,False,Houston County,6A,0-4,-20.3,62,Peach County,4A,0-2,-20.6,47,36,34,Houston County,0.541,0.541,1.6
-F,2026-12-11,Regular season,False,Telfair County,A,1-1,6.7,18,Bacon County,2A,2-1,5.9,9,48,46,Telfair County,0.556,0.556,2.1
-F,2026-12-11,Regular season,False,Appling County,3A,0-0,4.4,,Wayne County,5A,2-1,8.4,29,41,44,Wayne County,0.558,0.442,2.7
-F,2026-12-11,Regular season,False,Collins Hill,7A,0-4,19.1,40,Dacula,7A,4-2,18.2,25,50,48,Collins Hill,0.559,0.559,2.2
-F,2026-12-11,Regular season,False,Loganville,6A,1-3,13.7,34,Habersham Central,6A,1-4,12.8,38,50,47,Loganville,0.561,0.561,2.2
-F,2026-12-11,Regular season,False,Pike County,3A,1-2,-0.9,34,Whitewater,5A,4-1,2.7,25,41,44,Whitewater,0.564,0.436,2.4
-F,2026-12-11,Regular season,False,Swainsboro,2A,1-0,13.3,19,Laney,2A,4-1,11.6,14,55,52,Swainsboro,0.572,0.572,3.0
-F,2026-12-11,Regular season,False,Chamblee,6A,4-4,-9.5,46,Shiloh,6A,2-4,-5.6,51,40,42,Shiloh,0.576,0.424,2.7
-F,2026-12-11,Regular season,False,Dublin,2A,0-1,-6.5,29,Emanuel County Institute,A,0-0,-1.1,,41,45,Emanuel County Institute,0.583,0.417,4.2
-F,2026-12-11,Regular season,False,Jasper County,2A,0-1,-20.2,25,Jackson,3A,0-1,-22.7,42,45,41,Jasper County,0.583,0.583,3.7
-F,2026-12-11,Regular season,False,Fannin County,2A,1-2,15.3,23,Christian Heritage,Private,2-4,13.2,20,53,50,Fannin County,0.586,0.586,3.3
-F,2026-12-11,Regular season,False,Ware County,5A,3-0,9.3,17,Brantley County,3A,3-1,7.2,26,47,44,Ware County,0.587,0.587,3.4
-F,2026-12-11,Regular season,False,Heard County,2A,0-0,14.9,,Bremen,2A,0-3,12.0,30,51,46,Heard County,0.589,0.589,4.2
-F,2026-12-11,Regular season,False,Bryan County,2A,2-0,-3.3,13,Screven County,2A,3-0,1.8,8,50,54,Screven County,0.593,0.407,3.8
-F,2026-12-11,Regular season,False,Pope,6A,2-5,10.8,44,Lassiter,6A,5-3,15.3,15,44,47,Lassiter,0.595,0.405,3.3
-F,2026-12-11,Regular season,False,Rockdale County,7A,4-2,6.7,29,Drew Charter School,2A,4-4,4.3,5,49,46,Rockdale County,0.607,0.607,3.8
-F,2026-12-11,Regular season,False,Savannah,2A,0-1,-36.0,37,Calvary Day School,Private,0-1,-29.6,27,33,38,Calvary Day School,0.61,0.39,5.1
-F,2026-12-11,Regular season,False,Morgan County,3A,4-4,12.2,16,Putnam County,2A,4-1,17.9,10,42,47,Putnam County,0.622,0.378,4.4
-F,2026-12-11,Regular season,False,Georgia Military College,A,1-1,-24.5,28,Lake Oconee Academy,A,4-1,-18.6,9,34,39,Lake Oconee Academy,0.625,0.375,4.7
-F,2026-12-11,Regular season,False,Woodward Academy,6A,0-5,20.7,49,Tri-Cities,6A,2-3,17.4,30,63,59,Woodward Academy,0.625,0.625,4.5
-F,2026-12-11,Regular season,False,Lovett,Private,0-5,-15.8,30,North Cobb Christian,Private,1-4,-9.3,25,39,45,North Cobb Christian,0.645,0.355,5.3
-F,2026-12-11,Regular season,False,Hiram,6A,4-1,8.9,27,South Paulding,6A,2-2,4.7,42,47,41,Hiram,0.649,0.649,5.5
-F,2026-12-11,Regular season,False,Manchester,A,0-0,-5.8,,Trion,A,4-0,2.6,2,40,47,Trion,0.649,0.351,7.2
-F,2026-12-11,Regular season,False,Franklin County,3A,2-2,3.2,39,Washington-Wilkes,A,1-3,10.2,14,47,53,Washington-Wilkes,0.651,0.349,5.7
-F,2026-12-11,Regular season,False,Cedar Grove,3A,2-2,-23.3,41,Miller Grove,3A,1-3,-16.0,52,38,44,Miller Grove,0.659,0.341,6.0
-F,2026-12-11,Regular season,False,Greene County,A,2-1,-23.9,10,Mitchell County,A,1-1,-16.0,25,40,46,Mitchell County,0.661,0.339,6.6
-F,2026-12-11,Regular season,False,Schley County,A,6-0,3.7,1,Taylor County,A,1-0,-1.9,11,46,40,Schley County,0.662,0.662,6.8
-F,2026-12-11,Regular season,False,Pebblebrook,7A,4-6,3.7,42,North Atlanta,7A,4-3,-0.7,44,49,43,Pebblebrook,0.663,0.663,5.7
-F,2026-12-11,Regular season,False,Berrien,2A,0-5,-16.8,35,Lanier County,A,0-1,-22.8,32,43,36,Berrien,0.671,0.671,7.3
-F,2026-12-11,Regular season,False,Vidalia,2A,0-3,-11.3,33,Toombs County,3A,2-2,-17.1,29,53,46,Vidalia,0.674,0.674,7.1
-F,2026-12-11,Regular season,False,Morrow,6A,3-1,34.4,8,Westlake,7A,0-4,29.0,41,60,53,Morrow,0.675,0.675,6.6
-F,2026-12-11,Regular season,False,Locust Grove,5A,5-2,-10.6,36,Spalding,4A,1-2,-16.3,41,48,41,Locust Grove,0.676,0.676,6.9
-F,2026-12-11,Regular season,False,Alcovy,6A,4-1,10.1,18,"Lakeside, DeKalb",6A,7-1,18.7,19,43,50,"Lakeside, DeKalb",0.698,0.302,7.3
-F,2026-12-11,Regular season,False,Decatur,6A,3-3,5.3,37,Midtown,6A,1-5,-0.7,56,47,40,Decatur,0.698,0.698,7.3
-F,2026-12-11,Regular season,False,New Hampstead,4A,1-0,-23.8,28,Southeast Bulloch,4A,2-2,-32.3,30,54,44,New Hampstead,0.702,0.702,9.8
-F,2026-12-11,Regular season,False,Aquinas,Private,2-0,-17.8,12,Lincoln County,A,0-2,-7.7,29,37,46,Lincoln County,0.704,0.296,8.8
-F,2026-12-11,Regular season,False,Twiggs County,A,1-1,-38.8,22,Johnson County,A,0-0,-26.8,,36,46,Johnson County,0.706,0.294,10.7
-F,2026-12-11,Regular season,False,Creekview,6A,5-1,40.5,2,Woodstock,6A,6-1,34.1,4,49,42,Creekview,0.709,0.709,7.7
-F,2026-12-11,Regular season,False,"Jackson, Atlanta",5A,1-3,-8.5,45,East Coweta,7A,2-4,-15.3,46,48,40,"Jackson, Atlanta",0.711,0.711,8.0
-F,2026-12-11,Regular season,False,"Westside, Augusta",3A,1-2,-29.8,44,Richmond Academy,5A,2-2,-20.5,43,43,51,Richmond Academy,0.714,0.286,8.0
-F,2026-12-11,Regular season,False,South Cobb,6A,3-4,-3.3,55,Osborne,6A,2-3,6.2,32,36,44,Osborne,0.721,0.279,8.2
-F,2026-12-11,Regular season,False,McDonough,4A,1-6,-26.5,53,Fayette County,4A,1-5,-17.0,54,35,43,Fayette County,0.724,0.276,8.2
-F,2026-12-11,Regular season,False,Chapel Hill,6A,3-1,21.7,26,New Manchester,6A,2-2,31.9,16,40,49,New Manchester,0.728,0.272,8.9
-F,2026-12-11,Regular season,False,Cambridge,5A,1-4,10.3,32,Blessed Trinity,5A,1-3,2.3,40,48,39,Cambridge,0.735,0.735,9.3
-F,2026-12-11,Regular season,False,Dodge County,2A,0-0,-3.2,,Wilcox County,A,1-0,10.9,5,40,53,Wilcox County,0.739,0.261,12.8
-F,2026-12-11,Regular season,False,Coosa,2A,4-0,-19.1,18,Darlington,Private,3-2,-8.4,17,35,44,Darlington,0.741,0.259,9.4
-F,2026-12-11,Regular season,False,Kell,6A,2-5,34.9,22,River Ridge,6A,3-3,26.8,9,64,55,Kell,0.751,0.751,9.4
-F,2026-12-11,Regular season,False,M. L. King,5A,4-2,-1.0,39,Mundys Mill,5A,3-2,-9.5,41,48,38,M. L. King,0.755,0.755,9.8
-F,2026-12-11,Regular season,False,Irwin County,A,1-3,-27.1,38,Cook,2A,2-0,-15.0,15,36,47,Cook,0.77,0.23,10.9
-F,2026-12-11,Regular season,False,Warner Robins,5A,1-4,12.1,33,Union Grove,5A,5-3,23.8,8,44,54,Union Grove,0.772,0.228,10.4
-F,2026-12-11,Regular season,False,Marietta,7A,1-0,43.2,21,Cherokee,7A,4-1,32.4,5,63,51,Marietta,0.773,0.773,12.1
-F,2026-12-11,Regular season,False,West Laurens,4A,3-0,1.7,10,Harlem,4A,1-2,-9.2,32,51,39,West Laurens,0.783,0.783,12.2
-F,2026-12-11,Regular season,False,"Central, Macon",3A,3-3,14.3,17,Baldwin,4A,4-0,26.6,4,35,46,Baldwin,0.784,0.216,11.0
-F,2026-12-11,Regular season,False,Douglas County,7A,0-1,-27.8,37,Lithia Springs,5A,0-6,-39.1,59,43,31,Douglas County,0.784,0.784,12.5
-F,2026-12-11,Regular season,False,Forest Park,5A,3-2,-23.1,46,Stockbridge,5A,0-4,-33.3,49,50,38,Forest Park,0.786,0.786,11.5
-F,2026-12-11,Regular season,False,Jenkins County,A,1-2,-22.1,24,Hancock Central,A,0-2,-7.9,33,33,46,Hancock Central,0.788,0.212,13.0
-F,2026-12-11,Regular season,False,Washington,2A,1-4,-29.1,39,Riverdale,4A,2-5,-38.9,52,43,32,Washington,0.789,0.789,11.1
-F,2026-12-11,Regular season,False,Early County,A,1-2,-15.9,15,Calhoun County,A,2-0,-1.4,4,38,51,Calhoun County,0.79,0.21,13.3
-F,2026-12-11,Regular season,False,Evans,5A,3-0,27.0,13,Grovetown,6A,1-4,16.0,33,51,38,Evans,0.794,0.794,12.3
-F,2026-12-11,Regular season,False,Gilmer,4A,3-3,18.6,9,"Heritage, Catoosa",4A,4-1,31.7,5,34,46,"Heritage, Catoosa",0.799,0.201,11.9
-F,2026-12-11,Regular season,False,Pierce County,3A,1-1,-13.4,33,Charlton County,A,1-2,1.9,13,40,54,Charlton County,0.808,0.192,14.0
-F,2026-12-11,Regular season,False,South Atlanta,3A,3-1,-19.4,32,Towers,3A,1-2,-31.2,36,46,33,South Atlanta,0.808,0.808,13.1
-F,2026-12-11,Regular season,False,Commerce,2A,5-0,24.5,1,Providence Christian,Private,7-0,13.4,1,57,45,Commerce,0.809,0.809,12.3
-F,2026-12-11,Regular season,True,East Laurens,2A,0-0,16.3,,Southwest,3A,2-0,-0.7,23,57,40,East Laurens,0.812,0.812,17.0
-F,2026-12-11,Regular season,False,Glascock County,A,2-3,-16.8,12,Wilkinson County,A,1-1,-30.2,34,48,34,Glascock County,0.814,0.814,14.7
-F,2026-12-11,Regular season,False,Jones County,5A,4-2,22.2,3,Perry,5A,5-0,10.3,21,62,49,Jones County,0.822,0.822,13.2
-F,2026-12-11,Regular season,False,Salem,4A,2-4,6.2,31,Stephenson,4A,3-0,21.1,11,39,52,Stephenson,0.825,0.175,13.7
-F,2026-12-11,Regular season,False,Jonesboro,5A,2-2,0.2,28,Eagles Landing Christian,Private,6-2,14.8,2,39,52,Eagles Landing Christian,0.828,0.172,13.4
-F,2026-12-11,Regular season,False,Woodville-Tompkins,2A,2-3,-19.2,27,St. Vincents Academy,Private,2-0,-2.5,16,40,55,St. Vincents Academy,0.842,0.158,15.5
-F,2026-12-11,Regular season,False,West Hall,4A,4-3,-5.5,22,Stephens County,3A,6-0,10.5,11,36,51,Stephens County,0.856,0.144,14.7
-F,2026-12-11,Regular season,False,Portal,A,1-3,-27.4,26,Wheeler County,A,1-0,-8.0,19,26,45,Wheeler County,0.858,0.142,18.0
-F,2026-12-11,Regular season,False,Jackson County,6A,2-3,6.1,43,Apalachee,6A,1-7,-7.8,58,61,46,Jackson County,0.862,0.862,15.2
-F,2026-12-11,Regular season,False,Griffin,5A,4-0,5.0,18,Mary Persons,4A,1-3,-10.0,42,51,35,Griffin,0.863,0.863,16.2
-F,2026-12-11,Regular season,False,Walnut Grove,6A,0-1,-16.4,41,Cedar Shoals,6A,2-3,3.4,35,27,46,Cedar Shoals,0.864,0.136,18.5
-F,2026-12-11,Regular season,False,Jeff Davis,2A,3-1,-14.4,22,Atkinson County,A,0-2,-30.7,40,55,38,Jeff Davis,0.866,0.866,17.6
-F,2026-12-11,Regular season,False,Roswell,6A,4-4,9.0,31,Lanier,6A,3-4,25.7,20,31,47,Lanier,0.869,0.131,15.5
-F,2026-12-11,Regular season,False,Calhoun,4A,2-1,9.8,20,Pickens,4A,5-1,27.6,2,38,54,Pickens,0.87,0.13,16.5
-F,2026-12-11,Regular season,False,Centennial,5A,4-2,-15.8,47,Chattahoochee,5A,5-3,1.5,34,35,51,Chattahoochee,0.875,0.125,16.0
-F,2026-12-11,Regular season,False,"Central, Talbotton",A,3-3,-17.4,8,Crawford County,A,0-6,-32.6,50,54,37,"Central, Talbotton",0.875,0.875,16.4
-F,2026-12-11,Regular season,False,Northeast,3A,1-0,-2.0,27,"Northside, Warner Robins",6A,2-1,18.4,17,43,62,"Northside, Warner Robins",0.875,0.125,19.1
-F,2026-12-11,Regular season,False,Ringgold,3A,3-2,21.9,9,North Murray,3A,5-0,6.5,12,57,40,Ringgold,0.876,0.876,16.6
-F,2026-12-11,Regular season,False,Madison County,5A,0-3,5.1,44,Winder-Barrow,5A,7-0,23.8,5,36,53,Winder-Barrow,0.881,0.119,17.4
-F,2026-12-11,Regular season,False,Clarke Central,6A,0-4,-8.9,47,Mountain View,6A,1-6,-24.9,63,48,30,Clarke Central,0.883,0.883,17.3
-F,2026-12-11,Regular season,False,"Carver, Atlanta",3A,1-5,-31.1,45,McNair,3A,0-4,-47.6,53,48,30,"Carver, Atlanta",0.885,0.885,17.8
-F,2026-12-11,Regular season,False,Central Gwinnett,7A,5-1,17.7,20,Archer,7A,8-2,35.8,7,40,56,Archer,0.889,0.111,16.8
-F,2026-12-11,Regular season,False,Brookwood,7A,3-4,-1.0,35,Duluth,7A,1-7,-16.5,47,49,32,Brookwood,0.89,0.89,16.7
-F,2026-12-11,Regular season,False,Jefferson County,2A,0-1,-35.0,34,Warren County,A,0-1,-12.5,35,35,56,Warren County,0.89,0.11,21.2
-F,2026-12-11,Regular season,False,Banks County,2A,4-1,12.0,4,Monroe Area,4A,3-1,-6.0,15,54,35,Banks County,0.901,0.901,19.2
-F,2026-12-11,Regular season,False,Alpharetta,6A,3-3,-20.8,60,Riverwood,6A,5-3,-1.3,39,33,51,Riverwood,0.905,0.095,18.2
-F,2026-12-11,Regular season,False,Marist,5A,3-0,44.9,4,Northview,5A,3-4,27.0,12,54,35,Marist,0.905,0.905,19.1
-F,2026-12-11,Regular season,False,Spencer,4A,0-3,-18.8,51,Callaway,3A,1-0,4.5,22,37,59,Callaway,0.907,0.093,22.0
-F,2026-12-11,Regular season,False,"Woodland, Stockbridge",4A,3-4,16.1,26,"Mt. Zion, Jonesboro",4A,1-1,-2.8,33,55,35,"Woodland, Stockbridge",0.919,0.919,20.1
-F,2026-12-11,Regular season,False,Dawson County,4A,2-5,-1.1,29,Lumpkin County,3A,2-1,22.8,14,35,57,Lumpkin County,0.938,0.062,22.6
-F,2026-12-11,Regular season,False,North Oconee,5A,5-1,47.3,1,Jefferson,5A,4-1,26.1,10,61,38,North Oconee,0.939,0.939,22.5
-F,2026-12-11,Regular season,False,Towns County,A,4-2,-15.2,6,Southeast Whitfield,4A,2-4,-36.0,49,56,34,Towns County,0.943,0.943,22.1
-F,2026-12-11,Regular season,False,Whitefield Academy,Private,2-1,28.0,18,Pace Academy,Private,3-2,5.6,7,61,38,Whitefield Academy,0.944,0.944,23.6
-F,2026-12-11,Regular season,False,Eagles Landing,5A,4-0,-4.4,24,Ola,5A,5-2,19.9,16,35,58,Ola,0.948,0.052,23.1
-F,2026-12-11,Regular season,False,Union County,3A,3-0,35.4,8,Coahulla Creek,3A,2-3,11.5,18,66,41,Union County,0.95,0.95,25.1
-F,2026-12-11,Regular season,False,Lee County,6A,4-1,35.1,12,Lowndes,7A,3-4,13.6,27,57,34,Lee County,0.95,0.95,22.8
-F,2026-12-11,Regular season,False,Athens Academy,Private,6-0,36.0,6,Prince Avenue Christian,Private,3-0,10.9,15,71,44,Athens Academy,0.952,0.952,26.4
-F,2026-12-11,Regular season,False,Dooly County,A,0-3,-44.2,49,Crisp County,3A,0-2,-16.6,37,28,55,Crisp County,0.952,0.048,26.3
-F,2026-12-11,Regular season,False,North Clayton,4A,0-4,-22.5,55,Mays,5A,0-4,-46.2,55,51,26,North Clayton,0.956,0.956,25.0
-F,2026-12-11,Regular season,False,St. Pius X,5A,5-2,25.7,9,Sprayberry,5A,3-4,3.4,23,57,33,St. Pius X,0.956,0.956,23.5
-F,2026-12-11,Regular season,False,Eastside,5A,3-2,5.7,26,Arabia Mountain,5A,3-3,-17.6,35,55,30,Eastside,0.958,0.958,24.5
-F,2026-12-11,Regular season,False,Metter,2A,0-0,9.5,,Savannah Christian,Private,0-0,-26.7,,68,31,Metter,0.958,0.958,37.5
-F,2026-12-11,Regular season,False,North Gwinnett,7A,2-2,7.9,26,Norcross,7A,3-2,34.4,12,30,55,Norcross,0.96,0.04,25.2
-F,2026-12-11,Regular season,False,Sonoraville,3A,6-1,30.2,2,LaFayette,3A,3-1,5.7,24,58,32,Sonoraville,0.961,0.961,25.7
-F,2026-12-11,Regular season,False,"Mt. Zion, Carroll",2A,1-2,-26.1,24,Pepperell,2A,1-2,3.2,28,32,60,Pepperell,0.961,0.039,28.1
-F,2026-12-11,Regular season,False,Flowery Branch,5A,2-5,-28.7,54,"Johnson, Gainesville",5A,0-7,-51.5,60,51,26,Flowery Branch,0.962,0.962,24.1
-F,2026-12-11,Regular season,False,Terrell County,A,0-0,0.9,,Stewart County,A,0-3,-33.0,41,59,23,Terrell County,0.967,0.967,35.2
-F,2026-12-11,Regular season,False,North Cobb,7A,1-2,29.1,24,Paulding County,7A,2-5,2.7,34,69,41,North Cobb,0.97,0.97,27.7
-F,2026-12-11,Regular season,False,South Gwinnett,7A,5-2,31.8,11,Banneker,5A,6-1,6.5,11,61,34,South Gwinnett,0.972,0.972,26.5
-F,2026-12-11,Regular season,False,Wheeler,7A,0-5,-11.1,49,Walton,7A,4-2,17.8,14,37,65,Walton,0.973,0.027,27.7
-F,2026-12-11,Regular season,False,Pataula Charter,A,2-1,-34.9,17,Pelham,A,0-1,1.5,31,35,70,Pelham,0.974,0.026,35.2
-F,2026-12-11,Regular season,False,Allatoona,5A,1-3,-21.2,52,Villa Rica,5A,2-1,9.8,14,34,63,Villa Rica,0.977,0.023,29.8
-F,2026-12-11,Regular season,False,Camden County,7A,4-1,34.3,16,Jenkins,5A,1-4,7.9,37,59,31,Camden County,0.977,0.977,27.7
-F,2026-12-11,Regular season,False,Macon County,A,1-1,3.0,16,Chattahoochee County,A,2-2,-30.0,23,58,24,Macon County,0.98,0.98,34.2
-F,2026-12-11,Regular season,False,Mt. Paran Christian,Private,3-3,20.0,11,Fellowship Christian,Private,3-2,-8.9,21,57,27,Mt. Paran Christian,0.982,0.982,30.2
-F,2026-12-11,Regular season,False,McIntosh,6A,1-3,-6.1,52,"Northside, Columbus",6A,5-0,26.0,13,34,64,"Northside, Columbus",0.982,0.018,30.8
-F,2026-12-11,Regular season,False,Gordon Central,2A,1-6,-44.0,40,Lakeview-Ft. Oglethorpe,2A,1-6,-11.3,31,31,63,Lakeview-Ft. Oglethorpe,0.987,0.013,31.4
-F,2026-12-11,Regular season,False,Bleckley County,2A,0-0,1.6,,Hawkinsville,A,0-1,-44.5,44,62,15,Bleckley County,0.991,0.991,47.3
-F,2026-12-11,Regular season,False,Johns Creek,6A,1-4,0.7,53,Gainesville,6A,4-0,36.3,7,30,65,Gainesville,0.991,0.009,34.4
-F,2026-12-11,Regular season,False,North Springs,4A,0-4,-27.2,48,Westminster,Private,4-2,7.8,8,21,55,Westminster,0.991,0.009,33.8
-F,2026-12-11,Regular season,False,Coffee,6A,2-0,39.3,25,Richmond Hill,7A,3-3,4.0,28,67,31,Coffee,0.992,0.992,36.6
-F,2026-12-11,Regular season,False,Oglethorpe County,2A,3-2,-12.3,32,Rabun County,2A,3-0,25.6,12,26,62,Rabun County,0.992,0.008,36.6
-F,2026-12-11,Regular season,False,Elite Scholars Academy,A,0-3,-45.5,46,Bowdon,A,0-1,-1.6,27,31,74,Bowdon,0.993,0.007,42.6
-F,2026-12-11,Regular season,False,Windsor Forest,4A,1-3,-36.3,43,Liberty County,4A,2-3,1.4,23,29,65,Liberty County,0.994,0.006,36.4
-F,2026-12-11,Regular season,False,East Hall,4A,1-5,-9.7,37,North Hall,4A,2-1,30.0,8,31,70,North Hall,0.995,0.005,38.4
-F,2026-12-11,Regular season,False,Kings Ridge,Private,1-2,-6.0,24,Galloway,Private,1-3,36.1,22,27,68,Galloway,0.995,0.005,40.8
-F,2026-12-11,Regular season,False,Peachtree Ridge,7A,4-4,3.3,30,Berkmar,7A,2-6,-32.9,48,62,25,Peachtree Ridge,0.997,0.997,37.4
-F,2026-12-11,Regular season,False,Dalton,5A,3-1,39.2,6,Cass,5A,1-4,-0.9,50,67,25,Dalton,0.997,0.997,41.4
-F,2026-12-11,Regular season,False,Newnan,6A,1-1,-6.2,40,Creekside,6A,5-2,37.4,5,28,70,Creekside,0.997,0.003,42.4
-F,2026-12-11,Regular season,False,Rockmart,3A,2-2,-0.8,25,Murray County,3A,3-0,41.4,3,26,67,Murray County,0.997,0.003,41.0
-F,2026-12-11,Regular season,False,Upson-Lee,4A,2-3,-13.8,40,Valdosta,7A,4-0,27.7,9,30,70,Valdosta,0.997,0.003,40.3
-F,2026-12-11,Regular season,False,Mill Creek,7A,2-5,12.1,33,Discovery,7A,0-8,-25.3,50,73,34,Mill Creek,0.998,0.998,38.7
-F,2026-12-11,Regular season,False,Josey,2A,4-0,20.7,3,Hephzibah,3A,1-5,-17.9,47,73,33,Josey,0.998,0.998,39.9
-F,2026-12-11,Regular season,False,Hillgrove,7A,3-3,37.8,13,Kennesaw Mountain,7A,5-3,-1.2,39,67,27,Hillgrove,0.998,0.998,40.3
-F,2026-12-11,Regular season,False,Seckinger,7A,5-2,-10.6,38,Buford,7A,2-2,35.5,22,30,74,Buford,0.999,0.001,44.8
-F,2026-12-11,Regular season,False,East Jackson,4A,0-4,-34.2,56,Chestatee,4A,2-1,13.1,17,24,70,Chestatee,0.999,0.001,46.1
-F,2026-12-11,Regular season,True,Columbia,3A,3-0,33.1,4,Redan,3A,4-0,-15.3,21,73,25,Columbia,0.999,0.999,48.4
-F,2026-12-11,Regular season,False,Lovejoy,6A,1-5,-16.6,57,Hughes,6A,4-0,29.1,6,20,65,Hughes,0.999,0.001,44.4
-F,2026-12-11,Regular season,False,Miller County,A,2-3,2.2,3,Seminole County,A,0-2,-48.0,43,71,20,Miller County,0.999,0.999,51.5
-F,2026-12-11,Regular season,False,Quitman County,A,0-5,-52.0,42,Randolph-Clay,A,1-2,-0.8,7,21,71,Randolph-Clay,0.999,0.001,49.9
-F,2026-12-11,Regular season,False,Beach,3A,0-3,-17.1,51,Brunswick,6A,3-0,38.3,14,21,75,Brunswick,1.0,0.0,54.1
-F,2026-12-11,Regular season,False,Glenn Hills,2A,0-4,-54.7,38,Burke County,3A,1-1,3.8,30,11,68,Burke County,1.0,0.0,57.2
-F,2026-12-11,Regular season,False,Campbell,7A,3-3,40.6,17,Harrison,7A,2-2,-16.9,45,78,19,Campbell,1.0,1.0,58.8
-F,2026-12-11,Regular season,False,Cartersville,5A,3-0,48.7,2,"Woodland, Cartersville",5A,1-6,-30.8,57,91,10,Cartersville,1.0,1.0,80.8
-F,2026-12-11,Regular season,False,Greater Atlanta Christian,Private,5-0,34.1,3,Clarkston,4A,1-3,-33.2,46,85,16,Greater Atlanta Christian,1.0,1.0,68.5
-F,2026-12-11,Regular season,False,Holy Innocents,Private,2-0,49.2,10,Haralson County,3A,0-4,-26.7,49,87,10,Holy Innocents,1.0,1.0,77.1
-F,2026-12-11,Regular season,False,Hebron Christian,Private,4-1,49.9,4,Paideia,Private,3-4,-13.2,13,76,11,Hebron Christian,1.0,1.0,64.3
-F,2026-12-11,Regular season,False,"Heritage, Conyers",6A,1-4,-2.9,45,Meadowcreek,6A,0-8,-66.6,64,76,11,"Heritage, Conyers",1.0,1.0,65.0
-F,2026-12-11,Regular season,False,St. Francis,Private,5-1,53.7,5,Mt. Bethel Christian,Private,2-4,-13.7,23,94,25,St. Francis,1.0,1.0,68.7
-F,2026-12-11,Regular season,False,Sequoyah,6A,5-2,47.3,1,Rome,6A,3-2,-1.5,36,79,29,Sequoyah,1.0,1.0,50.0
 F,2026-12-12,Regular season,False,Landmark Christian,Private,3-2,-7.0,9,Kings Ridge,Private,1-2,-6.0,24,44,43,Landmark Christian,0.506,0.506,0.2
 F,2026-12-12,Regular season,False,Screven County,2A,3-0,1.8,8,Burke County,3A,1-1,3.8,30,53,54,Burke County,0.519,0.481,0.8
 F,2026-12-12,Regular season,False,Taylor County,A,1-0,-1.9,11,Northeast,3A,1-0,-2.0,27,52,51,Taylor County,0.53,0.53,1.3
@@ -427,167 +267,126 @@ F,2026-12-17,Regular season,False,Stone Mountain,4A,0-2,-27.7,44,Westminster,Pri
 F,2026-12-17,Regular season,False,Washington,2A,1-4,-29.1,39,Drew Charter School,2A,4-4,4.3,5,26,58,Drew Charter School,0.989,0.011,32.1
 F,2026-12-17,Regular season,False,Bowdon,A,0-1,-1.6,27,Lithia Springs,5A,0-6,-39.1,59,65,26,Bowdon,0.992,0.992,38.8
 F,2026-12-17,Regular season,False,Evans,5A,3-0,27.0,13,Harlem,4A,1-2,-9.2,32,67,29,Evans,0.995,0.995,37.5
-M,2026-12-11,Regular season,False,Hiram,6A,3-1,9.8,15,South Paulding,6A,4-1,11.8,2,58,57,Hiram,0.5,0.5,0.0
-M,2026-12-11,Regular season,False,Metter,2A,0-0,-3.3,,Savannah Christian,Private,1-0,-1.4,21,59,58,Metter,0.501,0.501,0.0
-M,2026-12-11,Regular season,False,Cedar Grove,3A,3-4,7.9,10,Miller Grove,3A,2-4,10.0,17,61,62,Miller Grove,0.504,0.496,0.1
-M,2026-12-11,Regular season,False,Madison County,5A,3-0,3.3,20,Winder-Barrow,5A,5-3,5.8,14,57,58,Winder-Barrow,0.514,0.486,0.5
-M,2026-12-11,Regular season,False,Decatur,6A,0-5,11.9,57,Midtown,6A,4-3,13.4,12,61,60,Decatur,0.515,0.515,0.5
-M,2026-12-11,Regular season,False,Loganville,6A,1-2,5.5,35,Habersham Central,6A,2-2,8.0,44,58,59,Habersham Central,0.515,0.485,0.5
-M,2026-12-11,Regular season,False,St. Francis,Private,4-3,14.9,9,Mt. Bethel Christian,Private,5-2,17.5,23,64,65,Mt. Bethel Christian,0.52,0.48,0.7
-M,2026-12-11,Regular season,False,Vidalia,2A,1-1,-0.0,15,Toombs County,3A,0-0,1.0,,47,46,Vidalia,0.522,0.522,0.9
-M,2026-12-11,Regular season,False,Evans,5A,2-1,0.7,25,Grovetown,6A,1-5,3.7,42,59,60,Grovetown,0.529,0.471,1.0
-M,2026-12-11,Regular season,False,"Johnson, Savannah",3A,2-2,-0.9,32,Benedictine,5A,0-0,-0.2,,51,50,"Johnson, Savannah",0.531,0.531,1.3
-M,2026-12-11,Regular season,False,Walnut Grove,6A,0-1,-6.4,48,Cedar Shoals,6A,1-4,-3.0,51,52,53,Cedar Shoals,0.538,0.462,1.4
-M,2026-12-11,Regular season,False,East Jackson,4A,2-3,-10.8,36,Chestatee,4A,2-2,-10.2,35,58,57,East Jackson,0.541,0.541,1.4
-M,2026-12-11,Regular season,False,Terrell County,A,1-0,-12.6,11,Stewart County,A,1-2,-12.3,13,63,62,Terrell County,0.541,0.541,1.6
-M,2026-12-11,Regular season,False,Telfair County,A,1-1,-10.0,19,Bacon County,2A,1-1,-9.7,12,58,57,Telfair County,0.549,0.549,1.7
-M,2026-12-11,Regular season,False,Irwin County,A,0-3,-31.2,47,Cook,2A,1-1,-31.3,24,65,63,Irwin County,0.558,0.558,2.1
-M,2026-12-11,Regular season,False,Ringgold,3A,2-3,-3.6,42,North Murray,3A,3-0,-3.7,9,55,53,Ringgold,0.559,0.559,2.1
-M,2026-12-11,Regular season,False,Pope,6A,5-2,14.9,5,Lassiter,6A,6-1,14.8,13,50,47,Pope,0.561,0.561,2.0
-M,2026-12-11,Regular season,False,Allatoona,5A,3-4,2.9,23,Villa Rica,5A,1-3,6.9,29,52,54,Villa Rica,0.562,0.438,2.1
-M,2026-12-11,Regular season,False,Banks County,2A,1-5,-1.6,21,Monroe Area,4A,3-0,-2.1,16,65,62,Banks County,0.568,0.568,2.4
-M,2026-12-11,Regular season,False,Union County,3A,3-0,4.1,14,Coahulla Creek,3A,4-0,3.5,11,63,61,Union County,0.57,0.57,2.5
-M,2026-12-11,Regular season,False,Warner Robins,5A,3-2,11.6,13,Union Grove,5A,5-2,15.9,6,59,61,Union Grove,0.57,0.43,2.4
-M,2026-12-11,Regular season,False,"Central, Talbotton",A,0-7,-26.2,51,Crawford County,A,2-4,-26.7,44,57,54,"Central, Talbotton",0.572,0.572,2.5
-M,2026-12-11,Regular season,False,"Westside, Augusta",3A,1-3,-6.9,49,Richmond Academy,5A,3-2,-7.4,44,57,55,"Westside, Augusta",0.573,0.573,2.4
-M,2026-12-11,Regular season,False,Dawson County,4A,2-5,-2.3,40,Lumpkin County,3A,4-1,2.4,20,58,61,Lumpkin County,0.581,0.419,2.7
-M,2026-12-11,Regular season,False,Johns Creek,6A,6-1,15.6,31,Gainesville,6A,1-4,14.8,34,57,55,Johns Creek,0.582,0.582,2.8
-M,2026-12-11,Regular season,False,North Cobb,7A,2-3,7.8,31,Paulding County,7A,3-2,6.9,41,63,60,North Cobb,0.582,0.582,2.8
-M,2026-12-11,Regular season,False,North Paulding,7A,3-2,1.7,37,Etowah,7A,2-4,6.5,43,53,56,Etowah,0.583,0.417,2.8
-M,2026-12-11,Regular season,False,Heard County,2A,0-0,1.7,,Bremen,2A,1-1,-0.4,8,56,52,Heard County,0.595,0.595,4.1
-M,2026-12-11,Regular season,False,Bryan County,2A,0-1,-10.3,26,Screven County,2A,2-2,-4.6,14,53,57,Screven County,0.597,0.403,3.8
-M,2026-12-11,Regular season,False,North Gwinnett,7A,2-3,13.7,30,Norcross,7A,4-1,19.1,8,57,61,Norcross,0.599,0.401,3.5
-M,2026-12-11,Regular season,False,Jackson County,6A,0-3,5.2,39,Apalachee,6A,6-3,3.7,22,51,47,Jackson County,0.602,0.602,3.5
-M,2026-12-11,Regular season,False,Campbell,7A,7-0,15.2,10,Harrison,7A,5-1,13.5,14,53,50,Campbell,0.609,0.609,3.7
-M,2026-12-11,Regular season,False,Pebblebrook,7A,1-5,16.0,39,North Atlanta,7A,4-4,14.2,26,63,59,Pebblebrook,0.61,0.61,3.8
-M,2026-12-11,Regular season,False,Washington,2A,0-4,-4.0,31,Riverdale,4A,3-3,-5.8,21,53,49,Washington,0.61,0.61,3.7
-M,2026-12-11,Regular season,False,Athens Academy,Private,3-2,3.5,26,Prince Avenue Christian,Private,5-1,9.8,5,50,55,Prince Avenue Christian,0.618,0.382,4.3
-M,2026-12-11,Regular season,False,"Central, Macon",3A,5-1,4.5,6,Baldwin,4A,3-2,10.5,19,49,53,Baldwin,0.618,0.382,4.0
-M,2026-12-11,Regular season,False,Southeast Bulloch,4A,2-2,-17.8,43,New Hampstead,4A,1-3,-11.4,47,56,60,New Hampstead,0.62,0.38,4.4
-M,2026-12-11,Regular season,False,Morgan County,3A,5-1,13.6,1,Putnam County,2A,2-3,11.3,6,63,59,Morgan County,0.628,0.628,4.3
-M,2026-12-11,Regular season,False,Mt. Paran Christian,Private,4-2,-0.6,19,Fellowship Christian,Private,2-1,-3.2,17,64,59,Mt. Paran Christian,0.63,0.63,4.7
-M,2026-12-11,Regular season,False,Houston County,6A,3-2,9.4,37,Long County,4A,0-1,16.4,28,61,66,Long County,0.631,0.369,5.0
-M,2026-12-11,Regular season,False,South Cobb,6A,5-4,2.5,46,Osborne,6A,2-1,9.1,26,52,57,Osborne,0.633,0.367,4.6
-M,2026-12-11,Regular season,False,"Jackson, Atlanta",5A,5-1,14.6,3,East Coweta,7A,3-4,11.9,38,55,50,"Jackson, Atlanta",0.639,0.639,4.7
-M,2026-12-11,Regular season,False,Morrow,6A,4-2,12.1,20,Westlake,7A,3-2,18.9,24,50,55,Westlake,0.639,0.361,4.8
-M,2026-12-11,Regular season,False,Greene County,A,2-1,1.9,9,Mitchell County,A,1-2,-1.3,16,58,53,Greene County,0.641,0.641,5.2
-M,2026-12-11,Regular season,False,Alpharetta,6A,6-2,7.4,38,Riverwood,6A,4-2,14.6,18,57,62,Riverwood,0.652,0.348,5.2
-M,2026-12-11,Regular season,False,Berrien,2A,1-5,-23.8,30,Lanier County,A,0-1,-27.7,24,57,51,Berrien,0.653,0.653,5.8
-M,2026-12-11,Regular season,False,Jones County,5A,0-5,-6.4,52,Perry,5A,3-2,-9.8,38,62,56,Jones County,0.655,0.655,5.4
-M,2026-12-11,Regular season,False,"Heritage, Conyers",6A,3-2,3.5,40,Meadowcreek,6A,3-2,11.0,41,51,56,Meadowcreek,0.656,0.344,5.5
-M,2026-12-11,Regular season,False,Randolph-Clay,A,4-0,-12.7,14,Quitman County,A,3-2,-16.7,28,63,57,Randolph-Clay,0.656,0.656,6.0
-M,2026-12-11,Regular season,False,Jonesboro,5A,0-0,18.3,,Eagles Landing Christian,Private,6-0,26.9,4,57,64,Eagles Landing Christian,0.658,0.342,6.6
-M,2026-12-11,Regular season,False,Cairo,4A,0-1,-2.9,39,Thomas County Central,6A,0-3,-7.3,59,72,65,Cairo,0.661,0.661,6.4
-M,2026-12-11,Regular season,False,Jenkins County,A,1-0,-10.4,10,Hancock Central,A,0-4,-2.0,33,54,61,Hancock Central,0.662,0.338,6.4
-M,2026-12-11,Regular season,False,Worth County,3A,5-0,-1.4,19,Brooks County,2A,1-3,-5.2,16,62,56,Worth County,0.663,0.663,5.9
-M,2026-12-11,Regular season,False,Savannah,2A,2-3,-0.0,5,Calvary Day School,Private,2-1,7.9,14,59,65,Calvary Day School,0.663,0.337,6.0
-M,2026-12-11,Regular season,False,Woodward Academy,6A,3-1,30.6,1,Tri-Cities,6A,3-1,26.7,3,71,65,Woodward Academy,0.666,0.666,5.9
-M,2026-12-11,Regular season,False,Calhoun,4A,0-1,9.3,29,Pickens,4A,4-3,4.5,8,67,61,Calhoun,0.678,0.678,6.8
-M,2026-12-11,Regular season,False,Early County,A,0-2,7.3,26,Calhoun County,A,2-0,2.1,2,59,52,Early County,0.679,0.679,7.2
-M,2026-12-11,Regular season,False,Eagles Landing,5A,1-4,-1.5,32,Ola,5A,2-4,-5.8,40,67,60,Eagles Landing,0.681,0.681,6.3
-M,2026-12-11,Regular season,False,Marietta,7A,0-1,13.4,44,Cherokee,7A,3-1,22.6,7,57,64,Cherokee,0.685,0.315,7.2
-M,2026-12-11,Regular season,False,Centennial,5A,1-4,-4.6,45,Chattahoochee,5A,5-3,-9.4,27,57,51,Centennial,0.693,0.693,6.7
-M,2026-12-11,Regular season,False,Forest Park,5A,1-3,-0.8,39,Stockbridge,5A,0-4,-5.9,53,72,65,Forest Park,0.695,0.695,7.1
-M,2026-12-11,Regular season,False,West Hall,4A,3-3,-16.7,49,Stephens County,3A,2-1,-7.1,38,60,67,Stephens County,0.698,0.302,7.7
-M,2026-12-11,Regular season,False,Appling County,3A,0-0,-15.7,,Wayne County,5A,1-1,-4.5,31,52,61,Wayne County,0.707,0.293,9.2
-M,2026-12-11,Regular season,False,Jasper County,2A,0-1,-12.6,28,Jackson,3A,0-1,-19.9,39,61,51,Jasper County,0.718,0.718,9.3
-M,2026-12-11,Regular season,False,Pataula Charter,A,3-0,-16.6,15,Pelham,A,0-1,-23.8,27,54,45,Pataula Charter,0.722,0.722,9.1
-M,2026-12-11,Regular season,False,Central Gwinnett,7A,1-5,4.5,42,Archer,7A,5-3,14.3,22,55,63,Archer,0.723,0.277,7.7
-M,2026-12-11,Regular season,False,Coffee,6A,1-0,15.6,32,Richmond Hill,7A,3-2,8.5,35,58,49,Coffee,0.727,0.727,9.1
-M,2026-12-11,Regular season,False,Macon County,A,0-0,-4.9,,Chattahoochee County,A,2-0,7.5,3,52,63,Chattahoochee County,0.728,0.272,10.5
-M,2026-12-11,Regular season,False,Alcovy,6A,1-6,-6.2,64,"Lakeside, DeKalb",6A,6-1,-12.6,33,69,60,Alcovy,0.736,0.736,8.4
-M,2026-12-11,Regular season,False,Peachtree Ridge,7A,3-3,22.8,23,Berkmar,7A,3-2,16.3,33,64,56,Peachtree Ridge,0.736,0.736,8.4
-M,2026-12-11,Regular season,False,Beach,3A,2-1,3.6,5,Brunswick,6A,2-1,14.9,29,48,57,Brunswick,0.739,0.261,9.4
-M,2026-12-11,Regular season,False,Redan,3A,3-4,19.9,21,Columbia,3A,1-4,13.0,33,66,58,Redan,0.741,0.741,8.9
-M,2026-12-11,Regular season,False,Manchester,A,0-0,-10.1,,Trion,A,2-1,-18.9,22,61,51,Manchester,0.743,0.743,10.8
-M,2026-12-11,Regular season,False,Jefferson County,2A,1-3,-2.6,29,Warren County,A,2-0,8.6,8,52,61,Warren County,0.748,0.252,9.2
-M,2026-12-11,Regular season,False,Dooly County,A,1-2,-17.5,38,Crisp County,3A,0-1,-5.1,43,61,71,Crisp County,0.752,0.248,10.4
-M,2026-12-11,Regular season,False,Northwest Classical Academy,A,3-3,-45.0,35,Atlanta Classical,A,1-1,-32.2,34,56,67,Atlanta Classical,0.754,0.246,10.8
-M,2026-12-11,Regular season,False,Franklin County,3A,5-0,7.2,8,Washington-Wilkes,A,0-1,-0.8,25,59,49,Franklin County,0.754,0.754,9.9
-M,2026-12-11,Regular season,False,Lee County,6A,1-4,4.0,49,Lowndes,7A,7-1,15.1,13,54,63,Lowndes,0.758,0.242,9.2
-M,2026-12-11,Regular season,False,Harris County,5A,3-0,-12.5,22,Shaw,4A,3-1,-0.3,20,52,62,Shaw,0.762,0.238,10.3
-M,2026-12-11,Regular season,False,Dalton,5A,0-3,-7.8,37,Cass,5A,3-2,-16.4,50,59,49,Dalton,0.771,0.771,10.6
-M,2026-12-11,Regular season,True,"Mt. Zion, Jonesboro",4A,2-2,1.0,31,"Woodland, Stockbridge",4A,2-4,11.0,17,59,69,"Woodland, Stockbridge",0.775,0.225,10.1
-M,2026-12-11,Regular season,False,Roswell,6A,3-1,4.6,27,Lanier,6A,3-2,17.9,30,63,74,Lanier,0.786,0.214,11.4
-M,2026-12-11,Regular season,False,Northeast,3A,1-0,-3.6,31,"Northside, Warner Robins",6A,2-1,10.6,28,57,69,"Northside, Warner Robins",0.788,0.212,12.2
-M,2026-12-11,Regular season,False,Druid Hills,5A,1-4,-19.6,55,Dunwoody,6A,0-6,-6.8,62,46,57,Dunwoody,0.79,0.21,10.8
-M,2026-12-11,Regular season,False,"Mt. Zion, Carroll",2A,0-3,-39.3,35,Pepperell,2A,0-2,-25.1,33,51,63,Pepperell,0.79,0.21,12.2
-M,2026-12-11,Regular season,False,Locust Grove,5A,1-7,3.1,49,Spalding,4A,4-0,16.9,5,61,73,Spalding,0.807,0.193,11.8
-M,2026-12-11,Regular season,False,Elite Scholars Academy,A,0-1,-12.5,31,Bowdon,A,1-0,4.8,48,50,65,Bowdon,0.814,0.186,15.4
-M,2026-12-11,Regular season,False,Schley County,A,1-1,-8.8,29,Taylor County,A,1-0,7.7,6,46,60,Taylor County,0.822,0.178,14.5
-M,2026-12-11,Regular season,False,Pierce County,3A,1-0,-8.5,29,Charlton County,A,0-3,-20.8,39,62,48,Pierce County,0.823,0.823,14.3
-M,2026-12-11,Regular season,False,Fannin County,2A,1-2,1.3,20,Christian Heritage,Private,2-0,17.4,13,51,65,Christian Heritage,0.825,0.175,14.1
-M,2026-12-11,Regular season,False,Seckinger,7A,4-3,8.3,40,Buford,7A,4-0,23.2,9,46,59,Buford,0.832,0.168,13.0
-M,2026-12-11,Regular season,False,McIntosh,6A,0-3,-10.1,61,"Northside, Columbus",6A,1-6,-21.7,63,70,57,McIntosh,0.837,0.837,13.6
-M,2026-12-11,Regular season,False,Gordon Lee,2A,3-3,-22.3,36,Dade County,2A,6-0,-6.0,3,50,64,Dade County,0.841,0.159,14.4
-M,2026-12-11,Regular season,False,Camden County,7A,3-1,9.0,27,Jenkins,5A,0-1,-4.7,33,67,52,Camden County,0.851,0.851,15.7
-M,2026-12-11,Regular season,False,Jeff Davis,2A,0-0,1.3,,Atkinson County,A,0-1,-15.1,36,68,50,Jeff Davis,0.854,0.854,18.3
-M,2026-12-11,Regular season,False,Bleckley County,2A,0-0,-4.6,,Hawkinsville,A,0-1,-21.4,37,59,40,Bleckley County,0.86,0.86,18.8
-M,2026-12-11,Regular season,False,Salem,4A,5-2,11.6,2,Stephenson,4A,0-2,-1.8,33,67,51,Salem,0.863,0.863,15.4
-M,2026-12-11,Regular season,False,Josey,2A,2-2,-4.7,11,Hephzibah,3A,1-5,-17.6,53,66,51,Josey,0.869,0.869,14.9
-M,2026-12-11,Regular season,False,Cartersville,5A,2-2,7.4,24,"Woodland, Cartersville",5A,3-4,-6.0,42,68,52,Cartersville,0.871,0.871,15.5
-M,2026-12-11,Regular season,False,Upson-Lee,4A,2-3,1.1,27,Valdosta,7A,4-0,19.1,20,46,62,Valdosta,0.872,0.128,16.0
-M,2026-12-11,Regular season,False,West Laurens,4A,0-3,-7.3,38,Harlem,4A,2-2,11.0,11,54,71,Harlem,0.873,0.127,16.3
-M,2026-12-11,Regular season,False,Commerce,2A,0-1,-0.7,22,Providence Christian,Private,7-2,18.3,2,43,60,Providence Christian,0.878,0.122,17.0
-M,2026-12-11,Regular season,False,Ware County,5A,1-0,21.6,21,Brantley County,3A,4-0,5.7,18,66,48,Ware County,0.88,0.88,17.8
-M,2026-12-11,Regular season,False,Landmark Christian,Private,4-2,1.8,12,Carrollton,7A,6-1,19.6,4,51,67,Carrollton,0.881,0.119,15.8
-M,2026-12-11,Regular season,False,Dublin,2A,0-0,-7.4,,Emanuel County Institute,A,0-0,-27.2,,67,45,Dublin,0.883,0.883,21.8
-M,2026-12-11,Regular season,False,"Carver, Atlanta",3A,3-3,-6.6,34,McNair,3A,1-5,-20.7,48,67,51,"Carver, Atlanta",0.887,0.887,16.1
-M,2026-12-11,Regular season,False,Lovett,Private,2-2,8.6,18,North Cobb Christian,Private,3-0,28.1,10,58,75,North Cobb Christian,0.888,0.112,17.6
-M,2026-12-11,Regular season,False,Swainsboro,2A,0-0,7.0,,Laney,2A,1-6,-10.9,32,67,47,Swainsboro,0.89,0.89,19.9
-M,2026-12-11,Regular season,False,M. L. King,5A,2-3,3.3,34,Mundys Mill,5A,2-2,-11.9,41,63,46,M. L. King,0.895,0.895,17.2
-M,2026-12-11,Regular season,True,Southwest,3A,3-0,15.5,16,Veterans,6A,2-3,-2.1,50,71,53,Southwest,0.895,0.895,17.5
-M,2026-12-11,Regular season,False,Chamblee,6A,6-2,19.5,11,Shiloh,6A,0-4,4.0,54,77,60,Chamblee,0.904,0.904,17.4
-M,2026-12-11,Regular season,False,Miller County,A,0-3,-24.6,43,Seminole County,A,2-3,-3.3,4,44,64,Seminole County,0.909,0.091,19.3
-M,2026-12-11,Regular season,False,Gilmer,4A,1-4,-13.3,46,"Heritage, Catoosa",4A,4-1,6.9,6,46,64,"Heritage, Catoosa",0.911,0.089,18.2
-M,2026-12-11,Regular season,False,Kell,6A,2-2,15.8,16,River Ridge,6A,1-6,-0.7,60,69,51,Kell,0.914,0.914,18.4
-M,2026-12-11,Regular season,False,Therrell,3A,1-2,15.6,26,Temple,3A,1-0,-3.5,27,60,39,Therrell,0.916,0.916,21.0
-M,2026-12-11,Regular season,False,Greenville,A,0-0,-15.2,,B.E.S.T Academy,A,2-1,10.6,5,50,74,B.E.S.T Academy,0.917,0.083,23.9
-M,2026-12-11,Regular season,False,Wheeler,7A,3-1,36.4,18,Walton,7A,5-3,19.4,15,61,42,Wheeler,0.921,0.921,19.0
-M,2026-12-11,Regular season,False,St. Pius X,5A,4-3,21.6,16,Sprayberry,5A,1-7,4.2,48,66,47,St. Pius X,0.93,0.93,19.4
-M,2026-12-11,Regular season,False,Cambridge,5A,5-1,14.8,10,Blessed Trinity,5A,2-2,-3.8,30,60,39,Cambridge,0.932,0.932,20.6
-M,2026-12-11,Regular season,False,East Hall,4A,2-3,8.4,12,North Hall,4A,0-4,-10.4,45,80,59,East Hall,0.933,0.933,20.7
-M,2026-12-11,Regular season,False,Windsor Forest,4A,1-4,-15.5,52,Liberty County,4A,2-3,6.9,18,46,66,Liberty County,0.933,0.067,20.4
-M,2026-12-11,Regular season,False,Oglethorpe County,2A,0-5,-17.0,37,Rabun County,2A,2-1,7.1,9,55,77,Rabun County,0.936,0.064,22.1
-M,2026-12-11,Regular season,False,Clarke Central,6A,3-2,6.1,25,Mountain View,6A,3-4,-13.2,55,72,50,Clarke Central,0.938,0.938,21.3
-M,2026-12-11,Regular season,False,Aquinas,Private,0-1,-41.7,29,Lincoln County,A,0-0,-13.0,,41,67,Lincoln County,0.939,0.061,26.7
-M,2026-12-11,Regular season,False,Glenn Hills,2A,2-1,-9.2,10,Burke County,3A,2-0,16.0,7,54,77,Burke County,0.941,0.059,23.2
-M,2026-12-11,Regular season,False,North Springs,4A,1-5,-7.4,41,Westminster,Private,4-2,16.0,11,46,67,Westminster,0.947,0.053,21.4
-M,2026-12-11,Regular season,False,Mill Creek,7A,8-0,28.9,3,Discovery,7A,2-5,9.6,45,66,45,Mill Creek,0.948,0.948,21.3
-M,2026-12-11,Regular season,False,Twiggs County,A,0-2,-39.7,45,Johnson County,A,0-0,-10.2,,46,73,Johnson County,0.949,0.051,27.5
-M,2026-12-11,Regular season,False,Collins Hill,7A,3-5,2.4,46,Dacula,7A,5-1,26.3,2,52,74,Dacula,0.95,0.05,21.9
-M,2026-12-11,Regular season,False,Douglas County,7A,4-0,9.7,19,Lithia Springs,5A,2-4,-11.7,47,64,41,Douglas County,0.954,0.954,23.4
-M,2026-12-11,Regular season,False,Holy Innocents,Private,1-1,15.5,25,Haralson County,3A,2-0,-8.2,28,66,41,Holy Innocents,0.956,0.956,25.7
-M,2026-12-11,Regular season,False,Portal,A,2-0,21.6,1,Wheeler County,A,1-0,-3.6,12,74,47,Portal,0.958,0.958,27.2
-M,2026-12-11,Regular season,False,Spencer,4A,2-2,11.0,26,Callaway,3A,0-2,-11.1,44,71,47,Spencer,0.959,0.959,24.0
-M,2026-12-11,Regular season,False,Gordon Central,2A,2-5,-30.1,38,Lakeview-Ft. Oglethorpe,2A,3-4,-4.0,13,40,64,Lakeview-Ft. Oglethorpe,0.963,0.037,24.1
-M,2026-12-11,Regular season,False,Sonoraville,3A,4-1,-1.7,13,LaFayette,3A,0-4,-25.2,51,75,49,Sonoraville,0.966,0.966,25.4
-M,2026-12-11,Regular season,False,Georgia Military College,A,0-2,-46.5,46,Lake Oconee Academy,A,3-2,-18.5,23,35,61,Lake Oconee Academy,0.97,0.03,26.1
-M,2026-12-11,Regular season,False,Rockmart,3A,1-1,-11.8,46,Murray County,3A,4-0,18.2,3,52,80,Murray County,0.971,0.029,28.1
-M,2026-12-11,Regular season,False,Creekview,6A,3-3,-1.2,53,Woodstock,6A,4-1,26.5,9,46,72,Woodstock,0.972,0.028,25.8
-M,2026-12-11,Regular season,False,Marist,5A,1-2,6.4,36,Northview,5A,0-7,-18.3,57,69,42,Marist,0.974,0.974,26.6
-M,2026-12-11,Regular season,False,Chapel Hill,6A,3-0,23.1,7,New Manchester,6A,1-1,-3.4,43,73,44,Chapel Hill,0.975,0.975,28.5
-M,2026-12-11,Regular season,False,McDonough,4A,6-1,22.1,1,Fayette County,4A,0-7,-1.6,48,59,34,McDonough,0.975,0.975,25.7
-M,2026-12-11,Regular season,False,Brookwood,7A,6-3,15.2,17,Duluth,7A,2-6,-9.3,50,73,46,Brookwood,0.979,0.979,26.5
-M,2026-12-11,Regular season,False,Newnan,6A,2-0,22.2,24,Creekside,6A,2-5,-4.5,58,80,51,Newnan,0.979,0.979,28.7
-M,2026-12-11,Regular season,False,Rockdale County,7A,7-0,21.0,6,Drew Charter School,2A,1-6,-3.9,23,63,36,Rockdale County,0.98,0.98,26.9
-M,2026-12-11,Regular season,False,Sequoyah,6A,5-2,14.8,4,Rome,6A,1-2,-11.5,47,71,42,Sequoyah,0.98,0.98,28.2
-M,2026-12-11,Regular season,False,Hebron Christian,Private,5-0,24.9,8,Paideia,Private,0-6,-2.0,33,75,47,Hebron Christian,0.982,0.982,28.9
-M,2026-12-11,Regular season,False,Eastside,5A,4-2,23.6,7,Arabia Mountain,5A,3-3,-2.9,26,61,33,Eastside,0.984,0.984,28.5
-M,2026-12-11,Regular season,False,Kings Ridge,Private,2-3,8.9,27,Galloway,Private,1-3,-23.9,28,73,38,Kings Ridge,0.993,0.993,34.8
-M,2026-12-11,Regular season,False,Lovejoy,6A,3-4,-11.0,56,Hughes,6A,1-3,25.9,21,45,80,Hughes,0.993,0.007,35.0
-M,2026-12-11,Regular season,False,Glascock County,A,1-4,-52.1,42,Wilkinson County,A,1-1,-11.4,18,37,75,Wilkinson County,0.995,0.005,38.7
-M,2026-12-11,Regular season,False,North Oconee,5A,5-0,30.7,5,Jefferson,5A,2-2,-4.3,51,76,39,North Oconee,0.995,0.995,36.9
-M,2026-12-11,Regular season,False,Towns County,A,3-3,-19.9,40,Southeast Whitfield,4A,0-6,-52.2,57,71,36,Towns County,0.995,0.995,34.2
-M,2026-12-11,Regular season,False,Model,2A,1-0,14.8,7,Armuchee,2A,1-3,-24.2,34,77,36,Model,0.996,0.996,40.9
-M,2026-12-11,Regular season,False,Webster County,A,0-5,-54.7,50,Marion County,A,1-1,-10.0,21,35,78,Marion County,0.998,0.002,42.7
-M,2026-12-11,Regular season,False,Pike County,3A,0-2,-30.2,50,Whitewater,5A,5-0,14.6,17,39,82,Whitewater,0.998,0.002,42.9
-M,2026-12-11,Regular season,False,Mount Vernon,Private,8-0,29.7,1,Atlanta International,Private,2-1,-22.4,24,87,33,Mount Vernon,1.0,1.0,54.0
-M,2026-12-11,Regular season,False,South Gwinnett,7A,6-2,21.4,5,Banneker,5A,0-8,-31.0,59,83,28,South Gwinnett,1.0,1.0,54.4
-M,2026-12-11,Regular season,False,Greater Atlanta Christian,Private,5-0,23.1,3,Clarkston,4A,0-5,-51.6,54,94,18,Greater Atlanta Christian,1.0,1.0,76.7
-M,2026-12-11,Regular season,False,Coosa,2A,2-2,-29.0,27,Darlington,Private,1-0,28.4,20,27,83,Darlington,1.0,0.0,55.5
-M,2026-12-11,Regular season,False,Flowery Branch,5A,5-1,7.9,19,"Johnson, Gainesville",5A,0-6,-38.6,58,84,36,Flowery Branch,1.0,1.0,48.5
-M,2026-12-11,Regular season,False,South Atlanta,3A,4-0,17.3,4,Towers,3A,0-4,-34.8,52,78,23,South Atlanta,1.0,1.0,54.1
+F,2026-12-18,Regular season,False,Northwest Whitfield,4A,3-2,12.1,12,Ridgeland,4A,4-3,13.4,7,53,54,Ridgeland,0.501,0.499,0.0
+F,2026-12-18,Regular season,False,Lovejoy,6A,1-5,-16.6,57,East Coweta,7A,2-4,-15.3,46,44,45,East Coweta,0.502,0.498,0.1
+F,2026-12-18,Regular season,True,Hiram,6A,4-1,8.9,27,Roswell,6A,4-4,9.0,31,40,41,Roswell,0.502,0.498,0.1
+F,2026-12-18,Regular season,False,Appling County,3A,0-0,4.4,,Bacon County,2A,2-1,5.9,9,49,50,Bacon County,0.505,0.495,0.2
+F,2026-12-18,Regular season,False,Lambert,7A,7-2,11.5,15,Chestatee,4A,2-1,13.1,17,45,46,Chestatee,0.51,0.49,0.4
+F,2026-12-18,Regular season,False,Johns Creek,6A,1-4,0.7,53,Blessed Trinity,5A,1-3,2.3,40,47,48,Blessed Trinity,0.511,0.489,0.4
+F,2026-12-18,Regular season,False,Pataula Charter,A,2-1,-34.9,17,Stewart County,A,0-3,-33.0,41,44,45,Stewart County,0.516,0.484,0.7
+F,2026-12-18,Regular season,False,LaGrange,5A,1-0,-8.1,58,Manchester,A,0-0,-5.8,,41,42,Manchester,0.518,0.482,1.0
+F,2026-12-18,Regular season,False,Haralson County,3A,0-4,-26.7,49,Atlanta Classical,A,1-1,-26.3,36,37,36,Haralson County,0.521,0.521,0.8
+F,2026-12-18,Regular season,False,Cedar Shoals,6A,2-3,3.4,35,Jackson County,6A,2-3,6.1,43,46,48,Jackson County,0.539,0.461,1.4
+F,2026-12-18,Regular season,False,Randolph-Clay,A,1-2,-0.8,7,Miller County,A,2-3,2.2,3,49,51,Miller County,0.544,0.456,1.7
+F,2026-12-18,Regular season,True,Carrollton,7A,7-1,33.7,3,New Manchester,6A,2-2,31.9,16,47,46,Carrollton,0.55,0.55,1.8
+F,2026-12-18,Regular season,False,Wilcox County,A,1-0,10.9,5,Fitzgerald,2A,0-0,9.6,,45,43,Wilcox County,0.55,0.55,2.5
+F,2026-12-18,Regular season,True,Chattahoochee,5A,5-3,1.5,34,Peachtree Ridge,7A,4-4,3.3,30,43,45,Peachtree Ridge,0.553,0.447,1.8
+F,2026-12-18,Regular season,False,Redan,3A,4-0,-15.3,21,Miller Grove,3A,1-3,-16.0,52,46,44,Redan,0.553,0.553,2.0
+F,2026-12-18,Regular season,False,Claxton,A,0-0,-25.0,,Johnson County,A,0-0,-26.8,,45,42,Claxton,0.556,0.556,3.0
+F,2026-12-18,Regular season,False,Forsyth Central,7A,3-6,3.5,32,Whitewater,5A,4-1,2.7,25,47,45,Forsyth Central,0.557,0.557,2.0
+F,2026-12-18,Regular season,False,Dougherty,4A,1-4,3.5,35,Hardaway,4A,2-2,2.6,39,51,49,Dougherty,0.558,0.558,2.2
+F,2026-12-18,Regular season,False,North Forsyth,7A,3-3,26.6,19,North Hall,4A,2-1,30.0,8,55,57,North Hall,0.558,0.442,2.2
+F,2026-12-18,Regular season,False,Apalachee,6A,1-7,-7.8,58,Clarke Central,6A,0-4,-8.9,47,46,44,Apalachee,0.563,0.563,2.3
+F,2026-12-18,Regular season,False,Rabun County,2A,3-0,25.6,12,Commerce,2A,5-0,24.5,1,53,51,Rabun County,0.563,0.563,2.4
+F,2026-12-18,Regular season,True,Central Gwinnett,7A,5-1,17.7,20,Lassiter,6A,5-3,15.3,15,46,44,Central Gwinnett,0.568,0.568,2.4
+F,2026-12-18,Regular season,False,Camden County,7A,4-1,34.3,16,Brunswick,6A,3-0,38.3,14,47,49,Brunswick,0.571,0.429,2.7
+F,2026-12-18,Regular season,False,Hart County,3A,0-1,14.3,31,Morgan County,3A,4-4,12.2,16,48,45,Hart County,0.583,0.583,3.3
+F,2026-12-18,Regular season,False,Upson-Lee,4A,2-3,-13.8,40,Spalding,4A,1-2,-16.3,41,48,44,Upson-Lee,0.595,0.595,3.7
+F,2026-12-18,Regular season,False,Brooks County,2A,2-2,2.8,20,Worth County,3A,4-1,0.3,13,53,50,Brooks County,0.599,0.599,3.7
+F,2026-12-18,Regular season,False,Swainsboro,2A,1-0,13.3,19,Metter,2A,0-0,9.5,,56,51,Swainsboro,0.599,0.599,5.0
+F,2026-12-18,Regular season,False,Jones County,5A,4-2,22.2,3,Ola,5A,5-2,19.9,16,54,50,Jones County,0.6,0.6,3.6
+F,2026-12-18,Regular season,False,Richmond Hill,7A,3-3,4.0,28,Ware County,5A,3-0,9.3,17,41,45,Ware County,0.606,0.394,4.0
+F,2026-12-18,Regular season,False,Lanier County,A,0-1,-22.8,32,Berrien,2A,0-5,-16.8,35,37,42,Berrien,0.614,0.386,4.8
+F,2026-12-18,Regular season,False,Tattnall County,3A,2-1,10.4,19,Brantley County,3A,3-1,7.2,26,47,42,Tattnall County,0.616,0.616,4.5
+F,2026-12-18,Regular season,False,Banneker,5A,6-1,6.5,11,Warner Robins,5A,1-4,12.1,33,47,51,Warner Robins,0.619,0.381,4.3
+F,2026-12-18,Regular season,False,Southwest,3A,2-0,-0.7,23,Rutland,3A,4-1,-4.0,20,52,47,Southwest,0.621,0.621,4.6
+F,2026-12-18,Regular season,False,Pierce County,3A,1-1,-13.4,33,Toombs County,3A,2-2,-17.1,29,49,44,Pierce County,0.622,0.622,5.0
+F,2026-12-18,Regular season,False,Jeff Davis,2A,3-1,-14.4,22,Wheeler County,A,1-0,-8.0,19,36,41,Wheeler County,0.623,0.377,5.1
+F,2026-12-18,Regular season,False,Kings Ridge,Private,1-2,-6.0,24,Denmark,7A,3-4,0.7,31,44,49,Denmark,0.639,0.361,5.4
+F,2026-12-18,Regular season,False,Cherokee,7A,4-1,32.4,5,Dalton,5A,3-1,39.2,6,54,60,Dalton,0.648,0.352,5.5
+F,2026-12-18,Regular season,False,Thomson,3A,0-3,5.2,38,Emanuel County Institute,A,0-0,-1.1,,44,37,Thomson,0.657,0.657,7.6
+F,2026-12-18,Regular season,True,Lanier,6A,3-4,25.7,20,Mt. Paran Christian,Private,3-3,20.0,11,47,42,Lanier,0.657,0.657,5.7
+F,2026-12-18,Regular season,False,Sequoyah,6A,5-2,47.3,1,Milton,6A,5-0,42.2,3,62,55,Sequoyah,0.673,0.673,6.3
+F,2026-12-18,Regular season,False,Shaw,4A,2-2,-13.8,19,Bainbridge,4A,2-1,-5.3,36,35,42,Bainbridge,0.674,0.326,7.2
+F,2026-12-18,Regular season,False,Oconee County,4A,4-1,29.5,6,Winder-Barrow,5A,7-0,23.8,5,53,46,Oconee County,0.688,0.688,7.0
+F,2026-12-18,Regular season,False,Tri-Cities,6A,2-3,17.4,30,"Northside, Columbus",6A,5-0,26.0,13,48,55,"Northside, Columbus",0.691,0.309,7.3
+F,2026-12-18,Regular season,True,Starrs Mill,5A,3-4,25.4,22,Walton,7A,4-2,17.8,14,54,47,Starrs Mill,0.705,0.705,7.5
+F,2026-12-18,Regular season,False,"Heritage, Conyers",6A,1-4,-2.9,45,Chamblee,6A,4-4,-9.5,46,50,42,"Heritage, Conyers",0.715,0.715,7.9
+F,2026-12-18,Regular season,False,West Laurens,4A,3-0,1.7,10,Dublin,2A,0-1,-6.5,29,48,39,West Laurens,0.715,0.715,9.5
+F,2026-12-18,Regular season,False,Wilcox County,A,1-0,10.9,5,Macon County,A,1-1,3.0,16,49,40,Wilcox County,0.724,0.724,9.2
+F,2026-12-18,Regular season,False,Greene County,A,2-1,-23.9,10,Warren County,A,0-1,-12.5,35,46,56,Warren County,0.725,0.275,10.1
+F,2026-12-18,Regular season,False,Ringgold,3A,3-2,21.9,9,"Heritage, Catoosa",4A,4-1,31.7,5,41,50,"Heritage, Catoosa",0.734,0.266,8.6
+F,2026-12-18,Regular season,True,Effingham County,6A,2-4,-8.1,50,Screven County,2A,3-0,1.8,8,43,53,Screven County,0.737,0.263,9.9
+F,2026-12-18,Regular season,False,Mary Persons,4A,1-3,-10.0,42,Howard,4A,3-3,-18.2,38,48,38,Mary Persons,0.742,0.742,9.4
+F,2026-12-18,Regular season,False,Cairo,4A,0-0,-7.2,,Spencer,4A,0-3,-18.8,51,55,43,Cairo,0.754,0.754,12.9
+F,2026-12-18,Regular season,False,Bowdon,A,0-1,-1.6,27,Northgate,7A,1-2,-13.2,43,52,39,Bowdon,0.78,0.78,12.9
+F,2026-12-18,Regular season,False,Atkinson County,A,0-2,-30.7,40,Crisp County,3A,0-2,-16.6,37,45,58,Crisp County,0.782,0.218,12.8
+F,2026-12-18,Regular season,False,Landmark Christian,Private,3-2,-7.0,9,Trinity Christian,Private,2-3,5.9,19,41,52,Trinity Christian,0.788,0.212,11.6
+F,2026-12-18,Regular season,False,Adairsville,4A,1-4,-13.7,45,Cass,5A,1-4,-0.9,50,36,48,Cass,0.789,0.211,11.5
+F,2026-12-18,Regular season,False,Decatur,6A,3-3,5.3,37,"Lakeside, DeKalb",6A,7-1,18.7,19,38,50,"Lakeside, DeKalb",0.811,0.189,12.2
+F,2026-12-18,Regular season,False,Kendrick,3A,3-3,-19.5,40,"Carver, Atlanta",3A,1-5,-31.1,45,42,29,Kendrick,0.812,0.812,12.8
+F,2026-12-18,Regular season,False,Lumpkin County,3A,2-1,22.8,14,Stephens County,3A,6-0,10.5,11,52,38,Lumpkin County,0.817,0.817,13.6
+F,2026-12-18,Regular season,False,Twiggs County,A,1-1,-38.8,22,Jenkins County,A,1-2,-22.1,24,29,44,Jenkins County,0.818,0.182,15.3
+F,2026-12-18,Regular season,False,"Central, Talbotton",A,3-3,-17.4,8,Chattahoochee County,A,2-2,-30.0,23,50,36,"Central, Talbotton",0.819,0.819,13.9
+F,2026-12-18,Regular season,False,Northeast,3A,1-0,-2.0,27,"Central, Macon",3A,3-3,14.3,17,38,53,"Central, Macon",0.828,0.172,15.0
+F,2026-12-18,Regular season,True,Heard County,2A,0-0,14.9,,White County,4A,7-0,33.3,1,41,59,White County,0.843,0.157,18.3
+F,2026-12-18,Regular season,False,Clinch County,A,0-3,-19.7,37,Echols County,A,4-1,-38.4,48,58,38,Clinch County,0.854,0.854,19.9
+F,2026-12-18,Regular season,False,Beach,3A,0-3,-17.1,51,Liberty County,4A,2-3,1.4,23,37,54,Liberty County,0.873,0.127,17.2
+F,2026-12-18,Regular season,False,Eagles Landing Christian,Private,6-2,14.8,2,South Gwinnett,7A,5-2,31.8,11,41,56,South Gwinnett,0.875,0.125,15.7
+F,2026-12-18,Regular season,False,Dacula,7A,4-2,18.2,25,Archer,7A,8-2,35.8,7,40,56,Archer,0.879,0.121,16.3
+F,2026-12-18,Regular season,True,Duluth,7A,1-7,-16.5,47,Wesleyan,Private,2-2,1.5,14,36,54,Wesleyan,0.885,0.115,18.0
+F,2026-12-18,Regular season,False,Marion County,A,1-1,-24.2,30,Taylor County,A,1-0,-1.9,11,29,50,Taylor County,0.89,0.11,21.0
+F,2026-12-18,Regular season,False,Wilkinson County,A,1-1,-30.2,34,Hancock Central,A,0-2,-7.9,33,33,54,Hancock Central,0.897,0.103,21.0
+F,2026-12-18,Regular season,True,Pace Academy,Private,3-2,5.6,7,Union Grove,5A,5-3,23.8,8,38,56,Union Grove,0.902,0.098,18.2
+F,2026-12-18,Regular season,False,Brookwood,7A,3-4,-1.0,35,Collins Hill,7A,0-4,19.1,40,34,53,Collins Hill,0.907,0.093,18.8
+F,2026-12-18,Regular season,False,Veterans,6A,4-1,28.2,11,Perry,5A,5-0,10.3,21,64,45,Veterans,0.909,0.909,19.2
+F,2026-12-18,Regular season,False,Dunwoody,6A,3-4,-10.0,59,Alcovy,6A,4-1,10.1,18,35,54,Alcovy,0.91,0.09,18.9
+F,2026-12-18,Regular season,False,Lamar County,3A,2-1,19.6,10,Pike County,3A,1-2,-0.9,34,57,35,Lamar County,0.921,0.921,21.8
+F,2026-12-18,Regular season,False,Jackson,3A,0-1,-22.7,42,Callaway,3A,1-0,4.5,22,32,58,Callaway,0.926,0.074,25.9
+F,2026-12-18,Regular season,False,Providence Christian,Private,7-0,13.4,1,Athens Academy,Private,6-0,36.0,6,44,65,Athens Academy,0.928,0.072,21.3
+F,2026-12-18,Regular season,True,Dutchtown,5A,5-4,9.6,19,Wheeler,7A,0-5,-11.1,49,56,36,Dutchtown,0.93,0.93,20.8
+F,2026-12-18,Regular season,False,Groves,5A,2-2,2.0,38,Woodville-Tompkins,2A,2-3,-19.2,27,53,30,Groves,0.935,0.935,22.5
+F,2026-12-18,Regular season,False,Treutlen,A,0-0,-34.1,,Bryan County,2A,2-0,-3.3,13,30,60,Bryan County,0.937,0.063,29.6
+F,2026-12-18,Regular season,False,Berkmar,7A,2-6,-32.9,48,Seckinger,7A,5-2,-10.6,38,33,54,Seckinger,0.941,0.059,21.0
+F,2026-12-18,Regular season,False,ACE Charter,2A,0-1,7.3,26,Jasper County,2A,0-1,-20.2,25,54,25,ACE Charter,0.945,0.945,28.8
+F,2026-12-18,Regular season,True,Bremen,2A,0-3,12.0,30,Lakeview-Ft. Oglethorpe,2A,1-6,-11.3,31,59,35,Bremen,0.945,0.945,23.3
+F,2026-12-18,Regular season,False,Lowndes,7A,3-4,13.6,27,Coffee,6A,2-0,39.3,25,38,63,Coffee,0.946,0.054,24.4
+F,2026-12-18,Regular season,False,Eagles Landing,5A,4-0,-4.4,24,"Carver, Columbus",3A,3-3,21.3,7,36,61,"Carver, Columbus",0.954,0.046,24.5
+F,2026-12-18,Regular season,True,Grovetown,6A,1-4,16.0,33,"Jackson, Atlanta",5A,1-3,-8.5,45,51,27,Grovetown,0.954,0.954,24.5
+F,2026-12-18,Regular season,False,Mays,5A,0-4,-46.2,55,Tucker,5A,0-5,-20.4,53,26,51,Tucker,0.955,0.045,24.6
+F,2026-12-18,Regular season,False,Banks County,2A,4-1,12.0,4,Oglethorpe County,2A,3-2,-12.3,32,55,30,Banks County,0.962,0.962,25.5
+F,2026-12-18,Regular season,False,Cross Creek,3A,7-0,31.8,1,Rockdale County,7A,4-2,6.7,29,57,31,Cross Creek,0.968,0.968,26.3
+F,2026-12-18,Regular season,True,Christian Heritage,Private,2-4,13.2,20,Mt. Bethel Christian,Private,2-4,-13.7,23,64,37,Christian Heritage,0.969,0.969,26.9
+F,2026-12-18,Regular season,False,Elbert County,3A,4-0,31.4,6,Franklin County,3A,2-2,3.2,39,63,34,Elbert County,0.971,0.971,29.4
+F,2026-12-18,Regular season,False,Turner County,A,1-2,-1.0,21,Irwin County,A,1-3,-27.1,38,59,32,Turner County,0.971,0.971,27.4
+F,2026-12-18,Regular season,False,Loganville,6A,1-3,13.7,34,Walnut Grove,6A,0-1,-16.4,41,56,25,Loganville,0.971,0.971,31.4
+F,2026-12-18,Regular season,False,South Paulding,6A,2-2,4.7,42,Woodstock,6A,6-1,34.1,4,31,59,Woodstock,0.977,0.023,28.2
+F,2026-12-18,Regular season,False,Portal,A,1-3,-27.4,26,Long County,4A,1-0,5.9,24,22,54,Long County,0.982,0.018,32.0
+F,2026-12-18,Regular season,False,Early County,A,1-2,-15.9,15,Seminole County,A,0-2,-48.0,43,57,24,Early County,0.984,0.984,33.4
+F,2026-12-18,Regular season,False,Newnan,6A,1-1,-6.2,40,Hughes,6A,4-0,29.1,6,31,65,Hughes,0.984,0.016,34.0
+F,2026-12-18,Regular season,False,Peach County,4A,0-2,-20.6,47,Troup County,4A,1-2,16.0,16,22,58,Troup County,0.986,0.014,35.3
+F,2026-12-18,Regular season,False,North Gwinnett,7A,2-2,7.9,26,Newton,7A,5-2,41.5,8,28,60,Newton,0.988,0.012,32.3
+F,2026-12-18,Regular season,False,"Westside, Macon",4A,0-4,-8.5,50,Baldwin,4A,4-0,26.6,4,37,71,Baldwin,0.989,0.011,33.9
+F,2026-12-18,Regular season,False,Madison County,5A,0-3,5.1,44,Flowery Branch,5A,2-5,-28.7,54,56,21,Madison County,0.991,0.991,35.1
+F,2026-12-18,Regular season,True,Islands,3A,0-5,-63.6,54,New Hampstead,4A,1-0,-23.8,28,19,59,New Hampstead,0.991,0.009,39.9
+F,2026-12-18,Regular season,False,Crawford County,A,0-6,-32.6,50,Schley County,A,6-0,3.7,1,23,58,Schley County,0.993,0.007,35.0
+F,2026-12-18,Regular season,True,Gainesville,6A,4-0,36.3,7,North Atlanta,7A,4-3,-0.7,44,64,27,Gainesville,0.995,0.995,37.1
+F,2026-12-18,Regular season,False,Clarkston,4A,1-3,-33.2,46,Salem,4A,2-4,6.2,31,26,64,Salem,0.996,0.004,38.1
+F,2026-12-18,Regular season,True,Parkview,7A,2-4,3.4,36,South Forsyth,7A,5-2,40.2,4,32,68,South Forsyth,0.996,0.004,36.7
+F,2026-12-18,Regular season,False,Habersham Central,6A,1-4,12.8,38,Mountain View,6A,1-6,-24.9,63,65,26,Habersham Central,0.997,0.997,38.9
+F,2026-12-18,Regular season,False,North Oconee,5A,5-1,47.3,1,East Forsyth,5A,8-0,8.7,7,70,30,North Oconee,0.998,0.998,39.9
+F,2026-12-18,Regular season,False,Monroe,4A,4-1,39.4,3,Columbus,4A,5-1,-4.4,14,74,29,Monroe,0.999,0.999,45.0
+F,2026-12-18,Regular season,False,Jefferson County,2A,0-1,-35.0,34,Josey,2A,4-0,20.7,3,13,67,Josey,0.999,0.001,54.5
+F,2026-12-18,Regular season,False,Marietta,7A,1-0,43.2,21,South Cobb,6A,3-4,-3.3,55,69,21,Marietta,0.999,0.999,47.7
+F,2026-12-18,Regular season,False,Pelham,A,0-1,1.5,31,Quitman County,A,0-5,-52.0,42,82,27,Pelham,0.999,0.999,54.8
+F,2026-12-18,Regular season,True,Calvary Day School,Private,0-1,-29.6,27,St. Pius X,5A,5-2,25.7,9,16,71,St. Pius X,1.0,0.0,55.3
+F,2026-12-18,Regular season,False,Etowah,7A,6-1,53.2,1,West Forsyth,7A,2-2,7.5,23,72,25,Etowah,1.0,1.0,47.0
+F,2026-12-18,Regular season,False,Evans,5A,3-0,27.0,13,"Lakeside, Evans",6A,1-5,-33.5,61,76,14,Evans,1.0,1.0,61.8
+F,2026-12-18,Regular season,False,Putnam County,2A,4-1,17.9,10,Glenn Hills,2A,0-4,-54.7,38,84,10,Putnam County,1.0,1.0,73.8
+F,2026-12-18,Regular season,False,Trion,A,4-0,2.6,2,Gordon Central,2A,1-6,-44.0,40,70,22,Trion,1.0,1.0,47.9
+F,2026-12-18,Regular season,False,"Johnson, Gainesville",5A,0-7,-51.5,60,Jefferson,5A,4-1,26.1,10,10,86,Jefferson,1.0,0.0,76.3
+F,2026-12-18,Regular season,False,Meadowcreek,6A,0-8,-66.6,64,Midtown,6A,1-5,-0.7,56,11,75,Midtown,1.0,0.0,64.6
+F,2026-12-18,Regular season,False,Telfair County,A,1-1,6.7,18,Montgomery County,A,0-3,-45.5,39,65,12,Telfair County,1.0,1.0,53.5
 M,2026-12-12,Regular season,False,Claxton,A,0-0,-12.9,,Tattnall County,3A,1-1,-10.6,35,57,58,Tattnall County,0.509,0.491,0.4
 M,2026-12-12,Regular season,False,Lithonia,5A,5-0,4.6,11,Hampton,4A,3-1,7.0,7,53,54,Hampton,0.513,0.487,0.4
 M,2026-12-12,Regular season,True,Alpharetta,6A,6-2,7.4,38,North Clayton,4A,3-2,8.0,13,62,63,North Clayton,0.517,0.483,0.6
@@ -866,3 +665,124 @@ M,2026-12-17,Regular season,False,"Central, Carroll",5A,0-3,-26.8,43,Villa Rica,
 M,2026-12-17,Regular season,False,McIntosh,6A,0-3,-10.1,61,Woodward Academy,6A,3-1,30.6,1,43,81,Woodward Academy,0.997,0.003,38.7
 M,2026-12-17,Regular season,False,Webster County,A,0-5,-54.7,50,Macon County,A,0-0,-4.9,,30,78,Macon County,0.998,0.002,47.8
 M,2026-12-17,Regular season,False,Westminster,Private,4-2,16.0,11,Aquinas,Private,0-1,-41.7,29,81,22,Westminster,1.0,1.0,59.6
+M,2026-12-18,Regular season,False,Treutlen,A,0-0,-12.3,,Bryan County,2A,0-1,-10.3,26,60,59,Treutlen,0.502,0.502,0.1
+M,2026-12-18,Regular season,False,Apalachee,6A,6-3,3.7,22,Clarke Central,6A,3-2,6.1,25,56,57,Clarke Central,0.512,0.488,0.4
+M,2026-12-18,Regular season,False,Meadowcreek,6A,3-2,11.0,41,Midtown,6A,4-3,13.4,12,57,58,Midtown,0.513,0.487,0.4
+M,2026-12-18,Regular season,False,Claxton,A,0-0,-12.9,,Johnson County,A,0-0,-10.2,,62,63,Johnson County,0.516,0.484,0.7
+M,2026-12-18,Regular season,False,Evans,5A,2-1,0.7,25,"Lakeside, Evans",6A,3-3,2.1,45,65,64,Evans,0.518,0.518,0.6
+M,2026-12-18,Regular season,False,Groves,5A,3-4,0.0,35,Woodville-Tompkins,2A,3-2,1.2,4,63,62,Groves,0.522,0.522,0.8
+M,2026-12-18,Regular season,False,Etowah,7A,2-4,6.5,43,West Forsyth,7A,1-2,7.5,36,59,58,Etowah,0.526,0.526,0.9
+M,2026-12-18,Regular season,False,North Gwinnett,7A,2-3,13.7,30,Newton,7A,4-2,14.4,11,58,57,North Gwinnett,0.536,0.536,1.2
+M,2026-12-18,Regular season,False,Dunwoody,6A,0-6,-6.8,62,Alcovy,6A,1-6,-6.2,64,58,56,Dunwoody,0.541,0.541,1.3
+M,2026-12-18,Regular season,False,Lowndes,7A,7-1,15.1,13,Coffee,6A,1-0,15.6,32,59,57,Lowndes,0.541,0.541,1.5
+M,2026-12-18,Regular season,False,Jones County,5A,0-5,-6.4,52,Ola,5A,2-4,-5.8,40,61,60,Jones County,0.541,0.541,1.4
+M,2026-12-18,Regular season,False,Adairsville,4A,3-3,-16.9,22,Cass,5A,3-2,-16.4,50,69,67,Adairsville,0.544,0.544,1.5
+M,2026-12-18,Regular season,False,Newnan,6A,2-0,22.2,24,Hughes,6A,1-3,25.9,21,60,62,Hughes,0.546,0.454,1.7
+M,2026-12-18,Regular season,False,Savannah Christian,Private,1-0,-1.4,21,Savannah Country Day,A-DI,0-0,-1.5,,58,56,Savannah Christian,0.548,0.548,2.1
+M,2026-12-18,Regular season,False,Lanier County,A,0-1,-27.7,24,Berrien,2A,1-5,-23.8,30,53,55,Berrien,0.55,0.45,1.9
+M,2026-12-18,Regular season,True,Islands,3A,1-3,-13.2,47,New Hampstead,4A,1-3,-11.4,47,49,51,New Hampstead,0.55,0.45,1.8
+M,2026-12-18,Regular season,False,West Laurens,4A,0-3,-7.3,38,Dublin,2A,0-0,-7.4,,57,54,West Laurens,0.551,0.551,2.1
+M,2026-12-18,Regular season,False,Brooks County,2A,1-3,-5.2,16,Worth County,3A,5-0,-1.4,19,58,60,Worth County,0.554,0.446,1.9
+M,2026-12-18,Regular season,False,Mays,5A,4-2,17.0,15,Tucker,5A,4-3,17.1,8,70,68,Mays,0.556,0.556,1.9
+M,2026-12-18,Regular season,False,Pataula Charter,A,3-0,-16.6,15,Stewart County,A,1-2,-12.3,13,54,56,Stewart County,0.562,0.438,2.3
+M,2026-12-18,Regular season,False,Madison County,5A,3-0,3.3,20,Flowery Branch,5A,5-1,7.9,19,58,60,Flowery Branch,0.57,0.43,2.6
+M,2026-12-18,Regular season,True,Mill Creek,7A,8-0,28.9,3,Woodstock,6A,4-1,26.5,9,58,56,Mill Creek,0.571,0.571,2.4
+M,2026-12-18,Regular season,False,Hart County,3A,1-0,9.0,25,Morgan County,3A,5-1,13.6,1,61,64,Morgan County,0.572,0.428,2.7
+M,2026-12-18,Regular season,False,Savannah,2A,2-3,-0.0,5,Forest Park,5A,1-3,-0.8,39,67,65,Savannah,0.578,0.578,2.8
+M,2026-12-18,Regular season,True,Cartersville,5A,2-2,7.4,24,Roswell,6A,3-1,4.6,27,63,60,Cartersville,0.581,0.581,2.9
+M,2026-12-18,Regular season,False,Appling County,3A,0-0,-15.7,,Bacon County,2A,1-1,-9.7,12,58,61,Bacon County,0.592,0.408,3.9
+M,2026-12-18,Regular season,True,Centennial,5A,1-4,-4.6,45,Creekview,6A,3-3,-1.2,53,54,58,Creekview,0.597,0.403,3.4
+M,2026-12-18,Regular season,False,Landmark Christian,Private,4-2,1.8,12,Trinity Christian,Private,2-3,0.3,16,62,59,Landmark Christian,0.602,0.602,3.5
+M,2026-12-18,Regular season,False,Camden County,7A,3-1,9.0,27,Brunswick,6A,2-1,14.9,29,56,60,Brunswick,0.607,0.393,3.9
+M,2026-12-18,Regular season,False,Paideia,Private,0-6,-2.0,33,Southwest Atlanta Christian,A-DI,4-2,3.6,2,61,64,Southwest Atlanta Christian,0.608,0.392,3.7
+M,2026-12-18,Regular season,False,Chestatee,4A,2-2,-10.2,35,Elite Scholars Academy,A,0-1,-12.5,31,58,53,Chestatee,0.612,0.612,4.3
+M,2026-12-18,Regular season,False,Jefferson County,2A,1-3,-2.6,29,Josey,2A,2-2,-4.7,11,62,57,Jefferson County,0.612,0.612,4.0
+M,2026-12-18,Regular season,True,Mt. Paran Christian,Private,4-2,-0.6,19,Screven County,2A,2-2,-4.6,14,61,57,Mt. Paran Christian,0.613,0.613,4.0
+M,2026-12-18,Regular season,False,Greene County,A,2-1,1.9,9,Warren County,A,2-0,8.6,8,56,61,Warren County,0.623,0.377,4.6
+M,2026-12-18,Regular season,True,Sonoraville,3A,4-1,-1.7,13,"Woodland, Cartersville",5A,3-4,-6.0,42,66,62,Sonoraville,0.626,0.626,4.3
+M,2026-12-18,Regular season,False,Pelham,A,0-1,-23.8,27,Quitman County,A,3-2,-16.7,28,56,61,Quitman County,0.627,0.373,5.1
+M,2026-12-18,Regular season,False,ACE Charter,2A,0-1,-8.7,25,Jasper County,2A,0-1,-12.6,28,60,54,ACE Charter,0.642,0.642,5.9
+M,2026-12-18,Regular season,False,LaGrange,5A,1-0,-5.3,56,Manchester,A,0-0,-10.1,,61,54,LaGrange,0.644,0.644,6.8
+M,2026-12-18,Regular season,False,Jeff Davis,2A,0-0,1.3,,Wheeler County,A,1-0,-3.6,12,64,57,Jeff Davis,0.653,0.653,6.8
+M,2026-12-18,Regular season,False,Northeast,3A,1-0,-3.6,31,"Central, Macon",3A,5-1,4.5,6,52,58,"Central, Macon",0.66,0.34,6.1
+M,2026-12-18,Regular season,True,Hebron Christian,Private,5-0,24.9,8,Parkview,7A,2-2,19.2,25,67,62,Hebron Christian,0.66,0.66,5.8
+M,2026-12-18,Regular season,False,Pierce County,3A,1-0,-8.5,29,Toombs County,3A,0-0,1.0,,49,57,Toombs County,0.667,0.333,7.5
+M,2026-12-18,Regular season,False,Cedar Shoals,6A,1-4,-3.0,51,Jackson County,6A,0-3,5.2,39,51,58,Jackson County,0.673,0.327,6.2
+M,2026-12-18,Regular season,False,Atkinson County,A,0-1,-15.1,36,Crisp County,3A,0-1,-5.1,43,63,71,Crisp County,0.689,0.311,8.0
+M,2026-12-18,Regular season,False,Telfair County,A,1-1,-10.0,19,Montgomery County,A,0-2,-15.7,30,68,61,Telfair County,0.693,0.693,7.7
+M,2026-12-18,Regular season,False,Wilkinson County,A,1-1,-11.4,18,Hancock Central,A,0-4,-2.0,33,61,68,Hancock Central,0.694,0.306,7.5
+M,2026-12-18,Regular season,False,Sequoyah,6A,5-2,14.8,4,Discovery,7A,2-5,9.6,45,64,57,Sequoyah,0.707,0.707,7.1
+M,2026-12-18,Regular season,False,Forsyth Central,7A,6-2,4.8,28,Whitewater,5A,5-0,14.6,17,57,65,Whitewater,0.719,0.281,7.8
+M,2026-12-18,Regular season,False,Oconee County,4A,2-3,-4.3,30,Winder-Barrow,5A,5-3,5.8,14,56,65,Winder-Barrow,0.724,0.276,8.1
+M,2026-12-18,Regular season,False,Rabun County,2A,2-1,7.1,9,Commerce,2A,0-1,-0.7,22,66,56,Rabun County,0.734,0.734,9.7
+M,2026-12-18,Regular season,False,Bowdon,A,1-0,4.8,48,Christian Heritage,Private,2-0,17.4,13,58,68,Christian Heritage,0.736,0.264,10.6
+M,2026-12-18,Regular season,False,"Carver, Columbus",3A,0-3,10.5,45,Grovetown,6A,1-5,3.7,42,63,54,"Carver, Columbus",0.737,0.737,8.8
+M,2026-12-18,Regular season,False,Ringgold,3A,2-3,-3.6,42,"Heritage, Catoosa",4A,4-1,6.9,6,52,60,"Heritage, Catoosa",0.742,0.258,8.5
+M,2026-12-18,Regular season,False,Swainsboro,2A,0-0,7.0,,Metter,2A,0-0,-3.3,,61,49,Swainsboro,0.749,0.749,12.3
+M,2026-12-18,Regular season,True,Alexander,6A,2-1,23.8,6,Hillgrove,7A,5-3,33.3,12,60,69,Hillgrove,0.751,0.249,9.5
+M,2026-12-18,Regular season,False,Callaway,3A,0-2,-11.1,44,Jackson,3A,0-1,-19.9,39,66,55,Callaway,0.755,0.755,10.8
+M,2026-12-18,Regular season,False,Shaw,4A,3-1,-0.3,20,Bainbridge,4A,4-0,11.8,3,51,61,Bainbridge,0.756,0.244,10.1
+M,2026-12-18,Regular season,False,Sprayberry,5A,1-7,4.2,48,Kell,6A,2-2,15.8,16,52,61,Kell,0.763,0.237,9.6
+M,2026-12-18,Regular season,False,Veterans,6A,2-3,-2.1,50,Perry,5A,3-2,-9.8,38,59,49,Veterans,0.763,0.763,9.7
+M,2026-12-18,Regular season,False,Richmond Hill,7A,3-2,8.5,35,Ware County,5A,1-0,21.6,21,53,64,Ware County,0.772,0.228,11.1
+M,2026-12-18,Regular season,False,Lumpkin County,3A,4-1,2.4,20,Stephens County,3A,2-1,-7.1,38,67,56,Lumpkin County,0.779,0.779,11.4
+M,2026-12-18,Regular season,False,Cairo,4A,0-1,-2.9,39,Spencer,4A,2-2,11.0,26,57,69,Spencer,0.785,0.215,11.9
+M,2026-12-18,Regular season,False,Elbert County,3A,2-3,-7.6,40,Franklin County,3A,5-0,7.2,8,52,65,Franklin County,0.811,0.189,12.8
+M,2026-12-18,Regular season,False,Early County,A,0-2,7.3,26,Seminole County,A,2-3,-3.3,4,56,43,Early County,0.812,0.812,12.6
+M,2026-12-18,Regular season,False,Marietta,7A,0-1,13.4,44,South Cobb,6A,5-4,2.5,46,62,49,Marietta,0.813,0.813,12.9
+M,2026-12-18,Regular season,False,Redan,3A,3-4,19.9,21,Miller Grove,3A,2-4,10.0,17,59,47,Redan,0.815,0.815,11.9
+M,2026-12-18,Regular season,False,Kendrick,3A,5-0,3.7,23,"Carver, Atlanta",3A,3-3,-6.6,34,68,56,Kendrick,0.817,0.817,12.3
+M,2026-12-18,Regular season,False,Loganville,6A,1-2,5.5,35,Walnut Grove,6A,0-1,-6.4,48,58,44,Loganville,0.817,0.817,14.0
+M,2026-12-18,Regular season,True,Chapel Hill,6A,3-0,23.1,7,Douglas County,7A,4-0,9.7,19,65,52,Chapel Hill,0.826,0.826,13.4
+M,2026-12-18,Regular season,False,Warner Robins,5A,3-2,11.6,13,Luella,4A,2-4,0.7,25,66,53,Warner Robins,0.83,0.83,12.8
+M,2026-12-18,Regular season,True,Carrollton,7A,6-1,19.6,4,Marist,5A,1-2,6.4,36,63,49,Carrollton,0.832,0.832,13.2
+M,2026-12-18,Regular season,True,East Laurens,2A,0-0,5.4,,Portal,A,2-0,21.6,1,49,65,Portal,0.834,0.166,16.3
+M,2026-12-18,Regular season,False,Trion,A,2-1,-18.9,22,Gordon Central,2A,2-5,-30.1,38,58,45,Trion,0.835,0.835,13.2
+M,2026-12-18,Regular season,False,Tattnall County,3A,1-1,-10.6,35,Brantley County,3A,4-0,5.7,18,44,58,Brantley County,0.836,0.164,14.3
+M,2026-12-18,Regular season,False,Cross Creek,3A,3-3,32.2,12,Rockdale County,7A,7-0,21.0,6,63,50,Cross Creek,0.836,0.836,13.2
+M,2026-12-18,Regular season,True,Calvary Day School,Private,2-1,7.9,14,St. Pius X,5A,4-3,21.6,16,54,68,St. Pius X,0.838,0.162,13.7
+M,2026-12-18,Regular season,False,Upson-Lee,4A,2-3,1.1,27,Spalding,4A,4-0,16.9,5,57,71,Spalding,0.839,0.161,13.8
+M,2026-12-18,Regular season,True,Mill Creek,7A,8-0,28.9,3,Tift County,6A,3-1,15.3,10,62,49,Mill Creek,0.842,0.842,13.6
+M,2026-12-18,Regular season,False,"Northside, Warner Robins",6A,2-1,10.6,28,Eagles Landing,5A,1-4,-1.5,32,77,63,"Northside, Warner Robins",0.843,0.843,14.1
+M,2026-12-18,Regular season,False,Marion County,A,1-1,-10.0,21,Taylor County,A,1-0,7.7,6,48,64,Taylor County,0.843,0.157,15.7
+M,2026-12-18,Regular season,False,Kings Ridge,Private,2-3,8.9,27,Denmark,7A,2-6,-3.0,49,68,54,Kings Ridge,0.845,0.845,13.8
+M,2026-12-18,Regular season,False,"Heritage, Conyers",6A,3-2,3.5,40,Chamblee,6A,6-2,19.5,11,53,67,Chamblee,0.855,0.145,14.0
+M,2026-12-18,Regular season,False,Lassiter,6A,6-1,14.8,13,Allatoona,5A,3-4,2.9,23,56,42,Lassiter,0.856,0.856,14.0
+M,2026-12-18,Regular season,False,Dacula,7A,5-1,26.3,2,Archer,7A,5-3,14.3,22,65,51,Dacula,0.857,0.857,14.0
+M,2026-12-18,Regular season,False,Crawford County,A,2-4,-26.7,44,Schley County,A,1-1,-8.8,29,43,59,Schley County,0.865,0.135,15.9
+M,2026-12-18,Regular season,False,Wilcox County,A,0-0,-9.7,,Fitzgerald,2A,0-0,13.0,,51,71,Fitzgerald,0.871,0.129,20.7
+M,2026-12-18,Regular season,False,Providence Christian,Private,7-2,18.3,2,Athens Academy,Private,3-2,3.5,26,61,45,Providence Christian,0.883,0.883,16.7
+M,2026-12-18,Regular season,True,Buford,7A,4-0,23.2,9,South Forsyth,7A,3-5,7.1,32,65,49,Buford,0.883,0.883,16.2
+M,2026-12-18,Regular season,True,Cambridge,5A,5-1,14.8,10,Effingham County,6A,3-3,-1.9,52,60,43,Cambridge,0.884,0.884,16.7
+M,2026-12-18,Regular season,True,Collins Hill,7A,3-5,2.4,46,Valdosta,7A,4-0,19.1,20,53,70,Valdosta,0.884,0.116,16.6
+M,2026-12-18,Regular season,False,Banks County,2A,1-5,-1.6,21,Oglethorpe County,2A,0-5,-17.0,37,71,53,Banks County,0.9,0.9,17.4
+M,2026-12-18,Regular season,True,Bremen,2A,1-1,-0.4,8,Murray County,3A,4-0,18.2,3,46,65,Murray County,0.9,0.1,18.6
+M,2026-12-18,Regular season,False,North Oconee,5A,5-0,30.7,5,East Forsyth,5A,8-0,15.3,4,65,48,North Oconee,0.902,0.902,17.3
+M,2026-12-18,Regular season,True,Coahulla Creek,3A,4-0,3.5,11,Ridgeland,4A,1-6,-13.5,55,70,53,Coahulla Creek,0.904,0.904,17.0
+M,2026-12-18,Regular season,False,Mary Persons,4A,2-1,3.6,23,Howard,4A,2-4,-14.3,34,58,38,Mary Persons,0.923,0.923,19.9
+M,2026-12-18,Regular season,False,North Forsyth,7A,4-3,8.0,29,North Hall,4A,0-4,-10.4,45,74,53,North Forsyth,0.933,0.933,20.4
+M,2026-12-18,Regular season,False,Blessed Trinity,5A,2-2,-3.8,30,Galloway,Private,1-3,-23.9,28,62,40,Blessed Trinity,0.94,0.94,22.1
+M,2026-12-18,Regular season,False,Lovejoy,6A,3-4,-11.0,56,East Coweta,7A,3-4,11.9,38,50,71,East Coweta,0.944,0.056,20.9
+M,2026-12-18,Regular season,False,Putnam County,2A,2-3,11.3,6,Glenn Hills,2A,2-1,-9.2,10,73,51,Putnam County,0.945,0.945,22.5
+M,2026-12-18,Regular season,False,Southwest,3A,3-0,15.5,16,Rutland,3A,3-4,-5.2,37,73,51,Southwest,0.951,0.951,22.7
+M,2026-12-18,Regular season,False,Haralson County,3A,2-0,-8.2,28,Atlanta Classical,A,1-1,-32.2,34,69,43,Haralson County,0.956,0.956,26.0
+M,2026-12-18,Regular season,False,Habersham Central,6A,2-2,8.0,44,Mountain View,6A,3-4,-13.2,55,71,48,Habersham Central,0.956,0.956,23.2
+M,2026-12-18,Regular season,False,W. D. Mohammed,A-DI,1-4,-13.5,3,Towers,3A,0-4,-34.8,52,66,42,W. D. Mohammed,0.956,0.956,23.3
+M,2026-12-18,Regular season,False,Twiggs County,A,0-2,-39.7,45,Jenkins County,A,1-0,-10.4,10,41,68,Jenkins County,0.957,0.043,27.4
+M,2026-12-18,Regular season,False,Thomson,3A,0-0,4.6,,Emanuel County Institute,A,0-0,-27.2,,74,40,Thomson,0.968,0.968,33.8
+M,2026-12-18,Regular season,False,Peach County,4A,1-2,24.2,24,Troup County,4A,0-2,-1.5,42,80,52,Peach County,0.971,0.971,27.7
+M,2026-12-18,Regular season,True,Duluth,7A,2-6,-9.3,50,Johns Creek,6A,6-1,15.6,31,50,75,Johns Creek,0.973,0.027,24.9
+M,2026-12-18,Regular season,False,Decatur,6A,0-5,11.9,57,"Lakeside, DeKalb",6A,6-1,-12.6,33,71,45,Decatur,0.974,0.974,26.5
+M,2026-12-18,Regular season,False,Lamar County,3A,1-1,-2.5,30,Pike County,3A,0-2,-30.2,50,70,41,Lamar County,0.975,0.975,29.7
+M,2026-12-18,Regular season,False,"Central, Talbotton",A,0-7,-26.2,51,Chattahoochee County,A,2-0,7.5,3,45,77,Chattahoochee County,0.983,0.017,31.7
+M,2026-12-18,Regular season,False,"Westside, Macon",4A,0-4,-22.7,51,Baldwin,4A,3-2,10.5,19,42,73,Baldwin,0.988,0.012,31.1
+M,2026-12-18,Regular season,False,"Johnson, Gainesville",5A,0-6,-38.6,58,Jefferson,5A,2-2,-4.3,51,41,74,Jefferson,0.988,0.012,32.3
+M,2026-12-18,Regular season,False,Cherokee,7A,3-1,22.6,7,Dalton,5A,0-3,-7.8,37,68,36,Cherokee,0.989,0.989,32.4
+M,2026-12-18,Regular season,False,Monroe,4A,2-1,14.7,10,Columbus,4A,2-4,-17.5,44,74,40,Monroe,0.992,0.992,34.2
+M,2026-12-18,Regular season,False,Turner County,A,2-1,2.0,17,Irwin County,A,0-3,-31.2,47,80,45,Turner County,0.994,0.994,35.2
+M,2026-12-18,Regular season,True,Brookwood,7A,6-3,15.2,17,Druid Hills,5A,1-4,-19.6,55,76,41,Brookwood,0.996,0.996,34.8
+M,2026-12-18,Regular season,False,Clinch County,A,1-0,6.7,7,Echols County,A,3-1,-37.3,49,82,36,Clinch County,0.996,0.996,46.0
+M,2026-12-18,Regular season,False,Dougherty,4A,4-1,10.6,4,Hardaway,4A,0-3,-30.8,56,77,34,Dougherty,0.996,0.996,43.4
+M,2026-12-18,Regular season,False,Utopian Academy,2A,4-1,-22.8,18,Greenforest Christian,A-DI,2-2,25.4,1,33,79,Greenforest Christian,0.999,0.001,46.2
+M,2026-12-18,Regular season,False,Salem,4A,5-2,11.6,2,Clarkston,4A,0-5,-51.6,54,84,19,Salem,1.0,1.0,65.2
+M,2026-12-18,Regular season,False,Tri-Cities,6A,3-1,26.7,3,"Northside, Columbus",6A,1-6,-21.7,63,95,44,Tri-Cities,1.0,1.0,50.4
